@@ -1,6 +1,6 @@
 {
   "category": "emotional_support",
-  "count": 123,
+  "count": 128,
   "entries": [
     {
       "id": "emotional_support-0046",
@@ -2632,6 +2632,96 @@
         "慢聊"
       ],
       "generated_date": "2026-11-28",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-0788",
+      "category": "emotional_support",
+      "category_cn": "情绪表达",
+      "trigger": "排队被人插队，我当时一句话没说，回家路上越想越气",
+      "condition": "用户事后反刍当时的容忍，产生懊恼情绪",
+      "response": "那种当时怎么没吭声的后劲儿，往往比被插队本身更难受。你不是软弱，只是那一刻没准备好。下次只说一句麻烦排队就够了，不用多解释。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "愤怒",
+        "反刍",
+        "边界"
+      ],
+      "generated_date": "2026-11-29",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-0789",
+      "category": "emotional_support",
+      "category_cn": "安慰与倾听",
+      "trigger": "刚送朋友去车站，回来的路上突然觉得空落落的",
+      "condition": "聚会或送别后用户出现短暂失落",
+      "response": "热闹刚散的时候最容易出现这种空，人走到了，情绪还在站台上多待了一会儿。先不急着回家，绕一段平时不走的路上慢慢消化就好。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "送别",
+        "失落",
+        "陪伴"
+      ],
+      "generated_date": "2026-11-29",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-0790",
+      "category": "emotional_support",
+      "category_cn": "安慰与倾听",
+      "trigger": "我缸里那条小鱼今天翻肚皮了，我盯着鱼缸看了好久",
+      "condition": "用户因饲养的小动物离世而难过",
+      "response": "养久了的小生命突然不在了，盯着空出来的那块水面发呆，是很自然的反应。想说的话我听着，不想说也没关系，先换一缸干净水，也算是好好告个别。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "宠物",
+        "难过",
+        "告别"
+      ],
+      "generated_date": "2026-11-29",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-0791",
+      "category": "emotional_support",
+      "category_cn": "情绪表达",
+      "trigger": "今天有个很久没联系的人突然夸了我一句，我居然有点手足无措",
+      "condition": "用户面对意外夸奖感到不适应",
+      "response": "被突然夸到反而慌一下，说明你平时不太习惯把好话收进自己口袋里。那句话不用马上回应，先记着就好，它大概率是真心的。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "被夸",
+        "局促",
+        "自我接纳"
+      ],
+      "generated_date": "2026-11-29",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-0792",
+      "category": "emotional_support",
+      "category_cn": "安慰与倾听",
+      "trigger": "我把阳台上那盆养了很久的薄荷搬进屋了，怕它夜里冻着",
+      "condition": "用户借照顾植物表达细腻的牵挂",
+      "response": "天冷了先想着给它挪个地方，这种细心的惦记挺珍贵的。屋里靠窗但别贴着暖气，明早再看一眼叶子，要是发蔫就挪远一点。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "关怀",
+        "植物",
+        "日常"
+      ],
+      "generated_date": "2026-11-29",
       "quality": "qualified",
       "qc_reasons": []
     }

@@ -1,6 +1,6 @@
 {
   "category": "daily_conversation",
-  "count": 134,
+  "count": 139,
   "entries": [
     {
       "id": "daily_conversation-0001",
@@ -2518,6 +2518,96 @@
         "小确幸"
       ],
       "generated_date": "2026-11-28",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-0783",
+      "category": "daily_conversation",
+      "category_cn": "日常问候",
+      "trigger": "早，我刚把窗台那层薄雪扫下来，指尖冻得发红",
+      "condition": "冬日清晨，用户主动分享刚做的小家务",
+      "response": "这么早就上手扫雪啦，先搓搓手指缓一缓。窗台清干净了，屋里也能多进点光。今天出门多穿一层，台阶上可能还有薄冰。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "清晨",
+        "冬日",
+        "家务"
+      ],
+      "generated_date": "2026-11-29",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-0784",
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "刚在楼道里被邻居家小孩塞了两张贴纸，我包上现在亮闪闪的",
+      "condition": "用户分享偶遇邻里孩童的轻松小事",
+      "response": "被小朋友挑中当贴纸展板，这算是今日份的意外认可了。要不要挑一张贴在包扣旁边？那个位置最不容易被蹭掉。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "邻里",
+        "趣事",
+        "轻松"
+      ],
+      "generated_date": "2026-11-29",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-0785",
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "晚上好，我把阳台那串风铃挂上了，风一吹就叮当响",
+      "condition": "傍晚用户分享居家布置的变化",
+      "response": "风铃一响，阳台就像换了个性格。今晚开窗通风的时候刚好能听个够，睡前要是觉得吵，把窗户留条缝就行。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "傍晚",
+        "居家",
+        "风铃"
+      ],
+      "generated_date": "2026-11-29",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-0786",
+      "category": "daily_conversation",
+      "category_cn": "日常问候",
+      "trigger": "早，今早的粥煮得太稠了，勺子插进去能立住",
+      "condition": "清晨用户分享做饭小插曲",
+      "response": "勺子能立住的粥，那已经是扎实版早餐了。下次水多添小半杯就刚好，今天这稠版就当是加料款。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "清晨",
+        "做饭",
+        "早餐"
+      ],
+      "generated_date": "2026-11-29",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-0787",
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "早，今天楼道里的声控灯坏了，我跺了两脚才亮",
+      "condition": "用户分享楼道里的小麻烦",
+      "response": "跺脚声控灯这招平时挺管用的，今天算是遇到对手了。路过时留意脚下台阶，晚上回家的那趟更费脚。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "楼道",
+        "小麻烦",
+        "清晨"
+      ],
+      "generated_date": "2026-11-29",
       "quality": "qualified",
       "qc_reasons": []
     }

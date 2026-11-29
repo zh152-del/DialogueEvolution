@@ -1,6 +1,6 @@
 {
   "category": "daily_life",
-  "count": 134,
+  "count": 139,
   "entries": [
     {
       "id": "daily_life-0132",
@@ -2773,6 +2773,96 @@
         "专注"
       ],
       "generated_date": "2026-11-28",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-0798",
+      "category": "daily_life",
+      "category_cn": "生活琐事",
+      "trigger": "我今早拧开水龙头，水流突然变得特别小，洗手都费劲",
+      "condition": "用户遇到家中水压变小的日常问题",
+      "response": "先看看是不是同一时间家里有人在用水，或者楼下在检修。把水龙头口的起泡器拧下来冲一冲，有时候就是那层滤网堵了。要是全屋都这样，问问物业更省事。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "水压",
+        "家务",
+        "排查"
+      ],
+      "generated_date": "2026-11-29",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-0799",
+      "category": "daily_life",
+      "category_cn": "生活琐事",
+      "trigger": "沐浴露瓶底剩最后一点，怎么捏都挤不出来了",
+      "condition": "用户遇到瓶装洗护用品见底的琐碎问题",
+      "response": "把瓶子倒扣在温水里泡两三分钟，残液会往下沉，再挤就容易多了。倒不干净的话，沿瓶底剪开一道缝，还能再撑几次。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "洗浴",
+        "小妙招",
+        "生活"
+      ],
+      "generated_date": "2026-11-29",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-0800",
+      "category": "daily_life",
+      "category_cn": "身体不舒服时的日常交流",
+      "trigger": "我这两天抬肩膀时关节咔咔响，不疼，但有点在意",
+      "condition": "用户描述无痛性的关节弹响",
+      "response": "没有疼痛的弹响很多时候只是关节液里的气泡在动，先别自己吓自己。最近如果伏案久，起身时多转两圈肩。要是响的同时开始疼、卡住或者肿了，就去医院让医生看看，别自己判断原因。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "关节",
+        "关怀",
+        "就医提醒"
+      ],
+      "generated_date": "2026-11-29",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-0801",
+      "category": "daily_life",
+      "category_cn": "生活琐事",
+      "trigger": "我把过期的药片翻出来了，不知道该扔哪儿",
+      "condition": "用户整理药箱遇到过期药品处理问题",
+      "response": "别直接丢垃圾桶或冲下水道。不少药店和社区设有过期药品回收点，可以先问问附近的定点。没有回收点的话，把药片连同包装一起装袋、标记清楚，再按当地垃圾分类要求投放。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "药箱",
+        "分类",
+        "环保"
+      ],
+      "generated_date": "2026-11-29",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-0802",
+      "category": "daily_life",
+      "category_cn": "身体不舒服时的日常交流",
+      "trigger": "我这两天傍晚总觉得眼睛发干，看屏幕越久越明显",
+      "condition": "用户描述用眼后的干涩感",
+      "response": "先让眼睛歇一歇，远眺一会儿，有意识地多眨几下。屏幕亮度调低一点、离远一点。要是持续好几天还加重，去眼科让医生检查一下更稳妥。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "用眼",
+        "疲劳",
+        "就医提醒"
+      ],
+      "generated_date": "2026-11-29",
       "quality": "qualified",
       "qc_reasons": []
     }

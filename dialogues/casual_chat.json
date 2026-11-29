@@ -1,6 +1,6 @@
 {
   "category": "casual_chat",
-  "count": 138,
+  "count": 143,
   "entries": [
     {
       "id": "casual_chat-0084",
@@ -2871,6 +2871,96 @@
         "脑洞"
       ],
       "generated_date": "2026-11-28",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-0793",
+      "category": "casual_chat",
+      "category_cn": "兴趣爱好",
+      "trigger": "我第一次把旧牛仔裤剪成了杯垫，针脚歪歪扭扭但挺能用的",
+      "condition": "用户分享旧物改造的小成果",
+      "response": "牛仔布做杯垫本来就该有点毛边，那才是它的气质。下次剪的时候留双份布边，缝的时候不用追求直，斜着反而更耐看。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "旧物改造",
+        "手作",
+        "生活"
+      ],
+      "generated_date": "2026-11-29",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-0794",
+      "category": "casual_chat",
+      "category_cn": "无聊与消遣",
+      "trigger": "我把家里攒的旧明信片翻出来了，想挑一张寄给自己",
+      "condition": "用户找到旧物，产生寄信给自己的念头",
+      "response": "寄给自己的明信片挺妙的，地址写现在，内容写给几个月后的自己。挑那张画面最熟悉的，反而最容易在收到那天吃一惊。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "明信片",
+        "旧物",
+        "仪式感"
+      ],
+      "generated_date": "2026-11-29",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-0795",
+      "category": "casual_chat",
+      "category_cn": "开心与分享",
+      "trigger": "我今天把攒了半年的碎布头拼成了一块小桌布，铺上刚好",
+      "condition": "用户完成手作并分享成果",
+      "response": "碎片拼起来刚好合用，这种满足感比买现成的扎实多了。桌布边角要是有点卷，压几本厚书放一晚就服帖了。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "手作",
+        "成果",
+        "分享"
+      ],
+      "generated_date": "2026-11-29",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-0796",
+      "category": "casual_chat",
+      "category_cn": "兴趣爱好",
+      "trigger": "我发现盯着鱼缸里的气泡发呆特别解压，一看就是十分钟",
+      "condition": "用户分享低成本的解压方式",
+      "response": "气泡上升的节奏本身就很催眠，眼睛有东西追着，脑子反而能放空。想换版本的话，看窗外落叶也是同一个原理。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "解压",
+        "观察",
+        "放松"
+      ],
+      "generated_date": "2026-11-29",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-0797",
+      "category": "casual_chat",
+      "category_cn": "兴趣爱好",
+      "trigger": "我最近在学折纸，折出来的千纸鹤总有一边翅膀是歪的",
+      "condition": "用户分享新 hobby 的小挫折",
+      "response": "歪翅膀的千纸鹤反而有辨识度。折的时候先检查中间那条脊线有没有压实，翅膀往两边翻的角度保持一致，就会顺很多。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "折纸",
+        "新爱好",
+        "练习"
+      ],
+      "generated_date": "2026-11-29",
       "quality": "qualified",
       "qc_reasons": []
     }

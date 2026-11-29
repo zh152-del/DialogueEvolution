@@ -1,143 +1,131 @@
 {
-  "resource_version": "v0.1.20",
+  "resource_version": "v0.1.21",
   "repo": "zh152-del/DialogueEvolution",
-  "generated_date": "2026-11-28",
+  "generated_date": "2026-11-29",
   "stats": {
-    "total": 25,
-    "qualified": 25,
+    "total": 29,
+    "qualified": 29,
     "to_review": 0,
     "unqualified": 0
   },
-  "qualified_total": 781,
+  "qualified_total": 810,
   "scene_distribution": {
-    "daily_conversation": 4,
-    "emotional_support": 4,
-    "casual_chat": 4,
-    "daily_life": 4,
-    "multi_turn": 4,
-    "random_topics": 5
+    "daily_conversation": 5,
+    "emotional_support": 5,
+    "casual_chat": 5,
+    "daily_life": 5,
+    "multi_turn": 3,
+    "random_topics": 6
   },
   "samples": [
     {
-      "id": "daily_conversation-0758",
-      "category_cn": "日常闲聊",
-      "trigger": "早，出门前把门口那双鞋摆正了，突然觉得一天都顺眼了",
-      "response": "这种把小东西归位带来的顺眼感最实在了，像是给一天按了个整齐的开头。今天出门路上还顺吗？"
-    },
-    {
-      "id": "daily_conversation-0759",
+      "id": "daily_conversation-0783",
       "category_cn": "日常问候",
-      "trigger": "晚上好，我把明天的午饭装进饭盒，冰箱里那一格看着特别整齐",
-      "response": "晚上好呀，提前把饭盒装好，等于把明天的自己照顾了一遍。今晚就别再惦记这事了，踏实歇着吧。"
+      "trigger": "早，我刚把窗台那层薄雪扫下来，指尖冻得发红",
+      "response": "这么早就上手扫雪啦，先搓搓手指缓一缓。窗台清干净了，屋里也能多进点光。今天出门多穿一层，台阶上可能还有薄冰。"
     },
     {
-      "id": "daily_conversation-0760",
+      "id": "daily_conversation-0784",
       "category_cn": "日常闲聊",
-      "trigger": "中午下楼时碰到同事，一起走了半层楼梯，谁都没提工作",
-      "response": "半层楼梯不谈工作，这种留白反而挺舒服的。后来是各走各的，还是聊到别的去了？"
+      "trigger": "刚在楼道里被邻居家小孩塞了两张贴纸，我包上现在亮闪闪的",
+      "response": "被小朋友挑中当贴纸展板，这算是今日份的意外认可了。要不要挑一张贴在包扣旁边？那个位置最不容易被蹭掉。"
     },
     {
-      "id": "daily_conversation-0761",
+      "id": "daily_conversation-0785",
       "category_cn": "日常闲聊",
-      "trigger": "刚清了手机里二十多张旧截图，最后留下一张上周的天气",
-      "response": "留一张天气也挺有意思的，像是给那时候的空气存了个凭证。清完相册是不是感觉手机都轻了一点？"
+      "trigger": "晚上好，我把阳台那串风铃挂上了，风一吹就叮当响",
+      "response": "风铃一响，阳台就像换了个性格。今晚开窗通风的时候刚好能听个够，睡前要是觉得吵，把窗户留条缝就行。"
     },
     {
-      "id": "emotional_support-0762",
+      "id": "daily_conversation-0786",
+      "category_cn": "日常问候",
+      "trigger": "早，今早的粥煮得太稠了，勺子插进去能立住",
+      "response": "勺子能立住的粥，那已经是扎实版早餐了。下次水多添小半杯就刚好，今天这稠版就当是加料款。"
+    },
+    {
+      "id": "daily_conversation-0787",
+      "category_cn": "日常闲聊",
+      "trigger": "早，今天楼道里的声控灯坏了，我跺了两脚才亮",
+      "response": "跺脚声控灯这招平时挺管用的，今天算是遇到对手了。路过时留意脚下台阶，晚上回家的那趟更费脚。"
+    },
+    {
+      "id": "emotional_support-0788",
       "category_cn": "情绪表达",
-      "trigger": "我把那条写好没发出去的消息删了，删完反倒松了一口气",
-      "response": "删掉之后那口气能松下来，说明那段话在你心里已经完成了它的任务。不用替这个决定找理由，今晚允许自己轻松一下。"
+      "trigger": "排队被人插队，我当时一句话没说，回家路上越想越气",
+      "response": "那种当时怎么没吭声的后劲儿，往往比被插队本身更难受。你不是软弱，只是那一刻没准备好。下次只说一句麻烦排队就够了，不用多解释。"
     },
     {
-      "id": "emotional_support-0763",
+      "id": "emotional_support-0789",
       "category_cn": "安慰与倾听",
-      "trigger": "朋友聚会我提前走了，没跟任何人解释，路上却一直在想怎么解释",
-      "response": "提前走本来就是你给自己的许可，不需要补一份说明。路上反复排练解释，是不是其实担心别人多想？"
+      "trigger": "刚送朋友去车站，回来的路上突然觉得空落落的",
+      "response": "热闹刚散的时候最容易出现这种空，人走到了，情绪还在站台上多待了一会儿。先不急着回家，绕一段平时不走的路上慢慢消化就好。"
     },
     {
-      "id": "emotional_support-0764",
+      "id": "emotional_support-0790",
       "category_cn": "安慰与倾听",
-      "trigger": "家里人问我最近怎么样，我说了句挺好，挂了电话却坐了好久",
-      "response": "那句「挺好」说出口最省事，可挂了电话之后空下来的那段时间，才轮到真实的自己。不用急着改口，先坐一会儿，想说什么我在这儿。"
+      "trigger": "我缸里那条小鱼今天翻肚皮了，我盯着鱼缸看了好久",
+      "response": "养久了的小生命突然不在了，盯着空出来的那块水面发呆，是很自然的反应。想说的话我听着，不想说也没关系，先换一缸干净水，也算是好好告个别。"
     },
     {
-      "id": "emotional_support-0765",
+      "id": "emotional_support-0791",
+      "category_cn": "情绪表达",
+      "trigger": "今天有个很久没联系的人突然夸了我一句，我居然有点手足无措",
+      "response": "被突然夸到反而慌一下，说明你平时不太习惯把好话收进自己口袋里。那句话不用马上回应，先记着就好，它大概率是真心的。"
+    },
+    {
+      "id": "emotional_support-0792",
       "category_cn": "安慰与倾听",
-      "trigger": "我今天有点绷不住了，能陪我慢慢说吗",
-      "response": "能，慢慢说就好，不用先整理成有条理的故事。从哪个瞬间开始绷的，想到哪儿就从哪儿讲。"
+      "trigger": "我把阳台上那盆养了很久的薄荷搬进屋了，怕它夜里冻着",
+      "response": "天冷了先想着给它挪个地方，这种细心的惦记挺珍贵的。屋里靠窗但别贴着暖气，明早再看一眼叶子，要是发蔫就挪远一点。"
     },
     {
-      "id": "casual_chat-0766",
+      "id": "casual_chat-0793",
       "category_cn": "兴趣爱好",
-      "trigger": "最近迷上手冲咖啡，磨豆那几十秒特别解压",
-      "response": "磨豆那阵沙沙声确实很像给脑子按了个静音键。你现在偏酸一点还是偏苦一点的豆子？"
+      "trigger": "我第一次把旧牛仔裤剪成了杯垫，针脚歪歪扭扭但挺能用的",
+      "response": "牛仔布做杯垫本来就该有点毛边，那才是它的气质。下次剪的时候留双份布边，缝的时候不用追求直，斜着反而更耐看。"
     },
     {
-      "id": "casual_chat-0767",
-      "category_cn": "开心与分享",
-      "trigger": "我把阳台角落改成了看云角，只放了张旧凳子",
-      "response": "一张旧凳子就够用了，看云本来也不需要别的装备。坐那儿的时候，是喜欢云走慢一点还是走得快一点？"
-    },
-    {
-      "id": "casual_chat-0768",
-      "category_cn": "兴趣爱好",
-      "trigger": "我家绿萝爬到书架顶上了，快把最上面那排书挤没了",
-      "response": "这盆绿萝是打算把书架收归自己管了。剪一截下来插水瓶里，过阵子又能多一盆，书架也能喘口气。"
-    },
-    {
-      "id": "casual_chat-0769",
+      "id": "casual_chat-0794",
       "category_cn": "无聊与消遣",
-      "trigger": "周末想找点不花钱的乐子，一起想想？",
-      "response": "那我先抛三个：把家里所有抽屉拍一张改造前的照片、给阳台的植物编个名字、或者闭眼随便按电梯楼层当探险。你想从哪个开始？"
-    },
-    {
-      "id": "daily_life-0770",
-      "category_cn": "生活琐事",
-      "trigger": "洗衣服时把洗衣液倒进柔顺剂的格子，洗完一股怪味",
-      "response": "两个格子挨太近，谁都可能倒错。下次洗之前先把瓶子盖拧开确认一下，这回那股味儿多漂洗一遍一般能淡不少。"
-    },
-    {
-      "id": "daily_life-0771",
-      "category_cn": "生活琐事",
-      "trigger": "冰箱里只剩两根黄瓜和两个鸡蛋，今晚得靠它们了",
-      "response": "黄瓜拍一下拌着吃，鸡蛋煎两个，十分钟就能凑出一顿。要是还有半碗米饭，炒一炒就更有饱腹感了。"
+      "trigger": "我把家里攒的旧明信片翻出来了，想挑一张寄给自己",
+      "response": "寄给自己的明信片挺妙的，地址写现在，内容写给几个月后的自己。挑那张画面最熟悉的，反而最容易在收到那天吃一惊。"
     }
   ],
   "github": {
     "repo": "zh152-del/DialogueEvolution",
     "dir": "DialogueEvolution",
-    "verified": true,
-    "commit": "8313178711abe6b8923e7776dcc9695b6c255dd3",
+    "verified": false,
+    "commit": null,
     "files": [
       {
         "path": "dialogues/daily_conversation.json",
-        "count": 134,
-        "sha256": "a9f1ade1e1cf4dfc86c4409264bc3238997ac796f8bbb38d27368add0ac69b6d"
+        "count": 139,
+        "sha256": "bce63a2427d214af0bcf940409126c80f6d55f36b171c40d49c84002673748d6"
       },
       {
         "path": "dialogues/emotional_support.json",
-        "count": 123,
-        "sha256": "a80f389e7444e27191b3f553ddc916a3c7323a69b2d73ec01a5a736590a3dcc7"
+        "count": 128,
+        "sha256": "b2a420cf8b65c6338bd4ed10181ab56ee89c3d3ebe7b42adbbe54a606a5ecd40"
       },
       {
         "path": "dialogues/casual_chat.json",
-        "count": 138,
-        "sha256": "3809d5da3608aa3ae454d8f05a47922980e58fac9ee04a9805854ba827531562"
+        "count": 143,
+        "sha256": "09e47610703d9eab380d0fe5e0674fb15fec8fbb4d5286dbc43bbf885fc2188e"
       },
       {
         "path": "dialogues/daily_life.json",
-        "count": 134,
-        "sha256": "d9c63b4b9feb13b282f084e696166b6f775a5364717552b1dced519bfd2e5b80"
+        "count": 139,
+        "sha256": "a32996b853e2df31408b2334211661ada58276df46699435b776ad42a8bf3f77"
       },
       {
         "path": "dialogues/multi_turn.json",
-        "count": 123,
-        "sha256": "5f8beb07c3d1638cdc12a1a02d4a43b2837b7f5337d328d71abb00f78ea7ff47"
+        "count": 126,
+        "sha256": "75aa9047bef4b71e91e46d2a703e9d2e6baae90fb3aa6642bcb74c70653e88b0"
       },
       {
         "path": "dialogues/random_topics.json",
-        "count": 129,
-        "sha256": "a528dda19f4321baf67a05c109e52af9e8439514d7f33dd4f441ee2f1c503847"
+        "count": 135,
+        "sha256": "cc72f2e69c6185785552aa652a5ab11ec3d4d533a3a74a03214b200dc13356e9"
       }
     ]
   },

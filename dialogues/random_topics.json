@@ -1,6 +1,6 @@
 {
   "category": "random_topics",
-  "count": 129,
+  "count": 135,
   "entries": [
     {
       "id": "random_topics-0210",
@@ -2631,6 +2631,114 @@
         "日常"
       ],
       "generated_date": "2026-11-28",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-0806",
+      "category": "random_topics",
+      "category_cn": "随机话题探索",
+      "trigger": "我刚发现一个问题：为什么很多App都要我填生日",
+      "condition": "用户提出日常观察到的产品现象",
+      "response": "多数是为了按年龄层推送合适的内容和广告，也有的是做账号找回时的辅助信息。要是不想给真实日期，填一个自己记得住的替代日期就行。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "App",
+        "好奇",
+        "隐私"
+      ],
+      "generated_date": "2026-11-29",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-0807",
+      "category": "random_topics",
+      "category_cn": "表达不满",
+      "trigger": "有人把共享单车停在盲道上，我绕了一截，有点火大",
+      "condition": "用户对公共秩序问题表达不满",
+      "response": "这不是矫情，盲道被占就是会让人绕路。不少城市的共享单车应用里有车辆乱停放上报入口，拍张照提交，比自己生闷气管用。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "不满",
+        "公共秩序",
+        "行动建议"
+      ],
+      "generated_date": "2026-11-29",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-0808",
+      "category": "random_topics",
+      "category_cn": "寻求建议",
+      "trigger": "我想学点能在通勤路上听的东西，有什么建议吗",
+      "condition": "用户寻求利用碎片时间的自学建议",
+      "response": "通勤听东西的关键是不用盯屏幕：播客、有声书、外语听力都合适。先挑一个你本来就有兴趣的主题，单程时间定为一集的长度，坚持比信息密度重要。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "通勤",
+        "学习",
+        "建议"
+      ],
+      "generated_date": "2026-11-29",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-0809",
+      "category": "random_topics",
+      "category_cn": "用户不知道聊什么",
+      "trigger": "我今天不想聊自己，换个方向，你给个能聊十分钟的题目",
+      "condition": "用户希望转移话题但不愿主动提出",
+      "response": "那就聊如果周末突然多出半天假，最想把它花在哪种小事上——不用有意义，越琐碎越好接。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "不知道聊什么",
+        "起话题",
+        "轻松"
+      ],
+      "generated_date": "2026-11-29",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-0810",
+      "category": "random_topics",
+      "category_cn": "随机话题探索",
+      "trigger": "随机问一个：为什么有些人一紧张就想整理东西",
+      "condition": "用户提出行为心理类好奇问题",
+      "response": "整理是少数几件马上能看到结果的事，紧张时大脑会本能地找这种可控的小任务来稳住自己。所以那一刻你不是在拖延，是在给自己找抓手。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "心理",
+        "好奇",
+        "解释"
+      ],
+      "generated_date": "2026-11-29",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-0811",
+      "category": "random_topics",
+      "category_cn": "随机话题探索",
+      "trigger": "给我出个冷知识，最好是能在饭桌上随口说的那种",
+      "condition": "用户想要适合社交分享的轻松知识",
+      "response": "那说个真的：香蕉在植物学上算浆果，而草莓严格说不算。饭桌上抛这个最合适，有人较真时你也不容易被问倒。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "冷知识",
+        "社交",
+        "轻松"
+      ],
+      "generated_date": "2026-11-29",
       "quality": "qualified",
       "qc_reasons": []
     }
