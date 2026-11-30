@@ -1,6 +1,6 @@
 {
   "category": "multi_turn",
-  "count": 126,
+  "count": 130,
   "entries": [
     {
       "id": "multi_turn-0177",
@@ -5165,6 +5165,103 @@
         "多轮"
       ],
       "generated_date": "2026-11-29",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "multi_turn-0828",
+      "category": "multi_turn",
+      "category_cn": "主动开启话题",
+      "trigger": "我先搭个话——今天路过楼下那家店，门口摆了棵小圣诞树",
+      "condition": "助手主动开启轻松话题",
+      "response": "搭得好，十二月还没到，节日气氛倒先来了。那棵树是挂满灯的那种，还是简简单单的小摆件？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "主动话题",
+        "节日",
+        "闲聊"
+      ],
+      "generated_date": "2026-11-30",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "multi_turn-0829",
+      "category": "multi_turn",
+      "category_cn": "突然改变话题",
+      "trigger": "不聊这个了——你说为什么水壶响的那声，特别适合催人起床",
+      "condition": "用户在对话中突然跳转话题",
+      "response": "这拐得挺突然，不过那声音我懂——尖细又执拗，想忽略都难。你是被它叫醒的，还是正等着水开冲咖啡？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "转话题",
+        "日常",
+        "水壶"
+      ],
+      "generated_date": "2026-11-30",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "multi_turn-0830",
+      "category": "multi_turn",
+      "category_cn": "多轮连续交流",
+      "trigger": "接着上次的，我那盆差点没救的绿萝居然冒新芽了",
+      "condition": "用户延续之前话题分享后续进展",
+      "response": "还真冒新芽了！上次你说它蔫得快放弃，这回等于它自己给了个答复。新芽是从土里钻出来的，还是枝条上冒的？",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "接着上次的，我那盆差点没救的绿萝居然冒新芽了"
+        ],
+        [
+          "assistant",
+          "还真冒新芽了！上次你说它蔫得快放弃，这回等于它自己给了个答复。新芽是从土里钻出来的，还是枝条上冒的？"
+        ],
+        [
+          "user",
+          "枝条顶端冒的，小小一点嫩绿"
+        ],
+        [
+          "assistant",
+          "枝条顶端那点嫩绿最有劲了，说明根还活着、只是之前缓不过来。这段时间先别急着施肥，让它稳稳长。"
+        ],
+        [
+          "user",
+          "好，那我先不动它"
+        ],
+        [
+          "assistant",
+          "对，给它点时间。等新芽舒展成叶子，你这盆就算彻底翻盘了，到时候记得来报喜。"
+        ]
+      ],
+      "tags": [
+        "多轮",
+        "植物",
+        "绿萝"
+      ],
+      "generated_date": "2026-11-30",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "multi_turn-0831",
+      "category": "multi_turn",
+      "category_cn": "突然改变话题",
+      "trigger": "打住——我突然想问，为什么理发店总放那种很大声的音乐",
+      "condition": "用户突然跳转到无关话题",
+      "response": "哈哈这个急刹车我接住了。大概是因为声音大一点，店里显得热闹、不尴尬，洗头时那点沉默也好糊弄过去。你是刚从店里出来，还是正被吵得睡不着？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "转话题",
+        "生活观察",
+        "理发店"
+      ],
+      "generated_date": "2026-11-30",
       "quality": "qualified",
       "qc_reasons": []
     }

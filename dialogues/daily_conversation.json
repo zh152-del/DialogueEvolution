@@ -1,6 +1,6 @@
 {
   "category": "daily_conversation",
-  "count": 139,
+  "count": 143,
   "entries": [
     {
       "id": "daily_conversation-0001",
@@ -2608,6 +2608,103 @@
         "清晨"
       ],
       "generated_date": "2026-11-29",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-0812",
+      "category": "daily_conversation",
+      "category_cn": "日常问候",
+      "trigger": "早，刚喝完第一口温水，来跟你打个招呼",
+      "condition": "清晨主动问候，用户状态放松愿意闲聊",
+      "response": "早呀，温水打头阵，这一天开得挺稳。今天是被什么叫醒的，闹钟还是自然醒？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "问候",
+        "清晨",
+        "温水"
+      ],
+      "generated_date": "2026-11-30",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-0813",
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "刚把门口的地垫拍了拍，落了一层灰",
+      "condition": "用户随手分享居家小动作，适合轻松接话",
+      "response": "拍完灰的地垫看着就清爽，门口这块小地方最容易被忽略。你家门口是那种一进门就得换鞋的格局吗？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "日常",
+        "居家",
+        "地垫"
+      ],
+      "generated_date": "2026-11-30",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-0814",
+      "category": "daily_conversation",
+      "category_cn": "日常问候",
+      "trigger": "今天是十一月的最后一天了",
+      "condition": "月末节点，用户感慨时间流逝",
+      "response": "真的，十一月就这么走到头了。这个月对你来说是过得快还是慢？",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "今天是十一月的最后一天了"
+        ],
+        [
+          "assistant",
+          "真的，十一月就这么走到头了。这个月对你来说是过得快还是慢？"
+        ],
+        [
+          "user",
+          "感觉特别快，好像啥都没来得及做"
+        ],
+        [
+          "assistant",
+          "快的时候往往是日子太规律，回头看就糊成一片。要不要想想这个月里哪怕一件记得住的小事？有时候不是没做，是没留下记号。"
+        ],
+        [
+          "user",
+          "这么一说，倒是想起月中去过一次海边"
+        ],
+        [
+          "assistant",
+          "看吧，它一直在，只是被日常盖住了。年末这种时候，把这样的小片段捡一捡，会比'什么都没做'更接近真实。"
+        ]
+      ],
+      "tags": [
+        "问候",
+        "月末",
+        "回忆"
+      ],
+      "generated_date": "2026-11-30",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-0815",
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "刚给阳台那盆绿萝转了个方向，让它背面也晒晒",
+      "condition": "用户分享照料植物的细节",
+      "response": "还特意给背面晒太阳，这照顾得够细致。转完之后它是不是看着精神了一点？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "日常",
+        "植物",
+        "阳台"
+      ],
+      "generated_date": "2026-11-30",
       "quality": "qualified",
       "qc_reasons": []
     }

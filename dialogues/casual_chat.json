@@ -1,6 +1,6 @@
 {
   "category": "casual_chat",
-  "count": 143,
+  "count": 147,
   "entries": [
     {
       "id": "casual_chat-0084",
@@ -2961,6 +2961,103 @@
         "练习"
       ],
       "generated_date": "2026-11-29",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-0820",
+      "category": "casual_chat",
+      "category_cn": "开心与分享",
+      "trigger": "我第一次腌泡菜就成功了，酸辣刚刚好",
+      "condition": "用户分享下厨成果，情绪高涨",
+      "response": "第一次就腌出酸辣平衡，这手感太争气了！是萝卜还是白菜？腌菜这种事一旦成功，就特别容易上瘾。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "分享",
+        "下厨",
+        "泡菜"
+      ],
+      "generated_date": "2026-11-30",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-0821",
+      "category": "casual_chat",
+      "category_cn": "兴趣爱好",
+      "trigger": "我最近在收集各种树叶做标本，压在书里",
+      "condition": "用户分享新兴的收集爱好",
+      "response": "用书页压树叶，等于是把散步路上的颜色都存了下来。你是按形状收，还是按颜色分？",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "我最近在收集各种树叶做标本，压在书里"
+        ],
+        [
+          "assistant",
+          "用书页压树叶，等于把散步路上的颜色都存了下来。你是按形状收，还是按颜色分？"
+        ],
+        [
+          "user",
+          "按颜色，现在红的那本快夹满了"
+        ],
+        [
+          "assistant",
+          "红色那本翻起来应该特别好看，一整页都是秋天。压的时候记得在叶子下面垫张吸水纸，过几天换一次，不容易发霉变黑。"
+        ],
+        [
+          "user",
+          "好，我回头找找有没有吸水纸"
+        ],
+        [
+          "assistant",
+          "找不到的话，干净的厨房纸也能顶一阵。等你攒够一本，可以挑几片夹进相框，比一直压在书里更经得起翻。"
+        ]
+      ],
+      "tags": [
+        "兴趣",
+        "标本",
+        "树叶"
+      ],
+      "generated_date": "2026-11-30",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-0822",
+      "category": "casual_chat",
+      "category_cn": "无聊与消遣",
+      "trigger": "无聊到把手机联系人按姓氏重新排了一遍",
+      "condition": "用户极度无聊找消遣",
+      "response": "这属于无聊到一定段位才会干的事，我差点笑出声。排完有没有顺便发现，有几个名字你都快想不起是谁了？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "无聊",
+        "消遣",
+        "整理"
+      ],
+      "generated_date": "2026-11-30",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-0823",
+      "category": "casual_chat",
+      "category_cn": "开心与分享",
+      "trigger": "今天收到一张很久没联系的朋友寄来的明信片",
+      "condition": "用户收到意外惊喜，想分享喜悦",
+      "response": "在满是电子消息的日子里收到一张手写明信片，那种分量太特别了。上面写了什么，是简短几句还是满满一面？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "分享",
+        "明信片",
+        "惊喜"
+      ],
+      "generated_date": "2026-11-30",
       "quality": "qualified",
       "qc_reasons": []
     }

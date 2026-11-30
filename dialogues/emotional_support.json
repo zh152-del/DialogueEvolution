@@ -1,6 +1,6 @@
 {
   "category": "emotional_support",
-  "count": 128,
+  "count": 132,
   "entries": [
     {
       "id": "emotional_support-0046",
@@ -2722,6 +2722,103 @@
         "日常"
       ],
       "generated_date": "2026-11-29",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-0816",
+      "category": "emotional_support",
+      "category_cn": "安慰与倾听",
+      "trigger": "年末了，突然有点慌，觉得今年什么都没做成",
+      "condition": "年末节点产生盘点式自我怀疑，需要被接住情绪",
+      "response": "年末这种'盘点式'的慌特别常见，好像一年必须交出份漂亮答卷。可你此刻能停下来回头看，本身就不是原地踏步。要不要先说说，今年有没有哪件事是你一开始没把握、后来还是撑过来了的？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "安慰",
+        "年末",
+        "自我怀疑"
+      ],
+      "generated_date": "2026-11-30",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-0817",
+      "category": "emotional_support",
+      "category_cn": "情绪表达",
+      "trigger": "今天被一句'你还好吗'问得鼻子一酸",
+      "condition": "用户被简单关心触动，情绪脆弱",
+      "response": "有时候越是一句轻轻的关心，越容易戳中硬撑了很久的地方。鼻子酸就让它酸一会儿，不用急着解释。愿意的话，跟我说说是不是很久没被这样好好问过了？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "情绪",
+        "被关心",
+        "感动"
+      ],
+      "generated_date": "2026-11-30",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-0818",
+      "category": "emotional_support",
+      "category_cn": "安慰与倾听",
+      "trigger": "我知道自己不该焦虑，可就是控制不住",
+      "condition": "用户因焦虑而自责，陷入二次内耗",
+      "response": "'不该焦虑'这个念头，往往比焦虑本身更磨人——它等于让你在难受之外，再给自己加一条。焦虑不是你想不想的问题，它是身体在发信号。先别跟它较劲，它来了就让它坐一会儿。",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "我知道自己不该焦虑，可就是控制不住"
+        ],
+        [
+          "assistant",
+          "'不该焦虑'这个念头，往往比焦虑本身更磨人——等于让你在难受之外再给自己加一条。先别跟它较劲，它来了就让它坐一会儿。"
+        ],
+        [
+          "user",
+          "可是越想放松，心里越绷得紧"
+        ],
+        [
+          "assistant",
+          "因为'我要放松'也是一种任务，脑子一听任务就又上劲了。要不换个方向：不追求放松，先把注意力放到手上正在做的一件小事上，比如倒杯水、把桌子擦一下。"
+        ],
+        [
+          "user",
+          "嗯，我去倒杯水"
+        ],
+        [
+          "assistant",
+          "去吧，慢慢倒。水凉了热了都行，这一杯的重点是让你从'跟自己较劲'里挪开一小会儿。我在。"
+        ]
+      ],
+      "tags": [
+        "安慰",
+        "焦虑",
+        "自我接纳"
+      ],
+      "generated_date": "2026-11-30",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-0819",
+      "category": "emotional_support",
+      "category_cn": "情绪表达",
+      "trigger": "被人夸了，我第一反应居然是不敢当",
+      "condition": "面对赞美感到不自在，触及自我价值感",
+      "response": "被夸到愣一下，多半是因为你平时很少把这些好话收进自己口袋。可那句夸奖大概率是真心话。下次不妨先说声谢谢，不急着否认，让它在你身上多停一会儿。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "情绪",
+        "被夸",
+        "自我价值"
+      ],
+      "generated_date": "2026-11-30",
       "quality": "qualified",
       "qc_reasons": []
     }

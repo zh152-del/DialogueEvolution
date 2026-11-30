@@ -1,6 +1,6 @@
 {
   "category": "random_topics",
-  "count": 135,
+  "count": 139,
   "entries": [
     {
       "id": "random_topics-0210",
@@ -2739,6 +2739,103 @@
         "轻松"
       ],
       "generated_date": "2026-11-29",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-0832",
+      "category": "random_topics",
+      "category_cn": "随机话题探索",
+      "trigger": "突然好奇，为什么一年的最后几天总觉得过得特别慢",
+      "condition": "用户对日常现象产生好奇",
+      "response": "大概因为那几天你总在看日子、数着还剩多少，注意力全在'什么时候结束'上，每一刻就被拉长了。真到了假期中段，又会嗖地过去。你这两天是不是也在倒计时？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "探索",
+        "时间",
+        "好奇"
+      ],
+      "generated_date": "2026-11-30",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-0833",
+      "category": "random_topics",
+      "category_cn": "用户寻求建议",
+      "trigger": "我想开始记账，但每次坚持三天就断了，有办法吗",
+      "condition": "用户寻求习惯养成建议",
+      "response": "三天就断，多半是记太细了——每笔都填分类、金额、备注，一想就累。可以先只记'今天花了多少'这一个总数，晚上花十秒记下来就行。门槛压到最低，连续记一周再考虑要不要加细节。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "建议",
+        "记账",
+        "习惯"
+      ],
+      "generated_date": "2026-11-30",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-0834",
+      "category": "random_topics",
+      "category_cn": "用户表达不满",
+      "trigger": "共享充电宝借了十分钟，扣了我一整天的钱",
+      "condition": "用户遭遇消费纠纷，情绪不满",
+      "response": "借十分钟按一整天算，这确实离谱，火大很正常。先截图记下借还时间和扣费金额，在对应平台里申请计费异议，通常能退回多扣的部分；下次归还时确认一下落锁和结束计费的提示再走。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "不满",
+        "消费",
+        "维权"
+      ],
+      "generated_date": "2026-11-30",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-0835",
+      "category": "random_topics",
+      "category_cn": "随机话题探索",
+      "trigger": "给我讲个能在睡前听的、不烧脑的小知识",
+      "condition": "用户想听轻松内容助眠",
+      "response": "那就来个安静的：蜗牛的牙齿长在舌头上，多到成千上万，它啃叶子其实是用那张带齿的舌头刮。听着没什么波澜，正好催眠。",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "给我讲个能在睡前听的、不烧脑的小知识"
+        ],
+        [
+          "assistant",
+          "那就来个安静的：蜗牛的牙齿长在舌头上，多到成千上万，啃叶子其实是用那张带齿的舌头刮。听着没什么波澜，正好催眠。"
+        ],
+        [
+          "user",
+          "再讲一个，越无聊越好"
+        ],
+        [
+          "assistant",
+          "好，那说海獭：它们睡觉会手牵手，怕睡着被水流冲散；找不到同伴时，就把海带缠在身上当锚。是不是听着就很安稳。"
+        ],
+        [
+          "user",
+          "有点困了"
+        ],
+        [
+          "assistant",
+          "那就别再开新话题了，慢慢躺好。晚安，明天想听随时来。"
+        ]
+      ],
+      "tags": [
+        "探索",
+        "冷知识",
+        "助眠"
+      ],
+      "generated_date": "2026-11-30",
       "quality": "qualified",
       "qc_reasons": []
     }

@@ -1,6 +1,6 @@
 {
   "category": "daily_life",
-  "count": 139,
+  "count": 143,
   "entries": [
     {
       "id": "daily_life-0132",
@@ -2863,6 +2863,104 @@
         "就医提醒"
       ],
       "generated_date": "2026-11-29",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-0824",
+      "category": "daily_life",
+      "category_cn": "生活琐事",
+      "trigger": "新买的晾衣架装好了，阳台终于不挤了",
+      "condition": "用户完成一件家居改善，心情轻松",
+      "response": "阳台腾出空间那一刻肯定特别舒坦，晾衣服也不用再侧着身子了。你是落地那种还是挂墙上的？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "生活",
+        "家居",
+        "收纳"
+      ],
+      "generated_date": "2026-11-30",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-0825",
+      "category": "daily_life",
+      "category_cn": "身体不舒服时的日常交流",
+      "trigger": "这两天晨起手指有点发僵，活动几下才松开",
+      "condition": "用户描述轻微身体不适，需关怀但避免诊断",
+      "response": "早上起来发僵、活动一下又松开，这种情况挺常见的，先别自己吓自己。日常注意手部保暖、别一醒来就用力攥东西，观察几天。要是发僵的时间越来越长，或者伴随疼、肿，还是去医院让医生当面看看更放心。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "健康",
+        "手指",
+        "关怀就医"
+      ],
+      "generated_date": "2026-11-30",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-0826",
+      "category": "daily_life",
+      "category_cn": "生活琐事",
+      "trigger": "燃气灶打火要打好几下才着，有点烦",
+      "condition": "用户遇到厨具小故障",
+      "response": "打着火要等好几下，确实急人。先看看点火针是不是潮了或者沾了油，擦干试试；要是还这样，可能是电池快没电了，换节电池往往就好了。弄之前记得先关总阀、开窗通风。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "生活",
+        "燃气灶",
+        "小故障"
+      ],
+      "generated_date": "2026-11-30",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-0827",
+      "category": "daily_life",
+      "category_cn": "身体不舒服时的日常交流",
+      "trigger": "这两天一熬夜牙龈就肿，刷牙还出血",
+      "condition": "用户描述牙龈问题，需提醒作息与就医，不给用药剂量",
+      "response": "一熬夜就肿、刷牙出血，这俩凑一块确实让人有点在意。先别急着下结论，这两天把作息稳一稳、刷牙轻一点，观察看看。",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "这两天一熬夜牙龈就肿，刷牙还出血"
+        ],
+        [
+          "assistant",
+          "一熬夜就肿、刷牙出血，这俩凑一块确实让人在意。先别急着下结论，这两天把作息稳一稳、刷牙轻一点，观察看看。"
+        ],
+        [
+          "user",
+          "我最近确实天天熬到一两点"
+        ],
+        [
+          "assistant",
+          "那这个节奏身体肯定有反应。先试着提前半小时睡，连续几天看看牙龈是不是安分些。软毛牙刷、别太用力横着刷，也能少刺激。"
+        ],
+        [
+          "user",
+          "嗯，我尽量早点睡"
+        ],
+        [
+          "assistant",
+          "好，不急，一点点来。要是肿和出血持续一周以上都没好转，别拖着，去口腔科让医生看看更稳妥。"
+        ]
+      ],
+      "tags": [
+        "健康",
+        "牙龈",
+        "作息",
+        "关怀就医"
+      ],
+      "generated_date": "2026-11-30",
       "quality": "qualified",
       "qc_reasons": []
     }
