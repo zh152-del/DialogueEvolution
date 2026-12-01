@@ -1,6 +1,6 @@
 {
   "category": "random_topics",
-  "count": 139,
+  "count": 143,
   "entries": [
     {
       "id": "random_topics-0210",
@@ -2836,6 +2836,96 @@
         "助眠"
       ],
       "generated_date": "2026-11-30",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-0856",
+      "category": "random_topics",
+      "category_cn": "随机话题探索",
+      "trigger": "突然好奇，为什么有些人睡觉会把被子卷成一个筒",
+      "condition": "用户提出轻松的随机好奇话题",
+      "response": "哈哈这个画面太熟了。多半是怕半夜漏风着凉，身体自己找了个最省事的『包裹式』睡法，蜷起来也更有安全感。你是那种把自己卷成寿司的人吗？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "随机话题探索",
+        "睡眠",
+        "趣谈"
+      ],
+      "generated_date": "2026-12-01",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-0857",
+      "category": "random_topics",
+      "category_cn": "表达不满",
+      "trigger": "网约车司机绕了远路，我看着导航里程一点点往上加",
+      "condition": "用户表达对服务的不满",
+      "response": "看着里程往上涨那种无力感太烦了，人还坐在车里，说也不是、不说也憋屈。下次上车先确认路线，发现绕路可以当场客气地问一句；真被多收了，保留行程记录在平台申诉就行。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "表达不满",
+        "出行",
+        "维权"
+      ],
+      "generated_date": "2026-12-01",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-0858",
+      "category": "random_topics",
+      "category_cn": "寻求建议",
+      "trigger": "我想学做饭，但一想到洗碗就不想开始了，怎么破",
+      "condition": "用户寻求克服拖延的实际建议",
+      "response": "煮面挺好，还能顺手加个蛋和一把青菜。你就定个『一周两顿』的小目标，别一上来天天做，先把『做完了也很快收拾好』这个正反馈攒起来。",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "我想学做饭，但一想到洗碗就不想开始了，怎么破"
+        ],
+        [
+          "assistant",
+          "太真实了，很多人卡在『做饭十分钟、洗碗半小时』这笔账上。先从一口锅、一个碗的菜开始，比如煎个蛋、煮个面，把洗碗成本压到最低。"
+        ],
+        [
+          "user",
+          "那我第一周就煮面试试"
+        ],
+        [
+          "assistant",
+          "煮面挺好，还能顺手加个蛋和一把青菜。你就定个『一周两顿』的小目标，别一上来天天做，先把『做完了也很快收拾好』这个正反馈攒起来。"
+        ]
+      ],
+      "tags": [
+        "寻求建议",
+        "做饭",
+        "克服拖延"
+      ],
+      "generated_date": "2026-12-01",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-0859",
+      "category": "random_topics",
+      "category_cn": "寻求建议",
+      "trigger": "我想周末去爬山，但一个人又怕无聊，给点建议？",
+      "condition": "用户就周末安排寻求建议",
+      "response": "一个人爬山其实挺舒服的，节奏全由自己定。怕无聊的话，给自己找个『任务』：录段沿途的声音、拍同一种树，或者挑条短一点的路线慢慢走。记得把行程告诉家人、天黑前下山就稳了。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "寻求建议",
+        "爬山",
+        "周末安排",
+        "安全"
+      ],
+      "generated_date": "2026-12-01",
       "quality": "qualified",
       "qc_reasons": []
     }

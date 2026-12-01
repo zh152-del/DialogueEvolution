@@ -1,6 +1,6 @@
 {
   "category": "daily_life",
-  "count": 143,
+  "count": 147,
   "entries": [
     {
       "id": "daily_life-0132",
@@ -2961,6 +2961,97 @@
         "关怀就医"
       ],
       "generated_date": "2026-11-30",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-0848",
+      "category": "daily_life",
+      "category_cn": "生活琐事",
+      "trigger": "我给家里的门把手都贴了防撞条，晚上开关门动静小多了",
+      "condition": "用户分享家居小改造",
+      "response": "防撞条这种几块钱的小东西，效果常常惊喜。晚上开关门没声响，家里人睡觉也不容易被吵醒。你是被哪次『砰』的一声给惊到才想起来弄的？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "生活琐事",
+        "家居",
+        "防撞"
+      ],
+      "generated_date": "2026-12-01",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-0849",
+      "category": "daily_life",
+      "category_cn": "生活琐事",
+      "trigger": "我给充电线缠了个理线器，桌面总算不乱了",
+      "condition": "用户分享收纳整理的小改动",
+      "response": "桌面一清爽，坐下来的心情都不一样。理线器这东西一用就回不去，就是买之前老觉得没必要。你现在桌上还剩哪根线最难驯服？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "生活琐事",
+        "收纳",
+        "桌面"
+      ],
+      "generated_date": "2026-12-01",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-0850",
+      "category": "daily_life",
+      "category_cn": "身体不舒服时的日常交流",
+      "trigger": "右眼皮这两天一直跳，我有点在意，又怕自己想太多",
+      "condition": "用户描述轻微身体现象并表达担忧",
+      "response": "那先别急着往坏处想。你留意几天，如果跳一直不停或者眼睛发红、视力有变化，就去眼科看看，让医生检查更放心。这几天记得多眨眼。",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "右眼皮这两天一直跳，我有点在意，又怕自己想太多"
+        ],
+        [
+          "assistant",
+          "能感觉到你有点在意。最近是不是睡得少或者盯屏幕久了？先让眼睛歇一歇、热敷一下看看。"
+        ],
+        [
+          "user",
+          "这两天天天对着电脑，是挺久的"
+        ],
+        [
+          "assistant",
+          "那先别急着往坏处想。你留意几天，如果跳一直不停或者眼睛发红、视力有变化，就去眼科看看，让医生检查更放心。这几天记得多眨眼。"
+        ]
+      ],
+      "tags": [
+        "身体不舒服",
+        "眼部",
+        "关怀",
+        "就医提醒"
+      ],
+      "generated_date": "2026-12-01",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-0851",
+      "category": "daily_life",
+      "category_cn": "身体不舒服时的日常交流",
+      "trigger": "今晚一躺下鼻子就堵，只能张着嘴呼吸，有点烦",
+      "condition": "用户描述夜间鼻塞，需要关怀与一般建议",
+      "response": "躺着就堵、坐起来又通，这种最影响睡觉了。睡前把枕头垫高一点、屋里别太干，先让自己能顺过气。要是连着好几天都这样、或者越来越重，去看一下耳鼻喉更踏实，别自己扛着。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "身体不舒服",
+        "鼻塞",
+        "睡眠",
+        "就医提醒"
+      ],
+      "generated_date": "2026-12-01",
       "quality": "qualified",
       "qc_reasons": []
     }

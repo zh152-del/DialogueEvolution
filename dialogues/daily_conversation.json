@@ -1,6 +1,6 @@
 {
   "category": "daily_conversation",
-  "count": 143,
+  "count": 147,
   "entries": [
     {
       "id": "daily_conversation-0001",
@@ -2705,6 +2705,78 @@
         "阳台"
       ],
       "generated_date": "2026-11-30",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-0836",
+      "category": "daily_conversation",
+      "category_cn": "日常问候",
+      "trigger": "早，刚擦完窗台，指尖还沾着点灰",
+      "condition": "清晨用户主动问候并随手分享一个小动作",
+      "response": "早呀～擦窗台这种边角活最容易被忽略，你一起床就顺手收拾了，开头就很利落。指尖那点灰别忘洗一下，今天想先做点什么？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "日常问候",
+        "清晨",
+        "生活小动作"
+      ],
+      "generated_date": "2026-12-01",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-0837",
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "把早餐的牛奶换成了豆浆，喝第一口还有点不习惯",
+      "condition": "用户分享饮食习惯的小改变",
+      "response": "换口味那几天就是这样的，舌头还记着老味道。豆浆那股豆香其实挺耐喝的，喝上两三天说不定就顺口了。是单纯想换换口味，还是喝了牛奶不太舒服？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "日常闲聊",
+        "饮食习惯",
+        "早餐"
+      ],
+      "generated_date": "2026-12-01",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-0838",
+      "category": "daily_conversation",
+      "category_cn": "日常问候",
+      "trigger": "晚上好，刚把客厅的灯调暗了一档，准备窝着了",
+      "condition": "夜晚用户主动问候并描述放松状态",
+      "response": "晚上好～把灯调暗这一下，屋子立刻就从『白天』切到『晚上』了。这种小开关特别管用，窝着就好好歇会儿，今天有想追的剧或者想聊的没？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "日常问候",
+        "夜晚",
+        "放松"
+      ],
+      "generated_date": "2026-12-01",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-0839",
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "刚路过小区花园，看见有人在给月季剪枝，动作特别轻",
+      "condition": "用户分享路上观察到的生活片段",
+      "response": "剪枝是得轻点儿，月季枝条脆，下手重了容易伤到芽点。能有耐心蹲那儿慢慢弄的人，多半挺爱侍弄花草的。你自己在阳台也养了花吗？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "日常闲聊",
+        "观察",
+        "园艺"
+      ],
+      "generated_date": "2026-12-01",
       "quality": "qualified",
       "qc_reasons": []
     }

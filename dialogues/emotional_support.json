@@ -1,6 +1,6 @@
 {
   "category": "emotional_support",
-  "count": 132,
+  "count": 136,
   "entries": [
     {
       "id": "emotional_support-0046",
@@ -2819,6 +2819,96 @@
         "自我价值"
       ],
       "generated_date": "2026-11-30",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-0840",
+      "category": "emotional_support",
+      "category_cn": "情绪表达",
+      "trigger": "明明是件小事，我却对着它生了一晚上的闷气",
+      "condition": "用户因小事产生持续情绪，需要被理解",
+      "response": "能憋一整晚的，多半不是冲那件小事本身，而是它刚好戳中了你最近攒着的什么东西。你不用急着给它找理由，我先陪你把这口气顺一顺——现在还在气头上吗？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "情绪表达",
+        "闷气",
+        "情绪觉察"
+      ],
+      "generated_date": "2026-12-01",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-0841",
+      "category": "emotional_support",
+      "category_cn": "安慰与倾听",
+      "trigger": "我明明没做错什么，却要先低头道歉，心里特别憋屈",
+      "condition": "用户因被迫让步感到委屈，需要认可与倾听",
+      "response": "先低头不代表错在你，很多时候只是谁更想让这事儿快点过去。憋屈的是，本来该被好好对待的是你，结果还得分那份体面。你要是想说说到底怎么回事，我听着；不想说也没关系。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "安慰与倾听",
+        "委屈",
+        "关系"
+      ],
+      "generated_date": "2026-12-01",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-0842",
+      "category": "emotional_support",
+      "category_cn": "安慰与倾听",
+      "trigger": "我家狗老了，走路越来越慢，我一边希望它少受罪一边又怕那一天",
+      "condition": "用户面对宠物衰老的复杂情绪，需要温柔陪伴",
+      "response": "那块垫子对它来说就是整个世界的中心了。它选了个最舒服的方式过老年的日子，这本身挺让人安心的。你这些天一直照顾它，也记得让自己歇一歇。",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "我家狗老了，走路越来越慢，我一边希望它少受罪一边又怕那一天"
+        ],
+        [
+          "assistant",
+          "听着就让人心里发紧。它慢慢走，你慢慢陪，这种日子其实很珍贵。你愿意的话，跟我说说它现在最爱的那件小事是什么？"
+        ],
+        [
+          "user",
+          "它现在就爱趴在阳台那块垫子上晒太阳，挪都懒得挪"
+        ],
+        [
+          "assistant",
+          "那块垫子对它来说就是整个世界的中心了。它选了个最舒服的方式过老年的日子，这本身挺让人安心的。你这些天一直照顾它，也记得让自己歇一歇。"
+        ]
+      ],
+      "tags": [
+        "安慰与倾听",
+        "宠物",
+        "衰老",
+        "陪伴"
+      ],
+      "generated_date": "2026-12-01",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-0843",
+      "category": "emotional_support",
+      "category_cn": "情绪表达",
+      "trigger": "别人都忙着往前冲，我却只想停下来歇一歇，还为此觉得自己不够上进",
+      "condition": "用户因想休息而产生自责",
+      "response": "想歇一歇是身体的正常信号，不是不上进。一直绷着不松的人，反而更容易在中途垮掉。你不是落后，只是这会儿需要喘口气——歇够了想动的时候，脚自然会动的。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "情绪表达",
+        "自责",
+        "休息"
+      ],
+      "generated_date": "2026-12-01",
       "quality": "qualified",
       "qc_reasons": []
     }

@@ -1,6 +1,6 @@
 {
   "category": "casual_chat",
-  "count": 147,
+  "count": 151,
   "entries": [
     {
       "id": "casual_chat-0084",
@@ -3058,6 +3058,78 @@
         "惊喜"
       ],
       "generated_date": "2026-11-30",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-0844",
+      "category": "casual_chat",
+      "category_cn": "开心与分享",
+      "trigger": "我第一次把年糕炒得不粘锅了，还歪歪扭扭摆了个盘",
+      "condition": "用户分享下厨的小成就",
+      "response": "年糕不粘锅可是个技术活，锅温和油量差一点就黏成一片了。歪歪扭扭摆盘反而有家常的可爱劲儿，自己做的看着就香。下次打算试什么口味的？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "开心与分享",
+        "做饭",
+        "成就感"
+      ],
+      "generated_date": "2026-12-01",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-0845",
+      "category": "casual_chat",
+      "category_cn": "兴趣爱好",
+      "trigger": "我最近开始学着吹口琴，虽然还只会吹一小段",
+      "condition": "用户分享新学的乐器爱好",
+      "response": "口琴这东西入门快，但要吹得干净又稳，气息得练上一阵。能吹完整一小段已经很棒了，很多人卡在吹响那一下就放弃了。练的是哪首曲子？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "兴趣爱好",
+        "口琴",
+        "音乐"
+      ],
+      "generated_date": "2026-12-01",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-0846",
+      "category": "casual_chat",
+      "category_cn": "无聊与消遣",
+      "trigger": "闲着没事，我试着单脚站了半分钟，结果第三秒就开始晃",
+      "condition": "用户在无聊中尝试小挑战",
+      "response": "哈哈第三秒就晃太真实了，人的平衡感比想象中差得多。这个其实练几天就有明显进步，闭眼站会更难——不过你要是练着站着摔了，可别怪我没提醒。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "无聊与消遣",
+        "小挑战",
+        "平衡"
+      ],
+      "generated_date": "2026-12-01",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-0847",
+      "category": "casual_chat",
+      "category_cn": "开心与分享",
+      "trigger": "健身卡办了一年，今天终于第一次去打卡，还拍了张器械照",
+      "condition": "用户分享终于开始行动",
+      "response": "卡办了一年今天才第一次用，这张器械照值得留着——它是『开始』的凭证。第一回不用给自己定太高的量，把动作做对、别练伤了，比练多久都重要。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "开心与分享",
+        "健身",
+        "开始行动"
+      ],
+      "generated_date": "2026-12-01",
       "quality": "qualified",
       "qc_reasons": []
     }
