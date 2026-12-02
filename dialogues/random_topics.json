@@ -1,6 +1,6 @@
 {
   "category": "random_topics",
-  "count": 143,
+  "count": 148,
   "entries": [
     {
       "id": "random_topics-0210",
@@ -2926,6 +2926,96 @@
         "安全"
       ],
       "generated_date": "2026-12-01",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-0884",
+      "category": "random_topics",
+      "category_cn": "用户不知道聊什么",
+      "trigger": "话说不出口，但又不舍得就这么结束对话",
+      "condition": "用户想继续对话但没有话题",
+      "response": "那就不结束，就这么待着也挺好。想不出话题的时候，我抛个简单的：今天有没有哪个瞬间，让你稍微笑了一下？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "用户不知道聊什么",
+        "陪伴",
+        "开场"
+      ],
+      "generated_date": "2026-12-02",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-0885",
+      "category": "random_topics",
+      "category_cn": "随机话题探索",
+      "trigger": "突然好奇，为什么有时候越累反而越睡不着",
+      "condition": "用户对失眠现象好奇",
+      "response": "这叫累过头了，身体太兴奋反而关不了机，就像跑完步的腿停不下来。睡前别刷手机、把灯调暗，让身体慢慢收到可以休息了的信号。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "随机话题探索",
+        "睡眠",
+        "好奇"
+      ],
+      "generated_date": "2026-12-02",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-0886",
+      "category": "random_topics",
+      "category_cn": "表达不满",
+      "trigger": "点了个外卖，备注少放辣，结果辣得我直喝水",
+      "condition": "用户对外卖不满",
+      "response": "备注写了还这么辣，商家怕是把少放辣当成了意思一下。下回直接写完全不放辣，或者打电话说一声更保险。这顿先用牛奶压一压，比水管用。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "表达不满",
+        "外卖",
+        "吐槽"
+      ],
+      "generated_date": "2026-12-02",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-0887",
+      "category": "random_topics",
+      "category_cn": "寻求建议",
+      "trigger": "我想每天早起半小时，可闹钟一响就按掉了，有办法吗",
+      "condition": "用户寻求早起建议",
+      "response": "把闹钟放远一点，逼自己下床去关，是最好使的一招。再给自己一个早起的甜头，比如那半小时专门用来吃喜欢的早餐。头几天最难，撑过一周就成习惯了。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "寻求建议",
+        "早起",
+        "习惯"
+      ],
+      "generated_date": "2026-12-02",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-0888",
+      "category": "random_topics",
+      "category_cn": "随机话题探索",
+      "trigger": "为什么有些人一到冬天就特别想吃热的甜食",
+      "condition": "用户对季节性饮食偏好好奇",
+      "response": "天冷身体想攒点热量，甜的又最快给到那种满足感，两个凑一块儿就成了冬天的执念。热巧克力、烤红薯这类又暖又甜的，确实很难拒绝。你最近馋哪种？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "随机话题探索",
+        "冬天",
+        "食物"
+      ],
+      "generated_date": "2026-12-02",
       "quality": "qualified",
       "qc_reasons": []
     }

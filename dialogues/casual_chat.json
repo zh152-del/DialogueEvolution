@@ -1,6 +1,6 @@
 {
   "category": "casual_chat",
-  "count": 151,
+  "count": 155,
   "entries": [
     {
       "id": "casual_chat-0084",
@@ -3130,6 +3130,78 @@
         "开始行动"
       ],
       "generated_date": "2026-12-01",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-0870",
+      "category": "casual_chat",
+      "category_cn": "开心与分享",
+      "trigger": "我第一次把红薯烤出了蜜汁，掰开还流糖油",
+      "condition": "用户分享烹饪小成功",
+      "response": "烤到流蜜汁的红薯，那成就感直接拉满。是什么品种，烤了多久？这种热乎乎的甜，捧在手里就觉得冬天也没那么冷了。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "开心与分享",
+        "烹饪",
+        "美食"
+      ],
+      "generated_date": "2026-12-02",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-0871",
+      "category": "casual_chat",
+      "category_cn": "兴趣爱好",
+      "trigger": "最近开始学盲打，手指在键盘上自己找位置，还挺上瘾",
+      "condition": "用户分享新技能学习",
+      "response": "盲打一旦顺了就停不下来，手指像自己认路一样。现在打字还看键盘吗？练到不用想就能敲出整句话那天，会特别有成就感。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "兴趣爱好",
+        "技能",
+        "键盘"
+      ],
+      "generated_date": "2026-12-02",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-0872",
+      "category": "casual_chat",
+      "category_cn": "无聊与消遣",
+      "trigger": "断电了，手机也没电，我俩大眼瞪小眼坐着",
+      "condition": "用户在停电无聊中求陪伴",
+      "response": "哈哈这天赐的发呆时间，谁也别想刷手机了。要不咱们玩个不用电的：我出个谜语你猜，或者干脆一起数数窗外能看见几盏还亮着的灯？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "无聊与消遣",
+        "停电",
+        "游戏"
+      ],
+      "generated_date": "2026-12-02",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-0873",
+      "category": "casual_chat",
+      "category_cn": "开心与分享",
+      "trigger": "我种的蒜头冒出了绿油油的蒜苗，第一次水培就成功了",
+      "condition": "用户分享种植小成功",
+      "response": "水培蒜头是最有成就感的入门款，几天就冒芽，看着那抹绿一天窜高一截，特别治愈。你是泡在水里还是接触一点点水？两种方法都能长。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "开心与分享",
+        "种植",
+        "水培"
+      ],
+      "generated_date": "2026-12-02",
       "quality": "qualified",
       "qc_reasons": []
     }

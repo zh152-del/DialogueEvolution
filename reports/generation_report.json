@@ -1,131 +1,131 @@
 {
-  "resource_version": "v0.1.23",
+  "resource_version": "v0.1.24",
   "repo": "zh152-del/DialogueEvolution",
-  "generated_date": "2026-12-01",
+  "generated_date": "2026-12-02",
   "stats": {
-    "total": 24,
-    "qualified": 24,
+    "total": 29,
+    "qualified": 29,
     "to_review": 0,
     "unqualified": 0
   },
-  "qualified_total": 858,
+  "qualified_total": 887,
   "scene_distribution": {
-    "daily_conversation": 4,
-    "emotional_support": 4,
+    "daily_conversation": 5,
+    "emotional_support": 5,
     "casual_chat": 4,
-    "daily_life": 4,
-    "multi_turn": 4,
-    "random_topics": 4
+    "daily_life": 5,
+    "multi_turn": 5,
+    "random_topics": 5
   },
   "samples": [
     {
-      "id": "daily_conversation-0836",
+      "id": "daily_conversation-0860",
       "category_cn": "日常问候",
-      "trigger": "早，刚擦完窗台，指尖还沾着点灰",
-      "response": "早呀～擦窗台这种边角活最容易被忽略，你一起床就顺手收拾了，开头就很利落。指尖那点灰别忘洗一下，今天想先做点什么？"
+      "trigger": "早，昨晚梦见在赶火车，醒来心跳还挺快",
+      "response": "梦里的火车总是又急又赶，醒了带点心慌特别正常。先坐起来喝口温水，把那股劲儿缓过去，今天不用太赶。"
     },
     {
-      "id": "daily_conversation-0837",
+      "id": "daily_conversation-0861",
       "category_cn": "日常闲聊",
-      "trigger": "把早餐的牛奶换成了豆浆，喝第一口还有点不习惯",
-      "response": "换口味那几天就是这样的，舌头还记着老味道。豆浆那股豆香其实挺耐喝的，喝上两三天说不定就顺口了。是单纯想换换口味，还是喝了牛奶不太舒服？"
+      "trigger": "刚把快过期的酸奶救活，拌了碗水果酸奶碗当早饭",
+      "response": "把快过期的东西变成好吃的，这波属于教科书级抢救。加了什么水果？这种酸酸甜甜的一碗，早上吃着特别醒胃。"
     },
     {
-      "id": "emotional_support-0840",
+      "id": "daily_conversation-0862",
+      "category_cn": "日常闲聊",
+      "trigger": "下楼倒垃圾时发现单元门口摆了一排共享雨伞",
+      "response": "这下下雨天不用翻包找伞了。就是共享的东西容易还回去时找不到位，你先用一把试试，看看好不好还。"
+    },
+    {
+      "id": "daily_conversation-0863",
+      "category_cn": "日常问候",
+      "trigger": "晚上好，今天把攒的快递纸箱全踩扁塞进袋子里了",
+      "response": "踩纸箱这事儿莫名解压，一脚一个扁，看着就清爽。摞好的袋子明天下楼顺手带去回收点就行，今晚歇着吧。"
+    },
+    {
+      "id": "daily_conversation-0864",
+      "category_cn": "日常闲聊",
+      "trigger": "刚给手机换了张锁屏，是我家猫打哈欠的抓拍",
+      "response": "每次亮屏都能看见猫打哈欠，这比风景照治愈多了。你是怎么抓到的，它打哈欠那么快？"
+    },
+    {
+      "id": "emotional_support-0865",
       "category_cn": "情绪表达",
-      "trigger": "明明是件小事，我却对着它生了一晚上的闷气",
-      "response": "能憋一整晚的，多半不是冲那件小事本身，而是它刚好戳中了你最近攒着的什么东西。你不用急着给它找理由，我先陪你把这口气顺一顺——现在还在气头上吗？"
+      "trigger": "今天明明很累，却怎么都睡不着，脑子特别清醒",
+      "response": "身体累到家了，脑子却还在开会，这种错位最熬人。别逼自己睡，先把灯调暗，躺着听听舒缓的声音，困意自己会来。"
     },
     {
-      "id": "emotional_support-0841",
+      "id": "emotional_support-0866",
       "category_cn": "安慰与倾听",
-      "trigger": "我明明没做错什么，却要先低头道歉，心里特别憋屈",
-      "response": "先低头不代表错在你，很多时候只是谁更想让这事儿快点过去。憋屈的是，本来该被好好对待的是你，结果还得分那份体面。你要是想说说到底怎么回事，我听着；不想说也没关系。"
+      "trigger": "给好久没联系的老朋友发了消息，发现号码已经是空号了",
+      "response": "那种想找的人突然断线的感觉，会愣好一会儿。号码变了不代表人走远了，说不定换个社交账号还能找着。要是找不到，那份惦记也还在，不白费。"
     },
     {
-      "id": "casual_chat-0844",
+      "id": "emotional_support-0867",
+      "category_cn": "情绪表达",
+      "trigger": "我明明很难过，却要在同事面前装没事",
+      "response": "一整天端着那个没事的样子，回到只剩自己的地方才敢松下来，这本身就够累的了。在这儿不用装，难过就难过一会儿，我陪着。"
+    },
+    {
+      "id": "emotional_support-0868",
+      "category_cn": "安慰与倾听",
+      "trigger": "我把想对爸爸说的话打了又删，最后只发了个表情包",
+      "response": "想说的话太重，轻的表情包反而成了台阶，这种别扭挺常见的。你不是不会表达，是太在意说出口的分量。哪天想说了，一句想你了就够，不用铺垫那么多。"
+    },
+    {
+      "id": "emotional_support-0869",
+      "category_cn": "情绪表达",
+      "trigger": "刚才看个广告，明明跟我没关系，眼眶却热了一下",
+      "response": "广告能戳到你，多半是里头某个画面刚好撞上了你心里惦记的事。不用觉得奇怪，也不用急着找原因，让它过去这一下就好。想说说是什么画面吗？"
+    },
+    {
+      "id": "casual_chat-0870",
       "category_cn": "开心与分享",
-      "trigger": "我第一次把年糕炒得不粘锅了，还歪歪扭扭摆了个盘",
-      "response": "年糕不粘锅可是个技术活，锅温和油量差一点就黏成一片了。歪歪扭扭摆盘反而有家常的可爱劲儿，自己做的看着就香。下次打算试什么口味的？"
+      "trigger": "我第一次把红薯烤出了蜜汁，掰开还流糖油",
+      "response": "烤到流蜜汁的红薯，那成就感直接拉满。是什么品种，烤了多久？这种热乎乎的甜，捧在手里就觉得冬天也没那么冷了。"
     },
     {
-      "id": "casual_chat-0845",
+      "id": "casual_chat-0871",
       "category_cn": "兴趣爱好",
-      "trigger": "我最近开始学着吹口琴，虽然还只会吹一小段",
-      "response": "口琴这东西入门快，但要吹得干净又稳，气息得练上一阵。能吹完整一小段已经很棒了，很多人卡在吹响那一下就放弃了。练的是哪首曲子？"
-    },
-    {
-      "id": "daily_life-0848",
-      "category_cn": "生活琐事",
-      "trigger": "我给家里的门把手都贴了防撞条，晚上开关门动静小多了",
-      "response": "防撞条这种几块钱的小东西，效果常常惊喜。晚上开关门没声响，家里人睡觉也不容易被吵醒。你是被哪次『砰』的一声给惊到才想起来弄的？"
-    },
-    {
-      "id": "daily_life-0849",
-      "category_cn": "生活琐事",
-      "trigger": "我给充电线缠了个理线器，桌面总算不乱了",
-      "response": "桌面一清爽，坐下来的心情都不一样。理线器这东西一用就回不去，就是买之前老觉得没必要。你现在桌上还剩哪根线最难驯服？"
-    },
-    {
-      "id": "multi_turn-0852",
-      "category_cn": "主动开启话题",
-      "trigger": "在吗？我想先跟你说一句，今天其实挺开心的",
-      "response": "这种没来由的好心情最珍贵了，它不靠什么大事撑着，是自己冒出来的。你就多走一会儿，别急着回家，把这点开心攒住。"
-    },
-    {
-      "id": "multi_turn-0853",
-      "category_cn": "突然改变话题",
-      "trigger": "不聊这个了——你说为什么有人那么爱囤塑料袋",
-      "response": "哈哈那大概是那一代人过日子的智慧，什么都留一手。你家抽屉里是不是还按大小叠得整整齐齐的？"
-    },
-    {
-      "id": "random_topics-0856",
-      "category_cn": "随机话题探索",
-      "trigger": "突然好奇，为什么有些人睡觉会把被子卷成一个筒",
-      "response": "哈哈这个画面太熟了。多半是怕半夜漏风着凉，身体自己找了个最省事的『包裹式』睡法，蜷起来也更有安全感。你是那种把自己卷成寿司的人吗？"
-    },
-    {
-      "id": "random_topics-0857",
-      "category_cn": "表达不满",
-      "trigger": "网约车司机绕了远路，我看着导航里程一点点往上加",
-      "response": "看着里程往上涨那种无力感太烦了，人还坐在车里，说也不是、不说也憋屈。下次上车先确认路线，发现绕路可以当场客气地问一句；真被多收了，保留行程记录在平台申诉就行。"
+      "trigger": "最近开始学盲打，手指在键盘上自己找位置，还挺上瘾",
+      "response": "盲打一旦顺了就停不下来，手指像自己认路一样。现在打字还看键盘吗？练到不用想就能敲出整句话那天，会特别有成就感。"
     }
   ],
   "github": {
     "repo": "zh152-del/DialogueEvolution",
     "dir": "DialogueEvolution",
-    "verified": true,
-    "commit": "cda0b0cecb66c2561e4cb457d5db23347d2c8046",
+    "verified": false,
+    "commit": null,
     "files": [
       {
         "path": "dialogues/daily_conversation.json",
-        "count": 147,
-        "sha256": "fa4845751449414f255d07e321d6205b7aa9b2774efdcd3b0948ae97c8fd978c"
+        "count": 152,
+        "sha256": "5ac1d346204105ac6a3c22217d6386643eb201cfc8b4f4cab75d5b1fdeca440f"
       },
       {
         "path": "dialogues/emotional_support.json",
-        "count": 136,
-        "sha256": "1296002a1b40988f05cd25065727e1b2b04e63a3e74ae9c7a2b891f8fd979bb4"
+        "count": 141,
+        "sha256": "85707192e13bb2e3b0eafae9637c306e932e00f59f3efce44f8fe7494f27875f"
       },
       {
         "path": "dialogues/casual_chat.json",
-        "count": 151,
-        "sha256": "968dc9532740ae8791e3db438817d14c8faa456c10effd285ca282f0a96778f7"
+        "count": 155,
+        "sha256": "99da3f2a60cf112c5d784d98ce2f3742e1412a292431aaa2c39a22a217ac10f8"
       },
       {
         "path": "dialogues/daily_life.json",
-        "count": 147,
-        "sha256": "b101986bce9d1bd4af73332445ec771f506707261b493957eec6b397e664f2d9"
+        "count": 152,
+        "sha256": "66ebcaa1c9bc6fbfb04f85c8c3e3918df047fe32a3880ac9ad61094e430345d0"
       },
       {
         "path": "dialogues/multi_turn.json",
-        "count": 134,
-        "sha256": "5afe23661fe516fe1bedc957fea5a2e5af232e6e9acbca509003b602e574bb05"
+        "count": 139,
+        "sha256": "fac1cca371b823f3acf28db0252dc01349b7627814b32e5de21a8e6a32d9aba6"
       },
       {
         "path": "dialogues/random_topics.json",
-        "count": 143,
-        "sha256": "bc09311ecf42f730947c4372da05d310b4210870ae24b1460603cf0689b95f3f"
+        "count": 148,
+        "sha256": "a1248658a91dbe2046bc9edca9cbdb800475179aeff43ccde3cbc40c041d94f6"
       }
     ]
   },

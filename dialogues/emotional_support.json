@@ -1,6 +1,6 @@
 {
   "category": "emotional_support",
-  "count": 136,
+  "count": 141,
   "entries": [
     {
       "id": "emotional_support-0046",
@@ -2909,6 +2909,96 @@
         "休息"
       ],
       "generated_date": "2026-12-01",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-0865",
+      "category": "emotional_support",
+      "category_cn": "情绪表达",
+      "trigger": "今天明明很累，却怎么都睡不着，脑子特别清醒",
+      "condition": "用户身心疲惫但失眠，需要安抚",
+      "response": "身体累到家了，脑子却还在开会，这种错位最熬人。别逼自己睡，先把灯调暗，躺着听听舒缓的声音，困意自己会来。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "情绪表达",
+        "失眠",
+        "疲惫"
+      ],
+      "generated_date": "2026-12-02",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-0866",
+      "category": "emotional_support",
+      "category_cn": "安慰与倾听",
+      "trigger": "给好久没联系的老朋友发了消息，发现号码已经是空号了",
+      "condition": "用户遭遇联系不上的失落",
+      "response": "那种想找的人突然断线的感觉，会愣好一会儿。号码变了不代表人走远了，说不定换个社交账号还能找着。要是找不到，那份惦记也还在，不白费。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "安慰与倾听",
+        "朋友",
+        "失落"
+      ],
+      "generated_date": "2026-12-02",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-0867",
+      "category": "emotional_support",
+      "category_cn": "情绪表达",
+      "trigger": "我明明很难过，却要在同事面前装没事",
+      "condition": "用户压抑情绪、强装正常",
+      "response": "一整天端着那个没事的样子，回到只剩自己的地方才敢松下来，这本身就够累的了。在这儿不用装，难过就难过一会儿，我陪着。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "情绪表达",
+        "压抑",
+        "强颜欢笑"
+      ],
+      "generated_date": "2026-12-02",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-0868",
+      "category": "emotional_support",
+      "category_cn": "安慰与倾听",
+      "trigger": "我把想对爸爸说的话打了又删，最后只发了个表情包",
+      "condition": "用户对亲人情感表达困难",
+      "response": "想说的话太重，轻的表情包反而成了台阶，这种别扭挺常见的。你不是不会表达，是太在意说出口的分量。哪天想说了，一句想你了就够，不用铺垫那么多。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "安慰与倾听",
+        "亲情",
+        "表达"
+      ],
+      "generated_date": "2026-12-02",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-0869",
+      "category": "emotional_support",
+      "category_cn": "情绪表达",
+      "trigger": "刚才看个广告，明明跟我没关系，眼眶却热了一下",
+      "condition": "用户被小事触动、情绪敏感",
+      "response": "广告能戳到你，多半是里头某个画面刚好撞上了你心里惦记的事。不用觉得奇怪，也不用急着找原因，让它过去这一下就好。想说说是什么画面吗？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "情绪表达",
+        "敏感",
+        "触动"
+      ],
+      "generated_date": "2026-12-02",
       "quality": "qualified",
       "qc_reasons": []
     }

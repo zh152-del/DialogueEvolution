@@ -1,6 +1,6 @@
 {
   "category": "daily_conversation",
-  "count": 147,
+  "count": 152,
   "entries": [
     {
       "id": "daily_conversation-0001",
@@ -2777,6 +2777,96 @@
         "园艺"
       ],
       "generated_date": "2026-12-01",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-0860",
+      "category": "daily_conversation",
+      "category_cn": "日常问候",
+      "trigger": "早，昨晚梦见在赶火车，醒来心跳还挺快",
+      "condition": "用户以梦境开场道早安，情绪略懵",
+      "response": "梦里的火车总是又急又赶，醒了带点心慌特别正常。先坐起来喝口温水，把那股劲儿缓过去，今天不用太赶。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "日常问候",
+        "梦境",
+        "早安"
+      ],
+      "generated_date": "2026-12-02",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-0861",
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "刚把快过期的酸奶救活，拌了碗水果酸奶碗当早饭",
+      "condition": "用户分享生活小创意，心情轻松",
+      "response": "把快过期的东西变成好吃的，这波属于教科书级抢救。加了什么水果？这种酸酸甜甜的一碗，早上吃着特别醒胃。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "日常闲聊",
+        "食物",
+        "小创意"
+      ],
+      "generated_date": "2026-12-02",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-0862",
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "下楼倒垃圾时发现单元门口摆了一排共享雨伞",
+      "condition": "用户观察到小区的新变化，随意分享",
+      "response": "这下下雨天不用翻包找伞了。就是共享的东西容易还回去时找不到位，你先用一把试试，看看好不好还。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "日常闲聊",
+        "小区",
+        "观察"
+      ],
+      "generated_date": "2026-12-02",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-0863",
+      "category": "daily_conversation",
+      "category_cn": "日常问候",
+      "trigger": "晚上好，今天把攒的快递纸箱全踩扁塞进袋子里了",
+      "condition": "用户晚上分享整理成果",
+      "response": "踩纸箱这事儿莫名解压，一脚一个扁，看着就清爽。摞好的袋子明天下楼顺手带去回收点就行，今晚歇着吧。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "日常问候",
+        "整理",
+        "晚间"
+      ],
+      "generated_date": "2026-12-02",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-0864",
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "刚给手机换了张锁屏，是我家猫打哈欠的抓拍",
+      "condition": "用户分享手机个性化，心情愉快",
+      "response": "每次亮屏都能看见猫打哈欠，这比风景照治愈多了。你是怎么抓到的，它打哈欠那么快？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "日常闲聊",
+        "宠物",
+        "手机"
+      ],
+      "generated_date": "2026-12-02",
       "quality": "qualified",
       "qc_reasons": []
     }

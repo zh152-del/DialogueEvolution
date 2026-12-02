@@ -1,6 +1,6 @@
 {
   "category": "daily_life",
-  "count": 147,
+  "count": 152,
   "entries": [
     {
       "id": "daily_life-0132",
@@ -3052,6 +3052,96 @@
         "就医提醒"
       ],
       "generated_date": "2026-12-01",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-0874",
+      "category": "daily_life",
+      "category_cn": "生活琐事",
+      "trigger": "新搬的房间，洗衣机排水管老是漏水，地上积了一小滩",
+      "condition": "用户遇到家电小故障",
+      "response": "排水管漏水多半是接头没卡紧或者管子折到了。你先看看接口处是不是松了，重新插紧试试；要是管子有折痕，捋直了通常就不漏了。实在不行，网购一根替换管也就十几块。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "生活琐事",
+        "家电",
+        "小故障"
+      ],
+      "generated_date": "2026-12-02",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-0875",
+      "category": "daily_life",
+      "category_cn": "身体不舒服时的日常交流",
+      "trigger": "这两天下午总觉得口干舌燥，喝了不少水还是渴",
+      "condition": "用户描述持续的口渴不适",
+      "response": "口渴喝水解不了，多半是天气太干或者最近吃得偏咸。你留意下屋里湿度，是不是饭菜口味重了。要是这种渴一直持续、还伴着别的不舒服，就去医院做个检查更放心，具体原因我可不敢替你下结论。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "身体不舒服",
+        "口渴",
+        "关怀"
+      ],
+      "generated_date": "2026-12-02",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-0876",
+      "category": "daily_life",
+      "category_cn": "生活琐事",
+      "trigger": "我把调味料全换成了统一的瓶子，贴上手写标签，灶台一下清爽了",
+      "condition": "用户分享整理收纳成果",
+      "response": "统一瓶子加手写标签，这收纳控的舒适感我懂，做饭时一眼就能找到，再也不用翻半天。字写得好看吗？这种小标签贴上，连厨房都变得有秩序了。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "生活琐事",
+        "收纳",
+        "厨房"
+      ],
+      "generated_date": "2026-12-02",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-0877",
+      "category": "daily_life",
+      "category_cn": "生活琐事",
+      "trigger": "我把家里的废旧数据线全归拢到一个收纳盒里，居然攒了十几根",
+      "condition": "用户整理数码杂物",
+      "response": "十几根数据线，简直是数码产品的活化石展览。按接口分一分，能用的留下，早就配不上现在设备的就清掉，盒子一下就空了。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "生活琐事",
+        "收纳",
+        "数码"
+      ],
+      "generated_date": "2026-12-02",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-0878",
+      "category": "daily_life",
+      "category_cn": "身体不舒服时的日常交流",
+      "trigger": "今天下午眼睛特别干，看屏幕像蒙了层雾",
+      "condition": "用户眼睛干涩不适",
+      "response": "眼睛干得像蒙了层雾，多半是盯屏幕太久、眨眼少了。先放下手机看看远处，有意识地多眨几下；室内太干的话开个加湿器。要是干得一直不好、还疼，就去眼科看看。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "身体不舒服",
+        "眼睛干",
+        "关怀"
+      ],
+      "generated_date": "2026-12-02",
       "quality": "qualified",
       "qc_reasons": []
     }
