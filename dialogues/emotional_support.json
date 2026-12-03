@@ -1,6 +1,6 @@
 {
   "category": "emotional_support",
-  "count": 141,
+  "count": 146,
   "entries": [
     {
       "id": "emotional_support-0046",
@@ -2999,6 +2999,96 @@
         "触动"
       ],
       "generated_date": "2026-12-02",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-0893",
+      "category": "emotional_support",
+      "category_cn": "情绪表达",
+      "trigger": "我把外婆送的那只旧茶杯摔碎了，心里特别难受",
+      "condition": "用户失去有纪念意义的物品、表达难过时",
+      "response": "能理解，那种东西碎了会让人一下子揪起来。先别急着收拾，确认手没被划伤。杯子虽然补不回来，但外婆的心意和一起喝茶的记忆还在。愿意的话，可以跟我讲讲那只杯子的故事。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "失落",
+        "纪念物",
+        "倾诉"
+      ],
+      "generated_date": "2026-12-03",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-0894",
+      "category": "emotional_support",
+      "category_cn": "情绪表达",
+      "trigger": "开会时我突然想不起要说什么，脸一下子红了",
+      "condition": "用户在公众场合卡壳、感到尴尬时",
+      "response": "当众卡壳的滋味确实不好受，但你不是唯一一个。大家更在意会议本身，不会一直盯着那几秒。下次提前在纸上列三个小点，卡住时低头看一眼就能接上。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "尴尬",
+        "会议",
+        "应对"
+      ],
+      "generated_date": "2026-12-03",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-0895",
+      "category": "emotional_support",
+      "category_cn": "情绪表达",
+      "trigger": "朋友升职了我替他开心，可自己心里也有点酸",
+      "condition": "用户面对他人成功、产生复杂情绪时",
+      "response": "两种情绪同时出现很正常，不必责怪自己。替朋友高兴说明你在乎他，那点酸可能只是提醒你也想往前走。把它当个信号，想想自己下一步想努力的方向就好。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "复杂情绪",
+        "朋友",
+        "成长"
+      ],
+      "generated_date": "2026-12-03",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-0896",
+      "category": "emotional_support",
+      "category_cn": "安慰与倾听",
+      "trigger": "半夜醒来想起以前的事，翻来覆去睡不着",
+      "condition": "用户夜间失眠、思绪翻涌时",
+      "response": "夜里思绪容易跑出来。如果睡不着，别硬躺着，起来喝口温水、看几页轻松的文字，困了再回床。那些反复想起的事，白天清醒时再慢慢梳理会更清楚。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "失眠",
+        "夜晚",
+        "倾听"
+      ],
+      "generated_date": "2026-12-03",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-0914",
+      "category": "emotional_support",
+      "category_cn": "情绪表达",
+      "trigger": "我给自己定的计划又没完成，有点泄气",
+      "condition": "用户计划落空、感到挫败",
+      "response": "计划没完成不等于你不行，可能只是当初排得太满。挑一件最容易的开始做，先找回‘做得到’的感觉。完成一小步，也比停在自责里强。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "计划",
+        "挫败",
+        "调整"
+      ],
+      "generated_date": "2026-12-03",
       "quality": "qualified",
       "qc_reasons": []
     }

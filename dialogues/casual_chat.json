@@ -1,6 +1,6 @@
 {
   "category": "casual_chat",
-  "count": 155,
+  "count": 160,
   "entries": [
     {
       "id": "casual_chat-0084",
@@ -3202,6 +3202,96 @@
         "水培"
       ],
       "generated_date": "2026-12-02",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-0897",
+      "category": "casual_chat",
+      "category_cn": "开心与分享",
+      "trigger": "我第一次自己手冲咖啡居然没翻车",
+      "condition": "用户分享第一次尝试成功的喜悦",
+      "response": "哇，第一次就能稳住，说明你水温和时间把控得不错。下次可以换一种豆子，记录一下配比，慢慢就能找到自己最喜欢的味道。这值得好好高兴一下！",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "咖啡",
+        "成就感",
+        "分享"
+      ],
+      "generated_date": "2026-12-03",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-0898",
+      "category": "casual_chat",
+      "category_cn": "开心与分享",
+      "trigger": "阳台上的薄荷悄悄长出了新叶子",
+      "condition": "用户分享植物生长的小惊喜",
+      "response": "植物冒新芽的瞬间特别治愈。薄荷好养，记得给它充足阳光，土表干了再浇水。等长茂盛了，摘几片泡水，喝到自己种的薄荷茶会很满足。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "植物",
+        "治愈",
+        "阳台"
+      ],
+      "generated_date": "2026-12-03",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-0899",
+      "category": "casual_chat",
+      "category_cn": "兴趣爱好",
+      "trigger": "最近迷上了拼图，一坐就是一下午",
+      "condition": "用户分享新爱好与沉浸体验",
+      "response": "拼图很锻炼耐心和观察力，那种一块块对上的感觉确实上瘾。给自己留一盏好灯、放点轻音乐，把它当成一段专心的放松时间。完成后裱起来也是不错的装饰。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "拼图",
+        "爱好",
+        "专注"
+      ],
+      "generated_date": "2026-12-03",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-0900",
+      "category": "casual_chat",
+      "category_cn": "兴趣爱好",
+      "trigger": "我养的绿萝快被我浇死了，我是不是不适合养植物",
+      "condition": "用户养植物受挫、自我怀疑时",
+      "response": "别急着下结论，绿萝往往是浇水太多比缺水更容易出问题。先停几天让土干一干，以后摸摸土表干了再浇。它能缓过来的，养植物本来就是慢慢摸索的过程。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "绿萝",
+        "浇水",
+        "鼓励"
+      ],
+      "generated_date": "2026-12-03",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-0915",
+      "category": "casual_chat",
+      "category_cn": "开心与分享",
+      "trigger": "发现楼下新开了一家面包店",
+      "condition": "用户发现新店铺、分享小确幸",
+      "response": "新店开业总让人想进去看看。可以挑一个招牌面包试试，顺便问问店员推荐。要是合口味，以后早餐就多了个好去处。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "面包店",
+        "新发现",
+        "日常"
+      ],
+      "generated_date": "2026-12-03",
       "quality": "qualified",
       "qc_reasons": []
     }

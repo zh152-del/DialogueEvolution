@@ -1,6 +1,6 @@
 {
   "category": "daily_conversation",
-  "count": 152,
+  "count": 157,
   "entries": [
     {
       "id": "daily_conversation-0001",
@@ -2867,6 +2867,96 @@
         "手机"
       ],
       "generated_date": "2026-12-02",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-0889",
+      "category": "daily_conversation",
+      "category_cn": "日常问候",
+      "trigger": "刚睡醒脑子还有点懵",
+      "condition": "用户清晨醒来、语气迷糊时",
+      "response": "刚醒那会儿确实容易发懵。先别急着看消息，坐起来伸个懒腰、喝口温水，给身体一点启动时间，等清醒些再安排今天的事。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "问候",
+        "清晨",
+        "放松"
+      ],
+      "generated_date": "2026-12-03",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-0890",
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "窗外突然下起大雨，我站在窗边发呆",
+      "condition": "用户描述窗边看雨、放空的状态",
+      "response": "雨声确实容易让人放空。要是没事，就这样安静待一会儿也挺好；想动静一点，可以泡杯热饮、听首轻快的歌，把发呆变成一种放松。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "天气",
+        "雨天",
+        "放空"
+      ],
+      "generated_date": "2026-12-03",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-0891",
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "忙了一整天，现在终于能坐下来了",
+      "condition": "用户结束一天忙碌、表达疲惫时",
+      "response": "这一天辛苦了。坐下后先让肩膀松一松，做几个深呼吸。今晚就别再给自己排任务了，舒服地待着就是对辛苦一天最好的收尾。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "疲惫",
+        "下班",
+        "休息"
+      ],
+      "generated_date": "2026-12-03",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-0892",
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "周末想出门但又懒得动",
+      "condition": "用户周末纠结是否外出时",
+      "response": "这种纠结很常见。给自己定个五分钟规则：先换衣服走到门口，还是不想动就干脆在家舒服待着。两种选择都合理，别为难自己。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "周末",
+        "纠结",
+        "出门"
+      ],
+      "generated_date": "2026-12-03",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-0913",
+      "category": "daily_conversation",
+      "category_cn": "日常问候",
+      "trigger": "刚洗完澡，浑身轻松",
+      "condition": "用户刚沐浴后、状态放松",
+      "response": "洗个热水澡确实能把一天的疲惫冲掉。趁现在舒服，记得把头发吹干、喝口温水，然后好好享受这段属于自己的松弛时间。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "洗澡",
+        "放松",
+        "问候"
+      ],
+      "generated_date": "2026-12-03",
       "quality": "qualified",
       "qc_reasons": []
     }

@@ -1,6 +1,6 @@
 {
   "category": "daily_life",
-  "count": 152,
+  "count": 157,
   "entries": [
     {
       "id": "daily_life-0132",
@@ -3142,6 +3142,96 @@
         "关怀"
       ],
       "generated_date": "2026-12-02",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-0901",
+      "category": "daily_life",
+      "category_cn": "生活琐事",
+      "trigger": "打开冰箱发现只剩两个鸡蛋了",
+      "condition": "用户发现食材不足、需要安排饮食",
+      "response": "那就先以鸡蛋为核心安排一顿吧，煎蛋、蒸蛋或蛋炒饭都很快。顺手把要买的东西列个清单，下次买菜一起补上，免得又空着冰箱。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "做饭",
+        "冰箱",
+        "清单"
+      ],
+      "generated_date": "2026-12-03",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-0902",
+      "category": "daily_life",
+      "category_cn": "生活琐事",
+      "trigger": "眼镜片上全是指纹，怎么擦都花",
+      "condition": "用户遇到眼镜清洁的小麻烦",
+      "response": "试试用眼镜布蘸一点点中性洗洁精，轻轻擦完再用清水冲净、用软布吸干。平时不用时放进眼镜盒，能少沾很多灰和指纹。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "眼镜",
+        "清洁",
+        "生活技巧"
+      ],
+      "generated_date": "2026-12-03",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-0903",
+      "category": "daily_life",
+      "category_cn": "身体不舒服时的日常交流",
+      "trigger": "嗓子有点干，但又不想吃药",
+      "condition": "用户轻微嗓子不适、抗拒用药时",
+      "response": "先多喝几口温水，让喉咙休息，少说话、避开辛辣和太烫的东西。如果两天后还是干得厉害，或出现疼痛、吞咽困难，就去医院让医生看看，别自己硬扛。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "嗓子干",
+        "护理",
+        "就医提醒"
+      ],
+      "generated_date": "2026-12-03",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-0904",
+      "category": "daily_life",
+      "category_cn": "身体不舒服时的日常交流",
+      "trigger": "蹲久了站起来眼前一黑，得扶着墙",
+      "condition": "用户描述起身时眼前发黑",
+      "response": "先慢慢起身，蹲久了起来时给身体几秒适应。今天先别猛起猛站，注意补水。如果这种情况经常出现，或伴有头晕、胸闷，建议尽快去医院查一下，让医生判断原因。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "起身头晕",
+        "休息",
+        "就医提醒"
+      ],
+      "generated_date": "2026-12-03",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-0916",
+      "category": "daily_life",
+      "category_cn": "生活琐事",
+      "trigger": "手机只剩百分之一电量，身边没充电器",
+      "condition": "用户手机电量告急",
+      "response": "先关掉后台刷新和蓝牙，调低亮度，能撑一会儿。如果附近有便利店或共享充电宝，可以先借一个应急。以后包里备根短线或充电宝会省心很多。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "手机",
+        "电量",
+        "应急"
+      ],
+      "generated_date": "2026-12-03",
       "quality": "qualified",
       "qc_reasons": []
     }

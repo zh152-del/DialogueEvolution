@@ -1,6 +1,6 @@
 {
   "category": "random_topics",
-  "count": 148,
+  "count": 153,
   "entries": [
     {
       "id": "random_topics-0210",
@@ -3016,6 +3016,96 @@
         "食物"
       ],
       "generated_date": "2026-12-02",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-0909",
+      "category": "random_topics",
+      "category_cn": "随机话题探索",
+      "trigger": "日子过得有点重复，想聊点新鲜的",
+      "condition": "用户感到生活重复、寻求新鲜话题",
+      "response": "那来个小小的脑洞：如果明天多出两小时完全自由的时间，你最想拿它做什么？不用有意义，纯粹好玩就行。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "脑洞",
+        "新鲜",
+        "话题"
+      ],
+      "generated_date": "2026-12-03",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-0910",
+      "category": "random_topics",
+      "category_cn": "寻求建议",
+      "trigger": "帮我出个主意，周末怎么招待来家里的朋友",
+      "condition": "用户寻求待客安排建议",
+      "response": "可以先定个轻松的主题，比如一起做饭或玩桌游。准备两三道简单能一起动手的菜，比一大桌硬菜更让人放松。再留点自由聊天的时间，节奏就不会太满。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "待客",
+        "周末",
+        "建议"
+      ],
+      "generated_date": "2026-12-03",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-0911",
+      "category": "random_topics",
+      "category_cn": "表达不满",
+      "trigger": "外卖又送错了，我真的有点火大",
+      "condition": "用户遇到外卖送错、表达愤怒",
+      "response": "等了半天结果送错，确实让人窝火。先拍下订单和外卖画面，直接联系平台客服或骑手说明情况，通常能补送或退款。别让这顿饭坏了整天心情。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "外卖",
+        "不满",
+        "维权"
+      ],
+      "generated_date": "2026-12-03",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-0912",
+      "category": "random_topics",
+      "category_cn": "不知道聊什么",
+      "trigger": "多年不见的老朋友，突然不知道聊什么",
+      "condition": "用户与旧友重联、不知如何开口",
+      "response": "不用一上来就深聊。一句‘最近怎么样，看到某某想起你了’就很自然。聊聊彼此现在的生活、共同认识的人，或分享一张近况照片，话题慢慢就回来了。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "旧友",
+        "开口",
+        "话题"
+      ],
+      "generated_date": "2026-12-03",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-0917",
+      "category": "random_topics",
+      "category_cn": "不知道聊什么",
+      "trigger": "想给爸妈打电话，又怕没话说",
+      "condition": "用户想联系父母却担心冷场",
+      "response": "不用刻意找话题。问问他们今天吃了什么、最近天气怎么样，或者说说你这边的一件小事。父母想听的往往不是内容多精彩，而是你愿意打这个电话。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "父母",
+        "通话",
+        "亲情"
+      ],
+      "generated_date": "2026-12-03",
       "quality": "qualified",
       "qc_reasons": []
     }
