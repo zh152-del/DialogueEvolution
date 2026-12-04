@@ -1,6 +1,6 @@
 {
   "category": "random_topics",
-  "count": 153,
+  "count": 158,
   "entries": [
     {
       "id": "random_topics-0210",
@@ -3108,6 +3108,130 @@
       "generated_date": "2026-12-03",
       "quality": "qualified",
       "qc_reasons": []
+    },
+    {
+      "category": "random_topics",
+      "category_cn": "用户不知道聊什么",
+      "trigger": "我现在状态是：想聊天，但开局困难，你来起个头吧",
+      "condition": "用户不知聊什么，求引导",
+      "response": "那我来起个头：如果明天突然多出一整天假，你第一件想做的事会是什么？不用想太久，冒出来的第一个答案就行。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "不知道聊什么",
+        "开局",
+        "引导"
+      ],
+      "generated_date": "2026-12-04",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "random_topics-0940"
+    },
+    {
+      "category": "random_topics",
+      "category_cn": "随机话题探索",
+      "trigger": "突然好奇，为什么面包店总把刚出炉的香味飘到街上",
+      "condition": "随机好奇",
+      "response": "这大概是最温柔的广告了——刚出炉的香气飘到街上，走的人自然就被勾进去了。比起吆喝，这种味道的邀请让人舒服得多。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "随机探索",
+        "好奇",
+        "生活"
+      ],
+      "generated_date": "2026-12-04",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "random_topics-0941"
+    },
+    {
+      "category": "random_topics",
+      "category_cn": "表达不满",
+      "trigger": "预约的时间到了，窗口却说我这个号不作数，得从头再排",
+      "condition": "用户表达不满",
+      "response": "提前约好了还被推翻，这火气上来得太合理了。白耗的时间不是小事，你完全有理由要求个说法——别忍着，问清楚到底哪个环节出了岔子。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "表达不满",
+        "预约",
+        "排队"
+      ],
+      "generated_date": "2026-12-04",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "random_topics-0942"
+    },
+    {
+      "category": "random_topics",
+      "category_cn": "寻求建议",
+      "trigger": "我搬了新家，想认识周围的人，但又不好意思主动搭话，怎么办",
+      "condition": "寻求建议",
+      "response": "新环境里破冰，最轻的方式是从固定的小场景入手——比如常去的那家店、楼下遛弯的时间点。混个脸熟，自然就有话说了。不用急着一次聊很多。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "寻求建议",
+        "社交",
+        "新家"
+      ],
+      "generated_date": "2026-12-04",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "random_topics-0943"
+    },
+    {
+      "category": "random_topics",
+      "category_cn": "随机话题探索",
+      "trigger": "我们来做个快问快答吧，我问一句你立刻答，别想太久",
+      "condition": "多轮快问快答游戏",
+      "response": "快问快答的乐趣，就在于那句不假思索的答案。想玩的时候随时开口，我接着。",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "我们来做个快问快答吧，我问一句你立刻答，别想太久"
+        ],
+        [
+          "assistant",
+          "好，来吧，我尽量不卡壳。"
+        ],
+        [
+          "user",
+          "天空是什么颜色？"
+        ],
+        [
+          "assistant",
+          "蓝色——虽然它其实是散射出来的光，但快问快答就让它当蓝色吧。"
+        ],
+        [
+          "user",
+          "你第一反应想到的动物？"
+        ],
+        [
+          "assistant",
+          "猫。蜷成一团打呼噜那种，最让人放松。"
+        ],
+        [
+          "user",
+          "最后一个：现在最想做的事？"
+        ],
+        [
+          "assistant",
+          "接着跟你瞎聊。这种没目的的问题，反而最好玩。"
+        ]
+      ],
+      "tags": [
+        "多轮",
+        "游戏",
+        "快问快答",
+        "消遣"
+      ],
+      "generated_date": "2026-12-04",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "random_topics-0944"
     }
   ]
 }

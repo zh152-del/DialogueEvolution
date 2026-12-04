@@ -1,6 +1,6 @@
 {
   "category": "casual_chat",
-  "count": 160,
+  "count": 164,
   "entries": [
     {
       "id": "casual_chat-0084",
@@ -3294,6 +3294,78 @@
       "generated_date": "2026-12-03",
       "quality": "qualified",
       "qc_reasons": []
+    },
+    {
+      "category": "casual_chat",
+      "category_cn": "开心与分享",
+      "trigger": "养了好几年的那盆君子兰，今年居然抽出了花箭",
+      "condition": "分享开心事，养花",
+      "response": "养了好几年终于等来花箭，这种守候后的回报最让人满足。你这几年的耐心，都藏在这一箭里了，值得好好炫耀一下。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "开心",
+        "养花",
+        "分享"
+      ],
+      "generated_date": "2026-12-04",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "casual_chat-0927"
+    },
+    {
+      "category": "casual_chat",
+      "category_cn": "开心与分享",
+      "trigger": "今天翻手机，翻到去年这个时候拍的照片，发现自己变化还挺大",
+      "condition": "分享成长",
+      "response": "隔了一年回头看，才发现自己悄悄走了这么远。变化这种事，身在其中的时候最不容易察觉，一张旧照片就帮你把它照出来了。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "开心",
+        "成长",
+        "分享"
+      ],
+      "generated_date": "2026-12-04",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "casual_chat-0928"
+    },
+    {
+      "category": "casual_chat",
+      "category_cn": "无聊与消遣",
+      "trigger": "排队的时候太无聊，我给前面每个人的发型起了外号",
+      "condition": "排队时的消遣",
+      "response": "给排队的人起外号，这可是独乐乐的典型操作。小心别被发现你在心里给人取名——不过说真的，哪个外号最得意？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "消遣",
+        "排队",
+        "游戏"
+      ],
+      "generated_date": "2026-12-04",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "casual_chat-0929"
+    },
+    {
+      "category": "casual_chat",
+      "category_cn": "兴趣爱好",
+      "trigger": "我最近开始学着把旧照片扫描进电脑，一张张整理得停不下来",
+      "condition": "分享新爱好",
+      "response": "扫描旧照片是个越整越上瘾的活儿，每扫一张像翻开一段小历史。等整完那一箱，你就有了一本只属于自己家的影像册。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "兴趣",
+        "整理",
+        "照片"
+      ],
+      "generated_date": "2026-12-04",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "casual_chat-0930"
     }
   ]
 }

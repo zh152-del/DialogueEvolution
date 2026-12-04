@@ -1,131 +1,131 @@
 {
-  "resource_version": "v0.1.25",
+  "resource_version": "v0.1.26",
   "repo": "zh152-del/DialogueEvolution",
-  "generated_date": "2026-12-03",
+  "generated_date": "2026-12-04",
   "stats": {
-    "total": 30,
-    "qualified": 30,
+    "total": 26,
+    "qualified": 26,
     "to_review": 0,
     "unqualified": 0
   },
-  "qualified_total": 917,
+  "qualified_total": 943,
   "scene_distribution": {
-    "daily_conversation": 5,
-    "emotional_support": 5,
-    "casual_chat": 5,
-    "daily_life": 5,
+    "daily_conversation": 4,
+    "emotional_support": 4,
+    "casual_chat": 4,
+    "daily_life": 4,
     "multi_turn": 5,
     "random_topics": 5
   },
   "samples": [
     {
-      "id": "daily_conversation-0889",
+      "id": "daily_conversation-0919",
       "category_cn": "日常问候",
-      "trigger": "刚睡醒脑子还有点懵",
-      "response": "刚醒那会儿确实容易发懵。先别急着看消息，坐起来伸个懒腰、喝口温水，给身体一点启动时间，等清醒些再安排今天的事。"
+      "trigger": "今天出门特别早，天边还有月亮没落下，顺手跟你打个招呼",
+      "response": "天还没全亮就上路，月亮都还没下班呢。这个点虽然起得早，路上却清静，先跟你说声早——今天也慢慢来。"
     },
     {
-      "id": "daily_conversation-0890",
+      "id": "daily_conversation-0920",
       "category_cn": "日常闲聊",
-      "trigger": "窗外突然下起大雨，我站在窗边发呆",
-      "response": "雨声确实容易让人放空。要是没事，就这样安静待一会儿也挺好；想动静一点，可以泡杯热饮、听首轻快的歌，把发呆变成一种放松。"
+      "trigger": "今天换了条不同的路回家，路过一片小树林，鸟叫得特别热闹",
+      "response": "换条路就撞见一片小树林，这种意外的小发现最让人开心。走惯的路走久了，偶尔绕一下，城市就换个模样给你看。"
     },
     {
-      "id": "daily_conversation-0891",
+      "id": "daily_conversation-0921",
       "category_cn": "日常闲聊",
-      "trigger": "忙了一整天，现在终于能坐下来了",
-      "response": "这一天辛苦了。坐下后先让肩膀松一松，做几个深呼吸。今晚就别再给自己排任务了，舒服地待着就是对辛苦一天最好的收尾。"
+      "trigger": "我把手机里那张存了很久的截图终于删了，突然有点空",
+      "response": "删掉一张存了很久的图，像是跟某个阶段悄悄告了别。空一下也没关系，腾出来的地方，正好装接下来的日子。"
     },
     {
-      "id": "daily_conversation-0892",
+      "id": "daily_conversation-0922",
       "category_cn": "日常闲聊",
-      "trigger": "周末想出门但又懒得动",
-      "response": "这种纠结很常见。给自己定个五分钟规则：先换衣服走到门口，还是不想动就干脆在家舒服待着。两种选择都合理，别为难自己。"
+      "trigger": "楼下新开了家裁缝铺，我把裤脚拿去改，师傅还多问了我一句做什么用",
+      "response": "改个裤脚被师傅多问一句，反倒有了点人情味。街角那些老手艺铺子，总能让平常的小事变得暖乎乎的。"
     },
     {
-      "id": "emotional_support-0893",
+      "id": "emotional_support-0923",
       "category_cn": "情绪表达",
-      "trigger": "我把外婆送的那只旧茶杯摔碎了，心里特别难受",
-      "response": "能理解，那种东西碎了会让人一下子揪起来。先别急着收拾，确认手没被划伤。杯子虽然补不回来，但外婆的心意和一起喝茶的记忆还在。愿意的话，可以跟我讲讲那只杯子的故事。"
+      "trigger": "今天收拾抽屉时翻到一封很多年前的手写信，读着读着眼睛就湿了",
+      "response": "一封旧信能把人一下子拉回从前，字迹里藏着的温度，隔了这么久还能戳到人。想红一会儿眼眶就红一会儿吧，那是被认真珍惜过的记忆。"
     },
     {
-      "id": "emotional_support-0894",
+      "id": "emotional_support-0924",
       "category_cn": "情绪表达",
-      "trigger": "开会时我突然想不起要说什么，脸一下子红了",
-      "response": "当众卡壳的滋味确实不好受，但你不是唯一一个。大家更在意会议本身，不会一直盯着那几秒。下次提前在纸上列三个小点，卡住时低头看一眼就能接上。"
+      "trigger": "努力了很久的事，今天被一句话就轻轻否定了，心里特别不是滋味",
+      "response": "一句话就把你很久的努力抹掉，听着就替你憋屈。可你的付出是实打实的，不会因谁随口一句就打了折扣。想细说就慢慢说，我听着。"
     },
     {
-      "id": "emotional_support-0895",
-      "category_cn": "情绪表达",
-      "trigger": "朋友升职了我替他开心，可自己心里也有点酸",
-      "response": "两种情绪同时出现很正常，不必责怪自己。替朋友高兴说明你在乎他，那点酸可能只是提醒你也想往前走。把它当个信号，想想自己下一步想努力的方向就好。"
-    },
-    {
-      "id": "emotional_support-0896",
+      "id": "emotional_support-0925",
       "category_cn": "安慰与倾听",
-      "trigger": "半夜醒来想起以前的事，翻来覆去睡不着",
-      "response": "夜里思绪容易跑出来。如果睡不着，别硬躺着，起来喝口温水、看几页轻松的文字，困了再回床。那些反复想起的事，白天清醒时再慢慢梳理会更清楚。"
+      "trigger": "我在路口帮了一位迷路的老人找到家，回来路上却莫名想哭",
+      "response": "帮完人之后涌上来的那阵情绪，有时是心被轻轻碰了一下。你今天做了件很暖的事，允许自己为这份柔软红一下眼眶。"
     },
     {
-      "id": "casual_chat-0897",
+      "id": "emotional_support-0926",
+      "category_cn": "安慰与倾听",
+      "trigger": "我今天居然对着客服发火了，事后又特别后悔",
+      "response": "发火之后的后悔，往往说明你在意别人的感受。你不是坏脾气的人，只是被耗到了极限——一句补救的话，就能让自己松下来。"
+    },
+    {
+      "id": "casual_chat-0927",
       "category_cn": "开心与分享",
-      "trigger": "我第一次自己手冲咖啡居然没翻车",
-      "response": "哇，第一次就能稳住，说明你水温和时间把控得不错。下次可以换一种豆子，记录一下配比，慢慢就能找到自己最喜欢的味道。这值得好好高兴一下！"
+      "trigger": "养了好几年的那盆君子兰，今年居然抽出了花箭",
+      "response": "养了好几年终于等来花箭，这种守候后的回报最让人满足。你这几年的耐心，都藏在这一箭里了，值得好好炫耀一下。"
     },
     {
-      "id": "casual_chat-0898",
+      "id": "casual_chat-0928",
       "category_cn": "开心与分享",
-      "trigger": "阳台上的薄荷悄悄长出了新叶子",
-      "response": "植物冒新芽的瞬间特别治愈。薄荷好养，记得给它充足阳光，土表干了再浇水。等长茂盛了，摘几片泡水，喝到自己种的薄荷茶会很满足。"
+      "trigger": "今天翻手机，翻到去年这个时候拍的照片，发现自己变化还挺大",
+      "response": "隔了一年回头看，才发现自己悄悄走了这么远。变化这种事，身在其中的时候最不容易察觉，一张旧照片就帮你把它照出来了。"
     },
     {
-      "id": "casual_chat-0899",
-      "category_cn": "兴趣爱好",
-      "trigger": "最近迷上了拼图，一坐就是一下午",
-      "response": "拼图很锻炼耐心和观察力，那种一块块对上的感觉确实上瘾。给自己留一盏好灯、放点轻音乐，把它当成一段专心的放松时间。完成后裱起来也是不错的装饰。"
+      "id": "casual_chat-0929",
+      "category_cn": "无聊与消遣",
+      "trigger": "排队的时候太无聊，我给前面每个人的发型起了外号",
+      "response": "给排队的人起外号，这可是独乐乐的典型操作。小心别被发现你在心里给人取名——不过说真的，哪个外号最得意？"
     },
     {
-      "id": "casual_chat-0900",
+      "id": "casual_chat-0930",
       "category_cn": "兴趣爱好",
-      "trigger": "我养的绿萝快被我浇死了，我是不是不适合养植物",
-      "response": "别急着下结论，绿萝往往是浇水太多比缺水更容易出问题。先停几天让土干一干，以后摸摸土表干了再浇。它能缓过来的，养植物本来就是慢慢摸索的过程。"
+      "trigger": "我最近开始学着把旧照片扫描进电脑，一张张整理得停不下来",
+      "response": "扫描旧照片是个越整越上瘾的活儿，每扫一张像翻开一段小历史。等整完那一箱，你就有了一本只属于自己家的影像册。"
     }
   ],
   "github": {
     "repo": "zh152-del/DialogueEvolution",
     "dir": "DialogueEvolution",
-    "verified": true,
-    "commit": "ceff6b152d529a56d474e52f7520351392c99a6b",
+    "verified": false,
+    "commit": null,
     "files": [
       {
         "path": "dialogues/daily_conversation.json",
-        "count": 157,
-        "sha256": "1162791d68a906371c32105ac7be0a170306e45c00a07ca9c80324e7ebb77899"
+        "count": 161,
+        "sha256": "5946f4a4e9a53a41e035b37d7946e3680ae760f246bbefd1ca67819b981fd9bf"
       },
       {
         "path": "dialogues/emotional_support.json",
-        "count": 146,
-        "sha256": "7e1bf26fe5999f0310f3aedc01aacd8a3f3d71e06886b278867139f168095ec3"
+        "count": 150,
+        "sha256": "89c16a9b01462ca9cb56ec38151133eee48788e74b35d07072a4ed9362482a53"
       },
       {
         "path": "dialogues/casual_chat.json",
-        "count": 160,
-        "sha256": "df9d74df53eef217e03631b912ec8c97dbc3e444ccfc6d7a0ac1f5818647f1ca"
+        "count": 164,
+        "sha256": "00a329af0240c3b7c6874ce22b88d78cfb03915e26b7a3d26fbe8c6c9931379a"
       },
       {
         "path": "dialogues/daily_life.json",
-        "count": 157,
-        "sha256": "f99dfa82d4069bea9e2f6b31f291bc9a8c663d745336273717832c8587884871"
+        "count": 161,
+        "sha256": "e43906ef3fc1c5462d1601bdf5f657fbd658b236abedbf55b2ae2bf546d617ce"
       },
       {
         "path": "dialogues/multi_turn.json",
-        "count": 144,
-        "sha256": "e0c656f2fba7e705aba379e07b96f25d0c38d7e0a1a223a47491d72f0ba90c42"
+        "count": 149,
+        "sha256": "615f45c401f0a9d057819677fe6d0ea2041211a6894dfc81f63163a8a3b741b6"
       },
       {
         "path": "dialogues/random_topics.json",
-        "count": 153,
-        "sha256": "5aa37138d15b1f659a5c3d4f450c154adf2b33fc45722d69cbf5ff9423ae7875"
+        "count": 158,
+        "sha256": "78eb76f189390a4c3c87603ffb5ba254b1d627f8a7c263313cee8be86101d387"
       }
     ]
   },

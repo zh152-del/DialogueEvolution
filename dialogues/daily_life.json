@@ -1,6 +1,6 @@
 {
   "category": "daily_life",
-  "count": 157,
+  "count": 161,
   "entries": [
     {
       "id": "daily_life-0132",
@@ -3234,6 +3234,78 @@
       "generated_date": "2026-12-03",
       "quality": "qualified",
       "qc_reasons": []
+    },
+    {
+      "category": "daily_life",
+      "category_cn": "生活琐事",
+      "trigger": "我发现家里的Wi-Fi密码贴了张纸条，但字迹已经模糊得看不清了",
+      "condition": "生活小麻烦",
+      "response": "密码纸条糊成这样就该重贴一张了，顺便换个好记又不容易被猜到的。懒得想的话，把路由器翻过来看看背面，通常也印着。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "生活",
+        "Wi-Fi",
+        "小麻烦"
+      ],
+      "generated_date": "2026-12-04",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "daily_life-0931"
+    },
+    {
+      "category": "daily_life",
+      "category_cn": "生活琐事",
+      "trigger": "我想给家里的钥匙都编上号，结果数了数，光钥匙就有十几把",
+      "condition": "生活琐事，整理",
+      "response": "十几把钥匙确实该编个号了，不然每次开门都得挨个试。按用途分一分——家门、信箱、车子，挂个不同颜色的小牌，以后就不必手忙脚乱了。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "生活",
+        "整理",
+        "钥匙"
+      ],
+      "generated_date": "2026-12-04",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "daily_life-0932"
+    },
+    {
+      "category": "daily_life",
+      "category_cn": "身体不舒服时的日常交流",
+      "trigger": "这两天说话多了嗓子就发紧，喝温水也只能缓一小会儿",
+      "condition": "轻微嗓子不适，求关怀",
+      "response": "最近是不是说话比较多，嗓子有点扛不住了？让它多歇歇、少讲点话，温水可以常抿着。要是好几天都没缓过来，或者疼得更厉害，去看看医生更稳妥。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "身体不适",
+        "嗓子",
+        "关怀"
+      ],
+      "generated_date": "2026-12-04",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "daily_life-0933"
+    },
+    {
+      "category": "daily_life",
+      "category_cn": "身体不舒服时的日常交流",
+      "trigger": "我今天下午开始胃里咕噜咕噜叫，还有点反酸，午饭是不是吃急了",
+      "condition": "轻微胃部不适",
+      "response": "吃得太急确实容易让胃闹点小情绪。接下来几顿放慢节奏、别吃太撑，先观察看看。要是反酸老不好或者疼起来，就别硬扛，去让医生瞧瞧。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "身体不适",
+        "胃",
+        "关怀"
+      ],
+      "generated_date": "2026-12-04",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "daily_life-0934"
     }
   ]
 }

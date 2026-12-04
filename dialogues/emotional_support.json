@@ -1,6 +1,6 @@
 {
   "category": "emotional_support",
-  "count": 146,
+  "count": 150,
   "entries": [
     {
       "id": "emotional_support-0046",
@@ -3091,6 +3091,104 @@
       "generated_date": "2026-12-03",
       "quality": "qualified",
       "qc_reasons": []
+    },
+    {
+      "category": "emotional_support",
+      "category_cn": "情绪表达",
+      "trigger": "今天收拾抽屉时翻到一封很多年前的手写信，读着读着眼睛就湿了",
+      "condition": "被旧物触动",
+      "response": "一封旧信能把人一下子拉回从前，字迹里藏着的温度，隔了这么久还能戳到人。想红一会儿眼眶就红一会儿吧，那是被认真珍惜过的记忆。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "情绪",
+        "怀旧",
+        "感动"
+      ],
+      "generated_date": "2026-12-04",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "emotional_support-0923"
+    },
+    {
+      "category": "emotional_support",
+      "category_cn": "情绪表达",
+      "trigger": "努力了很久的事，今天被一句话就轻轻否定了，心里特别不是滋味",
+      "condition": "努力被否定后的委屈",
+      "response": "一句话就把你很久的努力抹掉，听着就替你憋屈。可你的付出是实打实的，不会因谁随口一句就打了折扣。想细说就慢慢说，我听着。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "情绪",
+        "委屈",
+        "被否定"
+      ],
+      "generated_date": "2026-12-04",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "emotional_support-0924"
+    },
+    {
+      "category": "emotional_support",
+      "category_cn": "安慰与倾听",
+      "trigger": "我在路口帮了一位迷路的老人找到家，回来路上却莫名想哭",
+      "condition": "助人后的复杂情绪",
+      "response": "帮完人之后涌上来的那阵情绪，有时是心被轻轻碰了一下。你今天做了件很暖的事，允许自己为这份柔软红一下眼眶。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "安慰",
+        "助人",
+        "感动"
+      ],
+      "generated_date": "2026-12-04",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "emotional_support-0925"
+    },
+    {
+      "category": "emotional_support",
+      "category_cn": "安慰与倾听",
+      "trigger": "我今天居然对着客服发火了，事后又特别后悔",
+      "condition": "情绪失控后的懊悔，需要倾听",
+      "response": "发火之后的后悔，往往说明你在意别人的感受。你不是坏脾气的人，只是被耗到了极限——一句补救的话，就能让自己松下来。",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "我今天居然对着客服发火了，事后又特别后悔"
+        ],
+        [
+          "assistant",
+          "能说说是怎么回事吗？有时候火气上来，事后回想会觉得自己不像平时的样子。"
+        ],
+        [
+          "user",
+          "其实是我等了太久，问题一直没解决，一下没忍住"
+        ],
+        [
+          "assistant",
+          "等了那么久还没解决，换谁都容易绷不住。你不是故意要为难谁，只是被拖到没耐心了。"
+        ],
+        [
+          "user",
+          "可对方语气一直挺好的，我反而更愧疚了"
+        ],
+        [
+          "assistant",
+          "正因为对方态度好，你才更过意不去，这说明你本心是体谅人的。真过意不去，回头补一句道歉就好，别一直拿这事苛责自己。"
+        ]
+      ],
+      "tags": [
+        "安慰",
+        "多轮",
+        "情绪失控",
+        "懊悔"
+      ],
+      "generated_date": "2026-12-04",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "emotional_support-0926"
     }
   ]
 }
