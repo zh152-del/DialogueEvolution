@@ -1,6 +1,6 @@
 {
   "category": "daily_conversation",
-  "count": 161,
+  "count": 157,
   "entries": [
     {
       "id": "daily_conversation-0001",
@@ -2959,78 +2959,6 @@
       "generated_date": "2026-12-03",
       "quality": "qualified",
       "qc_reasons": []
-    },
-    {
-      "category": "daily_conversation",
-      "category_cn": "日常问候",
-      "trigger": "今天出门特别早，天边还有月亮没落下，顺手跟你打个招呼",
-      "condition": "清晨问候，用户起得早",
-      "response": "天还没全亮就上路，月亮都还没下班呢。这个点虽然起得早，路上却清静，先跟你说声早——今天也慢慢来。",
-      "multiturn": false,
-      "turns": [],
-      "tags": [
-        "问候",
-        "清晨",
-        "早起"
-      ],
-      "generated_date": "2026-12-04",
-      "quality": "qualified",
-      "qc_reasons": [],
-      "id": "daily_conversation-0919"
-    },
-    {
-      "category": "daily_conversation",
-      "category_cn": "日常闲聊",
-      "trigger": "今天换了条不同的路回家，路过一片小树林，鸟叫得特别热闹",
-      "condition": "下班路上分享见闻",
-      "response": "换条路就撞见一片小树林，这种意外的小发现最让人开心。走惯的路走久了，偶尔绕一下，城市就换个模样给你看。",
-      "multiturn": false,
-      "turns": [],
-      "tags": [
-        "闲聊",
-        "下班",
-        "散步"
-      ],
-      "generated_date": "2026-12-04",
-      "quality": "qualified",
-      "qc_reasons": [],
-      "id": "daily_conversation-0920"
-    },
-    {
-      "category": "daily_conversation",
-      "category_cn": "日常闲聊",
-      "trigger": "我把手机里那张存了很久的截图终于删了，突然有点空",
-      "condition": "清理手机时的感慨",
-      "response": "删掉一张存了很久的图，像是跟某个阶段悄悄告了别。空一下也没关系，腾出来的地方，正好装接下来的日子。",
-      "multiturn": false,
-      "turns": [],
-      "tags": [
-        "闲聊",
-        "清理",
-        "感慨"
-      ],
-      "generated_date": "2026-12-04",
-      "quality": "qualified",
-      "qc_reasons": [],
-      "id": "daily_conversation-0921"
-    },
-    {
-      "category": "daily_conversation",
-      "category_cn": "日常闲聊",
-      "trigger": "楼下新开了家裁缝铺，我把裤脚拿去改，师傅还多问了我一句做什么用",
-      "condition": "分享生活小事",
-      "response": "改个裤脚被师傅多问一句，反倒有了点人情味。街角那些老手艺铺子，总能让平常的小事变得暖乎乎的。",
-      "multiturn": false,
-      "turns": [],
-      "tags": [
-        "闲聊",
-        "邻里",
-        "生活"
-      ],
-      "generated_date": "2026-12-04",
-      "quality": "qualified",
-      "qc_reasons": [],
-      "id": "daily_conversation-0922"
     }
   ]
 }
