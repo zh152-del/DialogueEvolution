@@ -4,12 +4,12 @@
   "repo": "zh152-del/DialogueEvolution",
   "qualified_total": 947,
   "scene_categories": {
-    "daily_conversation": 5,
-    "emotional_support": 4,
-    "casual_chat": 5,
-    "daily_life": 5,
-    "multi_turn": 5,
-    "random_topics": 6
+    "daily_conversation": 162,
+    "emotional_support": 150,
+    "casual_chat": 165,
+    "daily_life": 162,
+    "multi_turn": 149,
+    "random_topics": 159
   },
   "files": [
     {

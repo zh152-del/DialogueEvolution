@@ -94,8 +94,8 @@
   "github": {
     "repo": "zh152-del/DialogueEvolution",
     "dir": "DialogueEvolution",
-    "verified": false,
-    "commit": null,
+    "verified": true,
+    "commit": "84af18a66bbcd53ecc4864deb0eb0e984298a401",
     "files": [
       {
         "path": "dialogues/daily_conversation.json",
@@ -129,7 +129,5 @@
       }
     ]
   },
-  "issues": [
-    "报告自引用：github.commit 留空、verified=false；真实 commit sha 与验证结果见当日邮件报告"
-  ]
+  "issues": []
 }
