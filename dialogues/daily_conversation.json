@@ -1,6 +1,6 @@
 {
   "category": "daily_conversation",
-  "count": 157,
+  "count": 162,
   "entries": [
     {
       "id": "daily_conversation-0001",
@@ -2957,6 +2957,113 @@
         "问候"
       ],
       "generated_date": "2026-12-03",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-0919",
+      "category": "daily_conversation",
+      "category_cn": "日常问候",
+      "trigger": "早上好，今天窗外的天蓝得有点不真实，出门前先跟你说一声",
+      "condition": "清晨醒来看到好天气，想分享心情",
+      "response": "蓝得透亮的天确实让人一早就心情好起来呢。今天出门带上这份好心情，愿你一整天都顺顺利利的，有空抬头多看看，这样的天不常见。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "问候",
+        "天气",
+        "好心情"
+      ],
+      "generated_date": "2026-12-05",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-0920",
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "我刚把旧手机里的照片往新手机导，导到一半卡住不动了",
+      "condition": "换手机迁移数据遇到问题，随口吐槽",
+      "response": "迁移照片卡住挺常见的，先别急。可以试试只挑重要的相册分批导，或者用电脑做中转，往往比一口气全搬更稳。卡住的那部分先放着，回头再补就行。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "手机",
+        "照片",
+        "生活琐事"
+      ],
+      "generated_date": "2026-12-05",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-0921",
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "路边有人摆摊卖手写的春联，我停下来看了好一会儿",
+      "condition": "年底逛街看到有烟火气的小摊",
+      "response": "手写春联那种一笔一画的劲儿，机器印的真比不了。年底看到这样的摊子，确实会让人停下脚步。有看中哪副吗？挑一副贴门口，年味儿一下就有了。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "春联",
+        "街头",
+        "年底"
+      ],
+      "generated_date": "2026-12-05",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-0922",
+      "category": "daily_conversation",
+      "category_cn": "日常问候",
+      "trigger": "早，昨晚做了个特别长的梦，醒来记不清内容，但那股情绪还挂在身上",
+      "condition": "清晨醒来，梦境情绪残留，想聊聊",
+      "response": "这种闷闷的又说不清最消耗人了。不用急着给它找个说法，先喝口温水把身体叫醒。要是这股劲儿一上午都散不掉，我们再慢慢捋，好吗？",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "早，昨晚做了个特别长的梦，醒来记不清内容，但那股情绪还挂在身上"
+        ],
+        [
+          "assistant",
+          "早上好呀。梦的内容忘了，情绪却留下来，这种感觉还挺奇妙的。是偏轻松的那种，还是有点沉甸甸的？"
+        ],
+        [
+          "user",
+          "说不上来，有点闷，好像梦里在赶什么，但又不着急"
+        ],
+        [
+          "assistant",
+          "这种闷闷的又说不清最消耗人了。不用急着给它找个说法，先喝口温水把身体叫醒。要是这股劲儿一上午都散不掉，我们再慢慢捋，好吗？"
+        ]
+      ],
+      "tags": [
+        "问候",
+        "梦境",
+        "情绪"
+      ],
+      "generated_date": "2026-12-05",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-0943",
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "我刚发现楼下那家店的背景音乐换成了老歌，听着有点恍惚",
+      "condition": "日常外出时发现小店变化",
+      "response": "熟悉的店面突然放起老歌，那种恍惚感特别真实，好像时间被按了下快进。有没有哪首特别勾起回忆的？老歌配着熟悉的场景，最容易让人停下来走神一会儿。下次路过可以多听两句。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "老歌",
+        "小店",
+        "日常"
+      ],
+      "generated_date": "2026-12-05",
       "quality": "qualified",
       "qc_reasons": []
     }

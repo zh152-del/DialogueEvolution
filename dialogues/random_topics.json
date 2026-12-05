@@ -1,6 +1,6 @@
 {
   "category": "random_topics",
-  "count": 153,
+  "count": 159,
   "entries": [
     {
       "id": "random_topics-0210",
@@ -3106,6 +3106,114 @@
         "亲情"
       ],
       "generated_date": "2026-12-03",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-0938",
+      "category": "random_topics",
+      "category_cn": "表达不满",
+      "trigger": "排了半小时队，轮到我时前面那锅菜被一个人全打包了，我白等了",
+      "condition": "排队久等后落空，表达不满",
+      "response": "排了半小时结果扑空，这火大得太有道理了。换谁都得憋屈。要是还能接受，问问能不能预留一份或者换个窗口，实在不想将就，转身走人也完全没问题，你这半小时已经够有耐心了。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "不满",
+        "排队",
+        "食堂"
+      ],
+      "generated_date": "2026-12-05",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-0939",
+      "category": "random_topics",
+      "category_cn": "寻求建议",
+      "trigger": "我想学摄影，但预算有限，不知道从一台什么设备开始",
+      "condition": "想入门摄影但预算有限，寻求建议",
+      "response": "预算有限反而容易走对路：先用手机把构图和光线练明白，这比设备重要得多。真想买，二手的微单或入门卡片机就够，把省下的钱花在多看片、多拍上。设备是最后才需要升级的东西，手和眼先练出来才是关键。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "摄影",
+        "预算",
+        "入门建议"
+      ],
+      "generated_date": "2026-12-05",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-0940",
+      "category": "random_topics",
+      "category_cn": "随机话题探索",
+      "trigger": "突然好奇，为什么切开的苹果放一会儿就变黄了",
+      "condition": "对日常现象产生好奇",
+      "response": "这个我刚好能聊两句：苹果切开后，果肉里的酚类物质遇到氧气，在酶的帮助下会氧化成褐色，跟铁生锈有点像。想延缓的话，滴点柠檬汁或者泡淡盐水就行。所以那盘变黄的苹果没坏，只是氧化了，放心吃。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "冷知识",
+        "食物",
+        "氧化"
+      ],
+      "generated_date": "2026-12-05",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-0941",
+      "category": "random_topics",
+      "category_cn": "用户不知道聊什么",
+      "trigger": "帮我起个话头吧，随便什么都行，我负责接",
+      "condition": "想聊天但没有话题",
+      "response": "那我抛一个：如果明天突然多出一整天假，你第一件想做的事是什么？不用考虑现实，随便想，这种问题最容易聊开，也最容易看出一个人最近心里惦记什么。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "不知道聊什么",
+        "话头",
+        "互动"
+      ],
+      "generated_date": "2026-12-05",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-0942",
+      "category": "random_topics",
+      "category_cn": "随机话题探索",
+      "trigger": "你说，为什么有些声音一听就知道是冬天，比如踩雪的咯吱声",
+      "condition": "对季节与声音的关联感到好奇",
+      "response": "踩雪那种咯吱声，确实是冬天专属的背景音，雪被压实时冰晶断裂才会响，别的季节听不到。声音和记忆绑得特别紧，所以一听见就自动把人拉回某个冬天。你这是在怀念下雪，还是在期待？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "冬天",
+        "声音",
+        "回忆"
+      ],
+      "generated_date": "2026-12-05",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-0947",
+      "category": "random_topics",
+      "category_cn": "随机话题探索",
+      "trigger": "突然好奇，为什么长时间盯着一个字看，会觉得它越看越不认识",
+      "condition": "对语义饱和现象好奇",
+      "response": "这个现象叫语义饱和：同一个字反复看，大脑对它的神经反应会疲劳，字形还在，意思却暂时断线了，就像单词看久了变成一堆笔画。不是眼睛的问题，是大脑在偷懒。休息几秒再看就恢复了，挺有意思的。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "冷知识",
+        "大脑",
+        "语义饱和"
+      ],
+      "generated_date": "2026-12-05",
       "quality": "qualified",
       "qc_reasons": []
     }

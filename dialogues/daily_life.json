@@ -1,6 +1,6 @@
 {
   "category": "daily_life",
-  "count": 157,
+  "count": 162,
   "entries": [
     {
       "id": "daily_life-0132",
@@ -3232,6 +3232,98 @@
         "应急"
       ],
       "generated_date": "2026-12-03",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-0930",
+      "category": "daily_life",
+      "category_cn": "生活琐事",
+      "trigger": "晾衣杆的伸缩杆突然滑下来了，一整杆衣服全堆在地上",
+      "condition": "晾晒衣物时杆子掉落",
+      "response": "一整杆衣服哗啦掉下来，那一下确实挺崩溃的。先别急着挂回去，看看杆子是卡扣松了还是螺纹滑丝，如果是滑丝，缠两圈生料带往往就能顶住。衣服先分拣一下，干净的重新挂，沾地的再洗一遍就好。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "晾衣杆",
+        "家务",
+        "生活琐事"
+      ],
+      "generated_date": "2026-12-05",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-0931",
+      "category": "daily_life",
+      "category_cn": "生活琐事",
+      "trigger": "燃气灶的火苗突然变小了，炒个菜半天都不熟",
+      "condition": "做饭时灶火变小影响烹饪",
+      "response": "火苗变小多半是出气口被汤汁堵了，或者电池快没电了。先看看灶头那圈小孔有没有积灰，用细针轻轻通一通，如果是打不着火那种软，换节电池试试。弄完再开火，一般就能恢复。炒菜这会儿先小火慢慢来，别着急。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "燃气灶",
+        "做饭",
+        "生活琐事"
+      ],
+      "generated_date": "2026-12-05",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-0932",
+      "category": "daily_life",
+      "category_cn": "身体不舒服时的日常交流",
+      "trigger": "我今天不小心咬到舌头了，现在说话都有点疼",
+      "condition": "咬伤舌头，日常交流不适",
+      "response": "咬到舌头那一下是真疼，说话都小心翼翼的。这两天尽量吃温软的东西，别碰太烫太硬的，让它自己长好。要是伤口起了白点或者几天还不好，就去口腔科看看，别自己瞎处理。今天先少说点话，让舌头歇歇。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "舌头",
+        "口腔",
+        "不适",
+        "就医提醒"
+      ],
+      "generated_date": "2026-12-05",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-0933",
+      "category": "daily_life",
+      "category_cn": "身体不舒服时的日常交流",
+      "trigger": "我这两天耳朵里像有回音，自己说话听着怪怪的",
+      "condition": "耳内回音感，说话时不适",
+      "response": "自己说话听着带回音，这种感觉确实让人有点在意。可能是最近休息不够或者耳朵有点堵，先观察两天。要是持续不好、或者听力有变化，建议去耳鼻喉科让医生看一下，别自己掏耳朵。今天先注意休息，少待在太吵的地方。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "耳朵",
+        "回音",
+        "不适",
+        "就医提醒"
+      ],
+      "generated_date": "2026-12-05",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-0946",
+      "category": "daily_life",
+      "category_cn": "生活琐事",
+      "trigger": "我把家里的旧报纸捆起来，翻到上面几十年前的日期，愣了一下",
+      "condition": "整理旧物时发现老报纸",
+      "response": "几十年前的报纸拿在手里，那种时间感很奇妙，纸都发黄了，上面的事却曾是今天的新闻。捆起来留着也好，哪天铺开看看，比任何历史课本都直观。整理到手酸的话就先歇会儿，旧物不急。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "旧报纸",
+        "整理",
+        "时间"
+      ],
+      "generated_date": "2026-12-05",
       "quality": "qualified",
       "qc_reasons": []
     }

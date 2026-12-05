@@ -1,133 +1,135 @@
 {
   "resource_version": "v0.1.26",
   "repo": "zh152-del/DialogueEvolution",
-  "generated_date": "2026-12-04",
+  "generated_date": "2026-12-05",
   "stats": {
-    "total": 26,
-    "qualified": 26,
+    "total": 30,
+    "qualified": 30,
     "to_review": 0,
     "unqualified": 0
   },
-  "qualified_total": 943,
+  "qualified_total": 947,
   "scene_distribution": {
-    "daily_conversation": 4,
+    "daily_conversation": 5,
     "emotional_support": 4,
-    "casual_chat": 4,
-    "daily_life": 4,
+    "casual_chat": 5,
+    "daily_life": 5,
     "multi_turn": 5,
-    "random_topics": 5
+    "random_topics": 6
   },
   "samples": [
     {
       "id": "daily_conversation-0919",
       "category_cn": "日常问候",
-      "trigger": "今天出门特别早，天边还有月亮没落下，顺手跟你打个招呼",
-      "response": "天还没全亮就上路，月亮都还没下班呢。这个点虽然起得早，路上却清静，先跟你说声早——今天也慢慢来。"
+      "trigger": "早上好，今天窗外的天蓝得有点不真实，出门前先跟你说一声",
+      "response": "蓝得透亮的天确实让人一早就心情好起来呢。今天出门带上这份好心情，愿你一整天都顺顺利利的，有空抬头多看看，这样的天不常见。"
     },
     {
       "id": "daily_conversation-0920",
       "category_cn": "日常闲聊",
-      "trigger": "今天换了条不同的路回家，路过一片小树林，鸟叫得特别热闹",
-      "response": "换条路就撞见一片小树林，这种意外的小发现最让人开心。走惯的路走久了，偶尔绕一下，城市就换个模样给你看。"
+      "trigger": "我刚把旧手机里的照片往新手机导，导到一半卡住不动了",
+      "response": "迁移照片卡住挺常见的，先别急。可以试试只挑重要的相册分批导，或者用电脑做中转，往往比一口气全搬更稳。卡住的那部分先放着，回头再补就行。"
     },
     {
       "id": "daily_conversation-0921",
       "category_cn": "日常闲聊",
-      "trigger": "我把手机里那张存了很久的截图终于删了，突然有点空",
-      "response": "删掉一张存了很久的图，像是跟某个阶段悄悄告了别。空一下也没关系，腾出来的地方，正好装接下来的日子。"
+      "trigger": "路边有人摆摊卖手写的春联，我停下来看了好一会儿",
+      "response": "手写春联那种一笔一画的劲儿，机器印的真比不了。年底看到这样的摊子，确实会让人停下脚步。有看中哪副吗？挑一副贴门口，年味儿一下就有了。"
     },
     {
       "id": "daily_conversation-0922",
-      "category_cn": "日常闲聊",
-      "trigger": "楼下新开了家裁缝铺，我把裤脚拿去改，师傅还多问了我一句做什么用",
-      "response": "改个裤脚被师傅多问一句，反倒有了点人情味。街角那些老手艺铺子，总能让平常的小事变得暖乎乎的。"
+      "category_cn": "日常问候",
+      "trigger": "早，昨晚做了个特别长的梦，醒来记不清内容，但那股情绪还挂在身上",
+      "response": "这种闷闷的又说不清最消耗人了。不用急着给它找个说法，先喝口温水把身体叫醒。要是这股劲儿一上午都散不掉，我们再慢慢捋，好吗？"
     },
     {
       "id": "emotional_support-0923",
       "category_cn": "情绪表达",
-      "trigger": "今天收拾抽屉时翻到一封很多年前的手写信，读着读着眼睛就湿了",
-      "response": "一封旧信能把人一下子拉回从前，字迹里藏着的温度，隔了这么久还能戳到人。想红一会儿眼眶就红一会儿吧，那是被认真珍惜过的记忆。"
+      "trigger": "我好像越来越习惯报喜不报忧，连难受都挑好听的说",
+      "response": "能察觉到这一点，其实已经很不容易了。总是挑好听的说，是因为怕给别人添负担吧？可你自己的难受也是真的，不用每次都替它找个漂亮说法。想说难听话的时候，我在这儿接着。"
     },
     {
       "id": "emotional_support-0924",
-      "category_cn": "情绪表达",
-      "trigger": "努力了很久的事，今天被一句话就轻轻否定了，心里特别不是滋味",
-      "response": "一句话就把你很久的努力抹掉，听着就替你憋屈。可你的付出是实打实的，不会因谁随口一句就打了折扣。想细说就慢慢说，我听着。"
+      "category_cn": "安慰与倾听",
+      "trigger": "我今天答应自己不看指标，结果到点还是没忍住看了，心里挺不是滋味",
+      "response": "约定了又没守住，那种跟自己较劲的感觉我懂。这不是意志力差，是那件事本来就牵着你的心。别把一次没忍住当成失败，明天把提醒往前挪一点就好。你已经比昨天多撑了好几个小时，这算数的。"
     },
     {
       "id": "emotional_support-0925",
       "category_cn": "安慰与倾听",
-      "trigger": "我在路口帮了一位迷路的老人找到家，回来路上却莫名想哭",
-      "response": "帮完人之后涌上来的那阵情绪，有时是心被轻轻碰了一下。你今天做了件很暖的事，允许自己为这份柔软红一下眼眶。"
+      "trigger": "我不太会安慰人，朋友难过的时候我总说错话，事后特别懊恼",
+      "response": "这个很多人都会踩。想想朋友找你时要的是什么，多半就是我在。下次先忍住建议，只回应一句这确实挺难受的，往往就够了。等对方问你觉得呢，再给建议也不迟。"
     },
     {
-      "id": "emotional_support-0926",
-      "category_cn": "安慰与倾听",
-      "trigger": "我今天居然对着客服发火了，事后又特别后悔",
-      "response": "发火之后的后悔，往往说明你在意别人的感受。你不是坏脾气的人，只是被耗到了极限——一句补救的话，就能让自己松下来。"
+      "id": "casual_chat-0926",
+      "category_cn": "开心与分享",
+      "trigger": "我养的含羞草终于被我碰一下就合拢叶子了，我逗了一下午",
+      "response": "逗了一下午，画面感好强。含羞草那一下合拢真的像害羞一样，每次看都觉得神奇。它现在反应这么灵敏，说明养得挺健康的，你这份耐心没白费呀。"
     },
     {
       "id": "casual_chat-0927",
-      "category_cn": "开心与分享",
-      "trigger": "养了好几年的那盆君子兰，今年居然抽出了花箭",
-      "response": "养了好几年终于等来花箭，这种守候后的回报最让人满足。你这几年的耐心，都藏在这一箭里了，值得好好炫耀一下。"
+      "category_cn": "无聊与消遣",
+      "trigger": "无聊到给家里每支笔都拧开盖子弹了一下，给它们排了个音色顺序",
+      "response": "给笔排队听音色，这玩法还挺有创意的。说结果吧，哪支笔赢了？我猜那种老式圆珠笔的咔哒声最能打。无聊到这份上，说明你今天是真的闲下来了，不如顺势发呆五分钟，也挺解乏。"
     },
     {
       "id": "casual_chat-0928",
-      "category_cn": "开心与分享",
-      "trigger": "今天翻手机，翻到去年这个时候拍的照片，发现自己变化还挺大",
-      "response": "隔了一年回头看，才发现自己悄悄走了这么远。变化这种事，身在其中的时候最不容易察觉，一张旧照片就帮你把它照出来了。"
+      "category_cn": "兴趣爱好",
+      "trigger": "我最近迷上了给旧照片写说明，一张一张补上日期和地点",
+      "response": "给旧照片补日期地点，这其实是在给记忆做索引呢。写着写着常会冒出原来那天是这样的意外感。建议写的时候顺手记一句当时心情，以后翻起来比光有日期生动多了。"
     },
     {
       "id": "casual_chat-0929",
-      "category_cn": "无聊与消遣",
-      "trigger": "排队的时候太无聊，我给前面每个人的发型起了外号",
-      "response": "给排队的人起外号，这可是独乐乐的典型操作。小心别被发现你在心里给人取名——不过说真的，哪个外号最得意？"
+      "category_cn": "兴趣爱好",
+      "trigger": "我想学画画，可一拿起笔就觉得自己画得四不像，特别泄气",
+      "response": "画小景的话，先别追求像。找个只画轮廓不涂细节的练习，每天十分钟，两周后你自己都会吓一跳。歪的线条也是你的笔迹，先接受它，手才会慢慢跟上眼睛。"
     },
     {
-      "id": "casual_chat-0930",
-      "category_cn": "兴趣爱好",
-      "trigger": "我最近开始学着把旧照片扫描进电脑，一张张整理得停不下来",
-      "response": "扫描旧照片是个越整越上瘾的活儿，每扫一张像翻开一段小历史。等整完那一箱，你就有了一本只属于自己家的影像册。"
+      "id": "daily_life-0930",
+      "category_cn": "生活琐事",
+      "trigger": "晾衣杆的伸缩杆突然滑下来了，一整杆衣服全堆在地上",
+      "response": "一整杆衣服哗啦掉下来，那一下确实挺崩溃的。先别急着挂回去，看看杆子是卡扣松了还是螺纹滑丝，如果是滑丝，缠两圈生料带往往就能顶住。衣服先分拣一下，干净的重新挂，沾地的再洗一遍就好。"
     }
   ],
   "github": {
     "repo": "zh152-del/DialogueEvolution",
     "dir": "DialogueEvolution",
-    "verified": true,
-    "commit": "a6393d0354efc101bea9b46de14ca0aeb75493e5",
+    "verified": false,
+    "commit": null,
     "files": [
       {
         "path": "dialogues/daily_conversation.json",
-        "count": 161,
-        "sha256": "5946f4a4e9a53a41e035b37d7946e3680ae760f246bbefd1ca67819b981fd9bf"
+        "count": 162,
+        "sha256": "dfaa6927a8260dbad8eb2cd21e8a23aeeace0b4afc8778799d0a20f608e67467"
       },
       {
         "path": "dialogues/emotional_support.json",
         "count": 150,
-        "sha256": "89c16a9b01462ca9cb56ec38151133eee48788e74b35d07072a4ed9362482a53"
+        "sha256": "eee9d34aec07e31109ac752f01f9f4397802015164d4d51a10cc82adc72a9584"
       },
       {
         "path": "dialogues/casual_chat.json",
-        "count": 164,
-        "sha256": "00a329af0240c3b7c6874ce22b88d78cfb03915e26b7a3d26fbe8c6c9931379a"
+        "count": 165,
+        "sha256": "0af63efa488e7027b140ce09ea3e1143c154086a8dbce005c2633f4ffef97586"
       },
       {
         "path": "dialogues/daily_life.json",
-        "count": 161,
-        "sha256": "e43906ef3fc1c5462d1601bdf5f657fbd658b236abedbf55b2ae2bf546d617ce"
+        "count": 162,
+        "sha256": "02df669f20297e62f45bad037bf7872b98d44a147523c9b88f3ff23915b854a3"
       },
       {
         "path": "dialogues/multi_turn.json",
         "count": 149,
-        "sha256": "615f45c401f0a9d057819677fe6d0ea2041211a6894dfc81f63163a8a3b741b6"
+        "sha256": "19855c06d51e4f2bf461dc20d1d2ffd54af72a02cc62db345eb2259e6844bb0a"
       },
       {
         "path": "dialogues/random_topics.json",
-        "count": 158,
-        "sha256": "78eb76f189390a4c3c87603ffb5ba254b1d627f8a7c263313cee8be86101d387"
+        "count": 159,
+        "sha256": "f2575cea1196703955d930249a4742b27421e1ee41bec39339ce92575386c68a"
       }
     ]
   },
-  "issues": []
+  "issues": [
+    "报告自引用：github.commit 留空、verified=false；真实 commit sha 与验证结果见当日邮件报告"
+  ]
 }

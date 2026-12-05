@@ -1,6 +1,6 @@
 {
   "category": "casual_chat",
-  "count": 160,
+  "count": 165,
   "entries": [
     {
       "id": "casual_chat-0084",
@@ -3292,6 +3292,114 @@
         "日常"
       ],
       "generated_date": "2026-12-03",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-0926",
+      "category": "casual_chat",
+      "category_cn": "开心与分享",
+      "trigger": "我养的含羞草终于被我碰一下就合拢叶子了，我逗了一下午",
+      "condition": "观察到植物有趣反应，开心分享",
+      "response": "逗了一下午，画面感好强。含羞草那一下合拢真的像害羞一样，每次看都觉得神奇。它现在反应这么灵敏，说明养得挺健康的，你这份耐心没白费呀。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "植物",
+        "开心",
+        "分享"
+      ],
+      "generated_date": "2026-12-05",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-0927",
+      "category": "casual_chat",
+      "category_cn": "无聊与消遣",
+      "trigger": "无聊到给家里每支笔都拧开盖子弹了一下，给它们排了个音色顺序",
+      "condition": "极度无聊时找乐子",
+      "response": "给笔排队听音色，这玩法还挺有创意的。说结果吧，哪支笔赢了？我猜那种老式圆珠笔的咔哒声最能打。无聊到这份上，说明你今天是真的闲下来了，不如顺势发呆五分钟，也挺解乏。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "无聊",
+        "小游戏",
+        "消遣"
+      ],
+      "generated_date": "2026-12-05",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-0928",
+      "category": "casual_chat",
+      "category_cn": "兴趣爱好",
+      "trigger": "我最近迷上了给旧照片写说明，一张一张补上日期和地点",
+      "condition": "整理旧照片时发现新乐趣",
+      "response": "给旧照片补日期地点，这其实是在给记忆做索引呢。写着写着常会冒出原来那天是这样的意外感。建议写的时候顺手记一句当时心情，以后翻起来比光有日期生动多了。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "照片",
+        "回忆",
+        "兴趣"
+      ],
+      "generated_date": "2026-12-05",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-0929",
+      "category": "casual_chat",
+      "category_cn": "兴趣爱好",
+      "trigger": "我想学画画，可一拿起笔就觉得自己画得四不像，特别泄气",
+      "condition": "想学画画但自我要求过高而放弃",
+      "response": "画小景的话，先别追求像。找个只画轮廓不涂细节的练习，每天十分钟，两周后你自己都会吓一跳。歪的线条也是你的笔迹，先接受它，手才会慢慢跟上眼睛。",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "我想学画画，可一拿起笔就觉得自己画得四不像，特别泄气"
+        ],
+        [
+          "assistant",
+          "刚开始都这样，眼睛的标准跑得比手快太多，四不像才是常态。你平时想画的是什么？"
+        ],
+        [
+          "user",
+          "就想画点窗外的小景，可线条怎么画都歪"
+        ],
+        [
+          "assistant",
+          "画小景的话，先别追求像。找个只画轮廓不涂细节的练习，每天十分钟，两周后你自己都会吓一跳。歪的线条也是你的笔迹，先接受它，手才会慢慢跟上眼睛。"
+        ]
+      ],
+      "tags": [
+        "画画",
+        "兴趣",
+        "挫败"
+      ],
+      "generated_date": "2026-12-05",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-0945",
+      "category": "casual_chat",
+      "category_cn": "开心与分享",
+      "trigger": "我第一次把粥熬出了米油，高兴得拍了张照",
+      "condition": "做饭小成功，开心分享",
+      "response": "熬出米油那层膜，可是熬粥的隐藏成就，说明火候和时间都对了。拍下来太对了，这种小胜利值得留个纪念。下次可以试试加点干贝或花生，能让米油更香更浓。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "做饭",
+        "粥",
+        "成就",
+        "开心"
+      ],
+      "generated_date": "2026-12-05",
       "quality": "qualified",
       "qc_reasons": []
     }

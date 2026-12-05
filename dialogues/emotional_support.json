@@ -1,6 +1,6 @@
 {
   "category": "emotional_support",
-  "count": 146,
+  "count": 150,
   "entries": [
     {
       "id": "emotional_support-0046",
@@ -3089,6 +3089,96 @@
         "调整"
       ],
       "generated_date": "2026-12-03",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-0923",
+      "category": "emotional_support",
+      "category_cn": "情绪表达",
+      "trigger": "我好像越来越习惯报喜不报忧，连难受都挑好听的说",
+      "condition": "意识到自己在隐藏真实情绪",
+      "response": "能察觉到这一点，其实已经很不容易了。总是挑好听的说，是因为怕给别人添负担吧？可你自己的难受也是真的，不用每次都替它找个漂亮说法。想说难听话的时候，我在这儿接着。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "情绪",
+        "自我觉察",
+        "倾诉"
+      ],
+      "generated_date": "2026-12-05",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-0924",
+      "category": "emotional_support",
+      "category_cn": "安慰与倾听",
+      "trigger": "我今天答应自己不看指标，结果到点还是没忍住看了，心里挺不是滋味",
+      "condition": "又一次没做到对自己的小约定，感到自责",
+      "response": "约定了又没守住，那种跟自己较劲的感觉我懂。这不是意志力差，是那件事本来就牵着你的心。别把一次没忍住当成失败，明天把提醒往前挪一点就好。你已经比昨天多撑了好几个小时，这算数的。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "自责",
+        "习惯",
+        "安慰"
+      ],
+      "generated_date": "2026-12-05",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-0925",
+      "category": "emotional_support",
+      "category_cn": "安慰与倾听",
+      "trigger": "我不太会安慰人，朋友难过的时候我总说错话，事后特别懊恼",
+      "condition": "因不会安慰朋友而自责，想倾诉",
+      "response": "这个很多人都会踩。想想朋友找你时要的是什么，多半就是我在。下次先忍住建议，只回应一句这确实挺难受的，往往就够了。等对方问你觉得呢，再给建议也不迟。",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "我不太会安慰人，朋友难过的时候我总说错话，事后特别懊恼"
+        ],
+        [
+          "assistant",
+          "懊恼说明你是真把朋友的感受放在心上了，这份在意本身就很难得。你说的说错话，一般是哪类？是讲道理讲多了，还是不知怎么接？"
+        ],
+        [
+          "user",
+          "我老想给建议，说完才发现人家只是想有人听"
+        ],
+        [
+          "assistant",
+          "这个很多人都会踩。想想朋友找你时要的是什么，多半就是我在。下次先忍住建议，只回应一句这确实挺难受的，往往就够了。等对方问你觉得呢，再给建议也不迟。"
+        ]
+      ],
+      "tags": [
+        "安慰",
+        "朋友",
+        "自责"
+      ],
+      "generated_date": "2026-12-05",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-0944",
+      "category": "emotional_support",
+      "category_cn": "安慰与倾听",
+      "trigger": "我今天把攒了好久的委屈一口气说了出来，说完反而有点空",
+      "condition": "倾诉后感到空虚",
+      "response": "憋了很久的东西一旦倒出来，那种空落落是正常的，就像一直绷着的弦突然松开，人会有点不适应。这不是坏事，是心里终于腾出地方了。先别急着填满它，空一会儿也没关系，慢慢就有新的东西进来了。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "倾诉",
+        "委屈",
+        "空虚",
+        "安慰"
+      ],
+      "generated_date": "2026-12-05",
       "quality": "qualified",
       "qc_reasons": []
     }
