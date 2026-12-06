@@ -1,133 +1,136 @@
 {
-  "resource_version": "v0.1.26",
+  "resource_version": "v0.1.27",
   "repo": "zh152-del/DialogueEvolution",
-  "generated_date": "2026-12-05",
+  "generated_date": "2026-12-06",
   "stats": {
     "total": 30,
-    "qualified": 30,
+    "qualified": 28,
     "to_review": 0,
-    "unqualified": 0
+    "unqualified": 2
   },
-  "qualified_total": 947,
+  "qualified_total": 975,
   "scene_distribution": {
     "daily_conversation": 5,
-    "emotional_support": 4,
+    "emotional_support": 5,
     "casual_chat": 5,
-    "daily_life": 5,
+    "daily_life": 3,
     "multi_turn": 5,
-    "random_topics": 6
+    "random_topics": 5
   },
   "samples": [
     {
-      "id": "daily_conversation-0919",
-      "category_cn": "日常问候",
-      "trigger": "早上好，今天窗外的天蓝得有点不真实，出门前先跟你说一声",
-      "response": "蓝得透亮的天确实让人一早就心情好起来呢。今天出门带上这份好心情，愿你一整天都顺顺利利的，有空抬头多看看，这样的天不常见。"
-    },
-    {
-      "id": "daily_conversation-0920",
+      "id": "daily_conversation-0949",
       "category_cn": "日常闲聊",
-      "trigger": "我刚把旧手机里的照片往新手机导，导到一半卡住不动了",
-      "response": "迁移照片卡住挺常见的，先别急。可以试试只挑重要的相册分批导，或者用电脑做中转，往往比一口气全搬更稳。卡住的那部分先放着，回头再补就行。"
+      "trigger": "我把冰箱贴重新排了一遍，发现有好几个都是旅行时带回来的",
+      "response": "冰箱贴排一排还挺有仪式感的，哪一个最让您想念那段旅程？"
     },
     {
-      "id": "daily_conversation-0921",
-      "category_cn": "日常闲聊",
-      "trigger": "路边有人摆摊卖手写的春联，我停下来看了好一会儿",
-      "response": "手写春联那种一笔一画的劲儿，机器印的真比不了。年底看到这样的摊子，确实会让人停下脚步。有看中哪副吗？挑一副贴门口，年味儿一下就有了。"
-    },
-    {
-      "id": "daily_conversation-0922",
+      "id": "daily_conversation-0950",
       "category_cn": "日常问候",
-      "trigger": "早，昨晚做了个特别长的梦，醒来记不清内容，但那股情绪还挂在身上",
-      "response": "这种闷闷的又说不清最消耗人了。不用急着给它找个说法，先喝口温水把身体叫醒。要是这股劲儿一上午都散不掉，我们再慢慢捋，好吗？"
+      "trigger": "早，今天出门前发现鞋柜里少了一只拖鞋",
+      "response": "一大早就开始破案了，另一只八成藏在沙发底下吧。今天出门还顺利吗？"
     },
     {
-      "id": "emotional_support-0923",
+      "id": "emotional_support-0954",
       "category_cn": "情绪表达",
-      "trigger": "我好像越来越习惯报喜不报忧，连难受都挑好听的说",
-      "response": "能察觉到这一点，其实已经很不容易了。总是挑好听的说，是因为怕给别人添负担吧？可你自己的难受也是真的，不用每次都替它找个漂亮说法。想说难听话的时候，我在这儿接着。"
+      "trigger": "我今天莫名其妙地想哭，又说不上来为什么",
+      "response": "有时候情绪就是这样，不需要理由也能来。您不用急着弄明白它，先让自己待一会儿，我在这儿陪着。"
     },
     {
-      "id": "emotional_support-0924",
+      "id": "emotional_support-0955",
       "category_cn": "安慰与倾听",
-      "trigger": "我今天答应自己不看指标，结果到点还是没忍住看了，心里挺不是滋味",
-      "response": "约定了又没守住，那种跟自己较劲的感觉我懂。这不是意志力差，是那件事本来就牵着你的心。别把一次没忍住当成失败，明天把提醒往前挪一点就好。你已经比昨天多撑了好几个小时，这算数的。"
+      "trigger": "我把一件藏了很久的心事告诉了朋友，结果他随口就告诉了别人",
+      "response": "把心事交出去是需要勇气的，被这样对待确实让人心寒。您愿意说给我听，我很珍惜这份信任，不会到处讲。"
     },
     {
-      "id": "emotional_support-0925",
-      "category_cn": "安慰与倾听",
-      "trigger": "我不太会安慰人，朋友难过的时候我总说错话，事后特别懊恼",
-      "response": "这个很多人都会踩。想想朋友找你时要的是什么，多半就是我在。下次先忍住建议，只回应一句这确实挺难受的，往往就够了。等对方问你觉得呢，再给建议也不迟。"
-    },
-    {
-      "id": "casual_chat-0926",
+      "id": "casual_chat-0959",
       "category_cn": "开心与分享",
-      "trigger": "我养的含羞草终于被我碰一下就合拢叶子了，我逗了一下午",
-      "response": "逗了一下午，画面感好强。含羞草那一下合拢真的像害羞一样，每次看都觉得神奇。它现在反应这么灵敏，说明养得挺健康的，你这份耐心没白费呀。"
+      "trigger": "我第一次把自己种的辣椒炒了菜，辣得直吸气",
+      "response": "自己种的辣椒就是有脾气，辣得吸气也值了吧？下次少放两个就不至于了。"
     },
     {
-      "id": "casual_chat-0927",
-      "category_cn": "无聊与消遣",
-      "trigger": "无聊到给家里每支笔都拧开盖子弹了一下，给它们排了个音色顺序",
-      "response": "给笔排队听音色，这玩法还挺有创意的。说结果吧，哪支笔赢了？我猜那种老式圆珠笔的咔哒声最能打。无聊到这份上，说明你今天是真的闲下来了，不如顺势发呆五分钟，也挺解乏。"
-    },
-    {
-      "id": "casual_chat-0928",
+      "id": "casual_chat-0960",
       "category_cn": "兴趣爱好",
-      "trigger": "我最近迷上了给旧照片写说明，一张一张补上日期和地点",
-      "response": "给旧照片补日期地点，这其实是在给记忆做索引呢。写着写着常会冒出原来那天是这样的意外感。建议写的时候顺手记一句当时心情，以后翻起来比光有日期生动多了。"
+      "trigger": "我最近开始学桥牌，规则记是记住了，打起来还是晕",
+      "response": "桥牌规则确实绕，打起来晕很正常。先把叫牌那几步记牢，慢慢就顺了。"
     },
     {
-      "id": "casual_chat-0929",
-      "category_cn": "兴趣爱好",
-      "trigger": "我想学画画，可一拿起笔就觉得自己画得四不像，特别泄气",
-      "response": "画小景的话，先别追求像。找个只画轮廓不涂细节的练习，每天十分钟，两周后你自己都会吓一跳。歪的线条也是你的笔迹，先接受它，手才会慢慢跟上眼睛。"
-    },
-    {
-      "id": "daily_life-0930",
+      "id": "daily_life-0964",
       "category_cn": "生活琐事",
-      "trigger": "晾衣杆的伸缩杆突然滑下来了，一整杆衣服全堆在地上",
-      "response": "一整杆衣服哗啦掉下来，那一下确实挺崩溃的。先别急着挂回去，看看杆子是卡扣松了还是螺纹滑丝，如果是滑丝，缠两圈生料带往往就能顶住。衣服先分拣一下，干净的重新挂，沾地的再洗一遍就好。"
+      "trigger": "我家的门锁这两天有点涩，钥匙要拧好几下才开",
+      "response": "门锁发涩可以先往锁芯里点少许铅笔芯粉润滑，别硬拧。要是还不行，找师傅看看更稳妥。"
+    },
+    {
+      "id": "daily_life-0965",
+      "category_cn": "生活琐事",
+      "trigger": "晚饭不知道吃什么，冰箱里就剩点青菜和鸡蛋",
+      "response": "青菜鸡蛋挺好搭配的，想吃点热乎的还是清淡的？"
+    },
+    {
+      "id": "multi_turn-0967",
+      "category_cn": "多轮连续交流",
+      "trigger": "诶，跟你说个事，我刚做了一个挺纠结的决定",
+      "response": "说来听听，是已经定了还是还在犹豫？"
+    },
+    {
+      "id": "multi_turn-0968",
+      "category_cn": "主动开启话题",
+      "trigger": "我先开个口——刚发现楼下便利店门口摆了台老式爆米花机",
+      "response": "老式爆米花机现在少见啦，那声'砰'是不是特别怀旧？"
+    },
+    {
+      "id": "random_topics-0972",
+      "category_cn": "用户不知道聊什么",
+      "trigger": "今天脑子一片浆糊，你随便给我起个话头吧",
+      "response": "那聊点轻的：如果明天突然多出一整天假，您第一件事想干嘛？"
+    },
+    {
+      "id": "random_topics-0973",
+      "category_cn": "表达不满",
+      "trigger": "我刚买的水杯用了一个月，杯盖的密封圈就变形漏水了，太糟心了",
+      "response": "一个月就漏水确实闹心，先看看能不能找商家换密封圈。买的时候有发票吗？"
     }
   ],
   "github": {
     "repo": "zh152-del/DialogueEvolution",
     "dir": "DialogueEvolution",
-    "verified": true,
-    "commit": "84af18a66bbcd53ecc4864deb0eb0e984298a401",
+    "verified": false,
+    "commit": null,
     "files": [
       {
         "path": "dialogues/daily_conversation.json",
-        "count": 162,
-        "sha256": "dfaa6927a8260dbad8eb2cd21e8a23aeeace0b4afc8778799d0a20f608e67467"
+        "count": 167,
+        "sha256": "355a3464efd1db2eaf0d331f613e42a14098e20c6234ebbf5ce0363bebc5ba77"
       },
       {
         "path": "dialogues/emotional_support.json",
-        "count": 150,
-        "sha256": "eee9d34aec07e31109ac752f01f9f4397802015164d4d51a10cc82adc72a9584"
+        "count": 155,
+        "sha256": "94f4fa402bcb818c99f3158763957ce5097c9f50339610b6a29b0d216bc511a2"
       },
       {
         "path": "dialogues/casual_chat.json",
-        "count": 165,
-        "sha256": "0af63efa488e7027b140ce09ea3e1143c154086a8dbce005c2633f4ffef97586"
+        "count": 170,
+        "sha256": "0a804c2f103c1097578beb7d7810de2191ccf392409bea951fb247c32cd9cda9"
       },
       {
         "path": "dialogues/daily_life.json",
-        "count": 162,
-        "sha256": "02df669f20297e62f45bad037bf7872b98d44a147523c9b88f3ff23915b854a3"
+        "count": 165,
+        "sha256": "bb1a873a9e9b482824f7a4e77cf0aff7d201329847ad9f7398d2472f4af39730"
       },
       {
         "path": "dialogues/multi_turn.json",
-        "count": 149,
-        "sha256": "19855c06d51e4f2bf461dc20d1d2ffd54af72a02cc62db345eb2259e6844bb0a"
+        "count": 154,
+        "sha256": "99b15530a342b8d4d08ac2c7494e32f869f6d627b05612bed7a9c2316b46378e"
       },
       {
         "path": "dialogues/random_topics.json",
-        "count": 159,
-        "sha256": "f2575cea1196703955d930249a4742b27421e1ee41bec39339ce92575386c68a"
+        "count": 164,
+        "sha256": "3eee1b4ccbd82524e89e776f321094f6211285a9919ddc015f1b5c97a5fa0243"
       }
     ]
   },
-  "issues": []
+  "issues": [
+    "安全风险词",
+    "安全风险词"
+  ]
 }

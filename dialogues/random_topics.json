@@ -1,6 +1,6 @@
 {
   "category": "random_topics",
-  "count": 159,
+  "count": 164,
   "entries": [
     {
       "id": "random_topics-0210",
@@ -3216,6 +3216,121 @@
       "generated_date": "2026-12-05",
       "quality": "qualified",
       "qc_reasons": []
+    },
+    {
+      "category": "random_topics",
+      "category_cn": "用户不知道聊什么",
+      "trigger": "今天脑子一片浆糊，你随便给我起个话头吧",
+      "condition": "用户思绪混乱，需要话题引导",
+      "response": "那聊点轻的：如果明天突然多出一整天假，您第一件事想干嘛？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "不知道聊什么",
+        "话头",
+        "引导"
+      ],
+      "generated_date": "2026-12-06",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "random_topics-0972"
+    },
+    {
+      "category": "random_topics",
+      "category_cn": "表达不满",
+      "trigger": "我刚买的水杯用了一个月，杯盖的密封圈就变形漏水了，太糟心了",
+      "condition": "用户表达对商品质量的不满",
+      "response": "一个月就漏水确实闹心，先看看能不能找商家换密封圈。买的时候有发票吗？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "表达不满",
+        "商品质量",
+        "维权"
+      ],
+      "generated_date": "2026-12-06",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "random_topics-0973"
+    },
+    {
+      "category": "random_topics",
+      "category_cn": "寻求建议",
+      "trigger": "我想学门新手艺，但不知道选什么好，给点建议？",
+      "condition": "用户想培养新技能，寻求建议",
+      "response": "看您喜欢动手动静：动手可以试试烘焙或木工，安静点的可以学书法或口琴。您平时更喜欢哪种？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "寻求建议",
+        "新手艺",
+        "选择"
+      ],
+      "generated_date": "2026-12-06",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "random_topics-0974"
+    },
+    {
+      "category": "random_topics",
+      "category_cn": "随机话题探索",
+      "trigger": "突然好奇：为什么老房子里的木头门推开时总会'吱呀'响",
+      "condition": "用户抛出随机的生活观察话题",
+      "response": "那是门轴缺了润滑，木头受潮也会让摩擦声更明显。您家老门也这样吗？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "随机话题",
+        "老门",
+        "生活观察"
+      ],
+      "generated_date": "2026-12-06",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "random_topics-0975"
+    },
+    {
+      "category": "random_topics",
+      "category_cn": "随机话题探索",
+      "trigger": "陪我瞎聊会儿，出个能聊十分钟的题目",
+      "condition": "用户想聊但没头绪，通过多轮展开随机话题",
+      "response": "那聊'如果可以给一座城市配音'？您觉得北京该配什么声？",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "陪我瞎聊会儿，出个能聊十分钟的题目"
+        ],
+        [
+          "assistant",
+          "那聊'如果可以给一座城市配音'？您觉得北京该配什么声？"
+        ],
+        [
+          "user",
+          "北京应该配鸽哨声，特地道"
+        ],
+        [
+          "assistant",
+          "有味道！那上海呢？"
+        ],
+        [
+          "user",
+          "上海配弄堂里的叫卖声吧"
+        ],
+        [
+          "assistant",
+          "越来越有画面了，您这题目真能聊十分钟。"
+        ]
+      ],
+      "tags": [
+        "随机话题",
+        "多轮",
+        "城市"
+      ],
+      "generated_date": "2026-12-06",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "random_topics-0976"
     }
   ]
 }

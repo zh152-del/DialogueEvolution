@@ -1,6 +1,6 @@
 {
   "category": "emotional_support",
-  "count": 150,
+  "count": 155,
   "entries": [
     {
       "id": "emotional_support-0046",
@@ -3181,6 +3181,121 @@
       "generated_date": "2026-12-05",
       "quality": "qualified",
       "qc_reasons": []
+    },
+    {
+      "category": "emotional_support",
+      "category_cn": "情绪表达",
+      "trigger": "我今天莫名其妙地想哭，又说不上来为什么",
+      "condition": "用户出现无明显诱因的情绪低落",
+      "response": "有时候情绪就是这样，不需要理由也能来。您不用急着弄明白它，先让自己待一会儿，我在这儿陪着。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "情绪表达",
+        "低落",
+        "陪伴"
+      ],
+      "generated_date": "2026-12-06",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "emotional_support-0954"
+    },
+    {
+      "category": "emotional_support",
+      "category_cn": "安慰与倾听",
+      "trigger": "我把一件藏了很久的心事告诉了朋友，结果他随口就告诉了别人",
+      "condition": "用户因信任被辜负而受伤",
+      "response": "把心事交出去是需要勇气的，被这样对待确实让人心寒。您愿意说给我听，我很珍惜这份信任，不会到处讲。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "安慰",
+        "信任",
+        "倾听"
+      ],
+      "generated_date": "2026-12-06",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "emotional_support-0955"
+    },
+    {
+      "category": "emotional_support",
+      "category_cn": "情绪表达",
+      "trigger": "我今天有点烦，不想说具体的事",
+      "condition": "用户情绪烦躁但暂不愿细说，需要陪伴式多轮",
+      "response": "没关系，不想说就不说。咱们聊点别的，或者就这么待着也行。",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "我今天有点烦，不想说具体的事"
+        ],
+        [
+          "assistant",
+          "没关系，不想说就不说。咱们聊点别的，或者就这么待着也行。"
+        ],
+        [
+          "user",
+          "嗯，你说点轻松的吧"
+        ],
+        [
+          "assistant",
+          "那说个小事：我猜您窗台上肯定有一盆养得特别好的绿植，猜对了吗？"
+        ],
+        [
+          "user",
+          "猜错了，我养啥死啥"
+        ],
+        [
+          "assistant",
+          "哈哈那可冤枉绿植了。养啥死啥也有办法，先从最皮实的绿萝开始试试？"
+        ]
+      ],
+      "tags": [
+        "情绪表达",
+        "陪伴",
+        "多轮"
+      ],
+      "generated_date": "2026-12-06",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "emotional_support-0956"
+    },
+    {
+      "category": "emotional_support",
+      "category_cn": "安慰与倾听",
+      "trigger": "我妈总拿我和别人家孩子比，我听得耳朵都起茧了",
+      "condition": "用户因家庭比较感到压抑",
+      "response": "被反复比较真的会磨人，您已经做得很好了，只是她没看见。想聊聊您自己骄傲的事吗？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "安慰",
+        "家庭",
+        "比较"
+      ],
+      "generated_date": "2026-12-06",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "emotional_support-0957"
+    },
+    {
+      "category": "emotional_support",
+      "category_cn": "情绪表达",
+      "trigger": "我明明完成了一件事，却一点成就感都没有",
+      "condition": "用户完成任务后情绪空洞",
+      "response": "那种感觉挺常见的，忙的时候靠惯性撑着，停下来反而空了。您先歇歇，成就感有时候是慢慢浮上来的。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "情绪表达",
+        "成就感",
+        "空虚"
+      ],
+      "generated_date": "2026-12-06",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "emotional_support-0958"
     }
   ]
 }

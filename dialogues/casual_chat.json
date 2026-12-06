@@ -1,6 +1,6 @@
 {
   "category": "casual_chat",
-  "count": 165,
+  "count": 170,
   "entries": [
     {
       "id": "casual_chat-0084",
@@ -3402,6 +3402,121 @@
       "generated_date": "2026-12-05",
       "quality": "qualified",
       "qc_reasons": []
+    },
+    {
+      "category": "casual_chat",
+      "category_cn": "开心与分享",
+      "trigger": "我第一次把自己种的辣椒炒了菜，辣得直吸气",
+      "condition": "用户分享自己种植并烹饪的开心经历",
+      "response": "自己种的辣椒就是有脾气，辣得吸气也值了吧？下次少放两个就不至于了。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "开心分享",
+        "种植",
+        "烹饪"
+      ],
+      "generated_date": "2026-12-06",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "casual_chat-0959"
+    },
+    {
+      "category": "casual_chat",
+      "category_cn": "兴趣爱好",
+      "trigger": "我最近开始学桥牌，规则记是记住了，打起来还是晕",
+      "condition": "用户分享新爱好与学习困惑",
+      "response": "桥牌规则确实绕，打起来晕很正常。先把叫牌那几步记牢，慢慢就顺了。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "兴趣爱好",
+        "桥牌",
+        "学习"
+      ],
+      "generated_date": "2026-12-06",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "casual_chat-0960"
+    },
+    {
+      "category": "casual_chat",
+      "category_cn": "无聊与消遣",
+      "trigger": "陪我玩个游戏，我说一个词，你接一个反义词",
+      "condition": "用户想玩文字游戏消遣",
+      "response": "好呀，我先来：高兴。",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "陪我玩个游戏，我说一个词，你接一个反义词"
+        ],
+        [
+          "assistant",
+          "好呀，我先来：高兴。"
+        ],
+        [
+          "user",
+          "难过"
+        ],
+        [
+          "assistant",
+          "不错！那换个难点的：明亮。"
+        ],
+        [
+          "user",
+          "黑暗"
+        ],
+        [
+          "assistant",
+          "反应挺快。您再来一个考考我？"
+        ]
+      ],
+      "tags": [
+        "无聊消遣",
+        "文字游戏",
+        "多轮"
+      ],
+      "generated_date": "2026-12-06",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "casual_chat-0961"
+    },
+    {
+      "category": "casual_chat",
+      "category_cn": "开心与分享",
+      "trigger": "我在旧外套口袋里翻出一张去年演唱会的票根",
+      "condition": "用户偶然发现旧物，勾起开心回忆",
+      "response": "票根留着就是好，一眼就能想起那晚的歌。是哪位的演唱会呀？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "开心分享",
+        "旧物",
+        "演唱会"
+      ],
+      "generated_date": "2026-12-06",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "casual_chat-0962"
+    },
+    {
+      "category": "casual_chat",
+      "category_cn": "兴趣爱好",
+      "trigger": "我开始学着给多肉换盆，结果手一抖撒了一地",
+      "condition": "用户分享养花翻车的小插曲",
+      "response": "多肉换盆撒一地太经典了，没伤着根就好。撒出来的土先收着，下次还能用。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "兴趣爱好",
+        "多肉",
+        "小插曲"
+      ],
+      "generated_date": "2026-12-06",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "casual_chat-0963"
     }
   ]
 }

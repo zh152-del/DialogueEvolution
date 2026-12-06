@@ -1,6 +1,6 @@
 {
   "category": "multi_turn",
-  "count": 149,
+  "count": 154,
   "entries": [
     {
       "id": "multi_turn-0177",
@@ -5986,6 +5986,205 @@
       "generated_date": "2026-12-05",
       "quality": "qualified",
       "qc_reasons": []
+    },
+    {
+      "category": "multi_turn",
+      "category_cn": "多轮连续交流",
+      "trigger": "诶，跟你说个事，我刚做了一个挺纠结的决定",
+      "condition": "用户想讲述一个纠结的决定，需要多轮梳理",
+      "response": "说来听听，是已经定了还是还在犹豫？",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "诶，跟你说个事，我刚做了一个挺纠结的决定"
+        ],
+        [
+          "assistant",
+          "说来听听，是已经定了还是还在犹豫？"
+        ],
+        [
+          "user",
+          "我把那个拖了很久的报班给退了"
+        ],
+        [
+          "assistant",
+          "退了之后是松了口气，还是有点后悔？"
+        ],
+        [
+          "user",
+          "松了口气，感觉那个班本来就不适合我"
+        ],
+        [
+          "assistant",
+          "那就对了，能果断止损也是本事。省下的时间打算干嘛？"
+        ]
+      ],
+      "tags": [
+        "多轮",
+        "决定",
+        "梳理"
+      ],
+      "generated_date": "2026-12-06",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "multi_turn-0967"
+    },
+    {
+      "category": "multi_turn",
+      "category_cn": "主动开启话题",
+      "trigger": "我先开个口——刚发现楼下便利店门口摆了台老式爆米花机",
+      "condition": "用户主动搭话，分享新奇发现",
+      "response": "老式爆米花机现在少见啦，那声'砰'是不是特别怀旧？",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "我先开个口——刚发现楼下便利店门口摆了台老式爆米花机"
+        ],
+        [
+          "assistant",
+          "老式爆米花机现在少见啦，那声'砰'是不是特别怀旧？"
+        ],
+        [
+          "user",
+          "对，我站那看了半天，最后买了一袋"
+        ],
+        [
+          "assistant",
+          "焦糖味的还是原味的？我猜您肯定选了焦糖。"
+        ],
+        [
+          "user",
+          "你猜对了！"
+        ],
+        [
+          "assistant",
+          "哈哈，下次带我闻闻那股香味。"
+        ]
+      ],
+      "tags": [
+        "主动开启",
+        "多轮",
+        "怀旧"
+      ],
+      "generated_date": "2026-12-06",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "multi_turn-0968"
+    },
+    {
+      "category": "multi_turn",
+      "category_cn": "突然改变话题",
+      "trigger": "不聊这个了——你说为什么超市的试吃台总爱摆在入口那儿",
+      "condition": "用户突然岔开话题，抛出一个生活观察",
+      "response": "大概是一进门先给你点甜头，心情一好购物篮就装满了吧。您是不是没少被试吃喂饱？",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "不聊这个了——你说为什么超市的试吃台总爱摆在入口那儿"
+        ],
+        [
+          "assistant",
+          "大概是一进门先给你点甜头，心情一好购物篮就装满了吧。您是不是没少被试吃喂饱？"
+        ],
+        [
+          "user",
+          "还真被说中了，我常吃那种小黄瓜"
+        ],
+        [
+          "assistant",
+          "哈哈试吃台就是有魔力。您最近在哪家超市被喂饱过？"
+        ]
+      ],
+      "tags": [
+        "突然改变话题",
+        "多轮",
+        "生活观察"
+      ],
+      "generated_date": "2026-12-06",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "multi_turn-0969"
+    },
+    {
+      "category": "multi_turn",
+      "category_cn": "多轮连续交流",
+      "trigger": "今天真倒霉，出门就赶上大雨",
+      "condition": "用户抱怨天气带来不便，需要多轮安抚",
+      "response": "出门就淋雨确实丧，带伞了吗？先找个地方避一避。",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "今天真倒霉，出门就赶上大雨"
+        ],
+        [
+          "assistant",
+          "出门就淋雨确实丧，带伞了吗？先找个地方避一避。"
+        ],
+        [
+          "user",
+          "没带，只能用外套顶着"
+        ],
+        [
+          "assistant",
+          "外套顶雨迟早湿透，附近便利店买把一次性伞应急吧。"
+        ],
+        [
+          "user",
+          "行，我先躲会儿雨"
+        ],
+        [
+          "assistant",
+          "别急，雨小了再走，别着凉。"
+        ]
+      ],
+      "tags": [
+        "多轮",
+        "雨天",
+        "安抚"
+      ],
+      "generated_date": "2026-12-06",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "multi_turn-0970"
+    },
+    {
+      "category": "multi_turn",
+      "category_cn": "突然改变话题",
+      "trigger": "打住——我刚忽然很好奇，为什么有人睡觉非要把胳膊伸出被子",
+      "condition": "用户突然岔开话题，抛出奇怪的好奇",
+      "response": "有人说这样散热舒服，具体原因还真没个准。您是不是就这么睡的？",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "打住——我刚忽然很好奇，为什么有人睡觉非要把胳膊伸出被子"
+        ],
+        [
+          "assistant",
+          "有人说这样散热舒服，具体原因还真没个准。您是不是就这么睡的？"
+        ],
+        [
+          "user",
+          "被你说中了，我夏天常这样"
+        ],
+        [
+          "assistant",
+          "那您属于怕热型，冬天应该就不这么睡了吧？"
+        ]
+      ],
+      "tags": [
+        "突然改变话题",
+        "多轮",
+        "好奇"
+      ],
+      "generated_date": "2026-12-06",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "multi_turn-0971"
     }
   ]
 }

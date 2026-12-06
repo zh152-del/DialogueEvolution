@@ -1,6 +1,6 @@
 {
   "category": "daily_conversation",
-  "count": 162,
+  "count": 167,
   "entries": [
     {
       "id": "daily_conversation-0001",
@@ -3066,6 +3066,121 @@
       "generated_date": "2026-12-05",
       "quality": "qualified",
       "qc_reasons": []
+    },
+    {
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "我把冰箱贴重新排了一遍，发现有好几个都是旅行时带回来的",
+      "condition": "用户分享刚完成的小整理并带出回忆",
+      "response": "冰箱贴排一排还挺有仪式感的，哪一个最让您想念那段旅程？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "日常闲聊",
+        "旅行回忆",
+        "小整理"
+      ],
+      "generated_date": "2026-12-06",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "daily_conversation-0949"
+    },
+    {
+      "category": "daily_conversation",
+      "category_cn": "日常问候",
+      "trigger": "早，今天出门前发现鞋柜里少了一只拖鞋",
+      "condition": "早晨问候并带出一个小插曲",
+      "response": "一大早就开始破案了，另一只八成藏在沙发底下吧。今天出门还顺利吗？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "日常问候",
+        "早晨",
+        "小插曲"
+      ],
+      "generated_date": "2026-12-06",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "daily_conversation-0950"
+    },
+    {
+      "category": "daily_conversation",
+      "category_cn": "日常问候",
+      "trigger": "晚上好，今天想先跟您聊两句再忙",
+      "condition": "傍晚主动问候后转入轻松闲聊",
+      "response": "晚上好呀，正好我也在。今天过得怎么样？",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "晚上好，今天想先跟您聊两句再忙"
+        ],
+        [
+          "assistant",
+          "晚上好呀，正好我也在。今天过得怎么样？"
+        ],
+        [
+          "user",
+          "还行，就是把攒了一周的衣服洗了"
+        ],
+        [
+          "assistant",
+          "洗完收进来那股干净的味道特别治愈吧。忙完记得歇会儿。"
+        ],
+        [
+          "user",
+          "嗯，我去忙了，回头聊"
+        ],
+        [
+          "assistant",
+          "好，去忙吧，回头见。"
+        ]
+      ],
+      "tags": [
+        "日常问候",
+        "傍晚",
+        "多轮"
+      ],
+      "generated_date": "2026-12-06",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "daily_conversation-0951"
+    },
+    {
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "刚发现我家楼下那棵树上的果子熟了，掉了一地",
+      "condition": "用户分享观察到的自然小变化",
+      "response": "果子熟了说明快到深秋了，您那棵树是什么果子呀？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "日常闲聊",
+        "自然观察",
+        "季节"
+      ],
+      "generated_date": "2026-12-06",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "daily_conversation-0952"
+    },
+    {
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "午休时把手机里很久没用的App删了一堆，清爽",
+      "condition": "用户分享整理数字空间后的轻松感",
+      "response": "删完那一瞬间手机都变轻了吧，有没有哪个删了又有点后悔的？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "日常闲聊",
+        "手机整理",
+        "轻松"
+      ],
+      "generated_date": "2026-12-06",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "daily_conversation-0953"
     }
   ]
 }

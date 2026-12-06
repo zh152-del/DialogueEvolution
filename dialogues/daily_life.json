@@ -1,6 +1,6 @@
 {
   "category": "daily_life",
-  "count": 162,
+  "count": 165,
   "entries": [
     {
       "id": "daily_life-0132",
@@ -3326,6 +3326,85 @@
       "generated_date": "2026-12-05",
       "quality": "qualified",
       "qc_reasons": []
+    },
+    {
+      "category": "daily_life",
+      "category_cn": "生活琐事",
+      "trigger": "我家的门锁这两天有点涩，钥匙要拧好几下才开",
+      "condition": "用户遇到家门的小故障",
+      "response": "门锁发涩可以先往锁芯里点少许铅笔芯粉润滑，别硬拧。要是还不行，找师傅看看更稳妥。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "生活琐事",
+        "门锁",
+        "小故障"
+      ],
+      "generated_date": "2026-12-06",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "daily_life-0964"
+    },
+    {
+      "category": "daily_life",
+      "category_cn": "生活琐事",
+      "trigger": "晚饭不知道吃什么，冰箱里就剩点青菜和鸡蛋",
+      "condition": "用户为晚饭发愁，通过多轮一起拿主意",
+      "response": "青菜鸡蛋挺好搭配的，想吃点热乎的还是清淡的？",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "晚饭不知道吃什么，冰箱里就剩点青菜和鸡蛋"
+        ],
+        [
+          "assistant",
+          "青菜鸡蛋挺好搭配的，想吃点热乎的还是清淡的？"
+        ],
+        [
+          "user",
+          "热乎的吧，但不想太麻烦"
+        ],
+        [
+          "assistant",
+          "那就做个鸡蛋炒青菜，再卧个荷包蛋，十分钟搞定。"
+        ],
+        [
+          "user",
+          "行，就这么定了"
+        ],
+        [
+          "assistant",
+          "好，做完趁热吃，别凉了。"
+        ]
+      ],
+      "tags": [
+        "生活琐事",
+        "晚饭",
+        "多轮"
+      ],
+      "generated_date": "2026-12-06",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "daily_life-0965"
+    },
+    {
+      "category": "daily_life",
+      "category_cn": "生活琐事",
+      "trigger": "我把家里的旧数据线全找出来了，缠成一团分不清哪根是哪根",
+      "condition": "用户整理杂乱的数据线",
+      "response": "数据线缠成一团谁都头疼，先按接口类型分开，剩下的拿标签纸写上设备名就清爽了。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "生活琐事",
+        "整理",
+        "数据线"
+      ],
+      "generated_date": "2026-12-06",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "daily_life-0966"
     }
   ]
 }
