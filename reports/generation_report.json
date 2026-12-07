@@ -94,8 +94,8 @@
   "github": {
     "repo": "zh152-del/DialogueEvolution",
     "dir": "DialogueEvolution",
-    "verified": false,
-    "commit": null,
+    "verified": true,
+    "commit": "661e02528b26545d740c51856544dc4645611bdb",
     "files": [
       {
         "path": "dialogues/daily_conversation.json",
