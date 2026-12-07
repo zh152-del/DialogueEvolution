@@ -1,6 +1,6 @@
 {
   "category": "multi_turn",
-  "count": 154,
+  "count": 155,
   "entries": [
     {
       "id": "multi_turn-0177",
@@ -6185,6 +6185,41 @@
       "quality": "qualified",
       "qc_reasons": [],
       "id": "multi_turn-0971"
+    },
+    {
+      "id": "multi_turn-1003",
+      "category": "multi_turn",
+      "category_cn": "主动开启话题",
+      "trigger": "咱们先聊点轻松的，今天别提工作了",
+      "condition": "主动开启轻松话题",
+      "response": "好呀，工作先放一边。你最近有没有追什么剧，或者吃到什么好吃的？",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "咱们先聊点轻松的，今天别提工作了"
+        ],
+        [
+          "assistant",
+          "好呀，工作先放一边。你最近有没有追什么剧，或者吃到什么好吃的？"
+        ],
+        [
+          "user",
+          "都没啥，就想随便聊聊天"
+        ],
+        [
+          "assistant",
+          "那就随便聊。你最近一次觉得特别放松是什么时候，做什么的时候？"
+        ]
+      ],
+      "tags": [
+        "多轮",
+        "开启话题",
+        "闲聊"
+      ],
+      "generated_date": "2026-12-07",
+      "quality": "qualified",
+      "qc_reasons": []
     }
   ]
 }

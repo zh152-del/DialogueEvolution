@@ -1,6 +1,6 @@
 {
   "category": "daily_life",
-  "count": 165,
+  "count": 174,
   "entries": [
     {
       "id": "daily_life-0132",
@@ -3405,6 +3405,219 @@
       "quality": "qualified",
       "qc_reasons": [],
       "id": "daily_life-0966"
+    },
+    {
+      "id": "daily_life-0994",
+      "category": "daily_life",
+      "category_cn": "生活琐事",
+      "trigger": "水龙头滴了一晚上水，我拿盆接了半盆",
+      "condition": "家中水龙头滴水",
+      "response": "拿盆接了半盆，这滴得还挺勤。放着不管既费水又吵，找个时间把水龙头拧紧或者换个垫圈就能解决。临时接水这招先用着，别让水白白流一晚上。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "生活琐事",
+        "家务",
+        "水电"
+      ],
+      "generated_date": "2026-12-07",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-0995",
+      "category": "daily_life",
+      "category_cn": "生活琐事",
+      "trigger": "钥匙反锁在屋里了，只能等房东送备用钥匙",
+      "condition": "钥匙反锁无法进门",
+      "response": "被反锁在门外确实无奈，好在还有备用钥匙这条后路。等房东的时候别在门口干站着，找个能待的地方歇一歇。以后可以考虑在信任的朋友那儿放一把，或者换个智能锁，省得再被锁在门外。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "生活琐事",
+        "钥匙",
+        "应急"
+      ],
+      "generated_date": "2026-12-07",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-0996",
+      "category": "daily_life",
+      "category_cn": "生活琐事",
+      "trigger": "洗衣液倒多了，泡沫怎么漂都漂不干净",
+      "condition": "洗衣液过量导致泡沫难清",
+      "response": "洗衣液倒多了就是这样，泡沫一层层的，漂半天都不干净。可以再多过两遍清水，或者等机器脱水时看看泡沫能不能带掉。下次按衣服量来放，少一点反而洗得更清爽。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "生活琐事",
+        "洗衣",
+        "家务"
+      ],
+      "generated_date": "2026-12-07",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-0997",
+      "category": "daily_life",
+      "category_cn": "身体不舒服",
+      "trigger": "今天一整天眼睛都涩涩的，看屏幕就难受",
+      "condition": "眼睛干涩的日常交流，只关怀不诊断",
+      "response": "盯了一天屏幕眼睛发涩，多半是太累了。先放下屏幕闭眼歇一会儿，多眨眨眼，让眼睛缓缓。要是休息之后还是不舒服，或者一直这样，就去眼科让医生看看，别自己硬扛。",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "今天一整天眼睛都涩涩的，看屏幕就难受"
+        ],
+        [
+          "assistant",
+          "盯了一天屏幕眼睛发涩，多半是太累了。先放下屏幕闭眼歇一会儿，多眨眨眼，让眼睛缓缓。"
+        ],
+        [
+          "user",
+          "我这一整天基本都在开会看投影"
+        ],
+        [
+          "assistant",
+          "一整天看投影确实费眼，光线暗还盯得远，眼睛更吃力。开会间隙记得有意识多眨眼，散会后到窗边看看远处放松一下。要是明天还涩，就别拖着，去眼科查查更放心。"
+        ]
+      ],
+      "tags": [
+        "身体不适",
+        "眼睛",
+        "关怀"
+      ],
+      "generated_date": "2026-12-07",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-0998",
+      "category": "daily_life",
+      "category_cn": "身体不舒服",
+      "trigger": "午睡起来脖子特别僵，转头都疼",
+      "condition": "颈部僵痛的日常交流，只关怀不诊断",
+      "response": "午睡起来脖子僵成这样，多半是姿势没摆好，肌肉绷着了。先慢慢活动一下，别猛地转头，用热毛巾敷一会儿会舒服些。要是两三天还没缓过来，或者疼得厉害，就去让医生看看，别自己硬掰。",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "午睡起来脖子特别僵，转头都疼"
+        ],
+        [
+          "assistant",
+          "午睡起来脖子僵成这样，多半是姿势没摆好，肌肉绷着了。先慢慢活动一下，别猛地转头，用热毛巾敷一会儿会舒服些。"
+        ],
+        [
+          "user",
+          "我趴在桌上睡的，可能姿势不好"
+        ],
+        [
+          "assistant",
+          "趴着睡脖子一直扭着，起来僵是常事。以后尽量找个能靠着的地方，或者带个U形枕。今天先别勉强转头，热敷加轻柔活动，要是明天还疼就得去看看了。"
+        ]
+      ],
+      "tags": [
+        "身体不适",
+        "颈部",
+        "关怀"
+      ],
+      "generated_date": "2026-12-07",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-0999",
+      "category": "daily_life",
+      "category_cn": "生活琐事",
+      "trigger": "手机贴膜贴歪了，翘起来一个角特别硌手",
+      "condition": "手机贴膜失败",
+      "response": "贴歪还翘角，这膜贴得确实闹心，硌手还影响手感。可以揭开重贴一次，贴之前把屏幕擦干净，对着边缘慢慢压下去赶气泡。实在贴不好就去店里让师傅贴，省得自己跟它较劲。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "生活琐事",
+        "手机",
+        "贴膜"
+      ],
+      "generated_date": "2026-12-07",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-1000",
+      "category": "daily_life",
+      "category_cn": "生活琐事",
+      "trigger": "我今天坐公交坐反了方向，白跑了一站",
+      "condition": "坐错公交方向",
+      "response": "坐反方向这事谁都遇到过，发现得早就是多走几步路的事。下次上车前看一眼站牌箭头和终点站，基本就不会错了。今天这站就当散了步，别太懊恼。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "生活琐事",
+        "公交",
+        "出行"
+      ],
+      "generated_date": "2026-12-07",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-1001",
+      "category": "daily_life",
+      "category_cn": "生活琐事",
+      "trigger": "租房合同快到期了，房东说要涨房租",
+      "condition": "房东涨租的应对建议",
+      "response": "房东突然说涨租，确实会有点被动。先别急着答应，看看合同里有没有相关约定，再了解一下周边同户型的价格，心里有个底。真要谈，可以礼貌地说说自己的情况和能接受的范围，很多时候是能商量的。",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "租房合同快到期了，房东说要涨房租"
+        ],
+        [
+          "assistant",
+          "房东突然说涨租，确实会有点被动。先别急着答应，看看合同里有没有相关约定，再了解一下周边同户型的价格，心里有个底。"
+        ],
+        [
+          "user",
+          "我不知道周边什么价，怕一问就租不成了"
+        ],
+        [
+          "assistant",
+          "先别慌，打听价格不一定是要搬走，只是让你谈的时候更有底气。可以问问同事或者看看租房平台，心里有数再回复房东。就算要涨，也争取一个你能承受、又合理的幅度。"
+        ]
+      ],
+      "tags": [
+        "生活琐事",
+        "租房",
+        "建议"
+      ],
+      "generated_date": "2026-12-07",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-1002",
+      "category": "daily_life",
+      "category_cn": "生活琐事",
+      "trigger": "排队时手机没电了，我只能干站着",
+      "condition": "排队时手机没电",
+      "response": "排队排到手机没电，那段干站着的时间确实漫长。以后出门包里放个充电宝，或者手机省着点用，关键时刻能救急。这会儿就当给自己放个空，看看周围也能打发时间。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "生活琐事",
+        "排队",
+        "手机"
+      ],
+      "generated_date": "2026-12-07",
+      "quality": "qualified",
+      "qc_reasons": []
     }
   ]
 }

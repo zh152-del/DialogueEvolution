@@ -1,6 +1,6 @@
 {
   "category": "daily_conversation",
-  "count": 167,
+  "count": 176,
   "entries": [
     {
       "id": "daily_conversation-0001",
@@ -3181,6 +3181,168 @@
       "quality": "qualified",
       "qc_reasons": [],
       "id": "daily_conversation-0953"
+    },
+    {
+      "id": "daily_conversation-0977",
+      "category": "daily_conversation",
+      "category_cn": "日常问候",
+      "trigger": "早，今天楼下早点摊排了超长的队，我差点迟到",
+      "condition": "早晨问候并分享小插曲",
+      "response": "早呀！排长队还差点迟到，这一早上够忙活的。明天要不早点出门，或者换个不排队的摊子试试？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "问候",
+        "早晨",
+        "小插曲"
+      ],
+      "generated_date": "2026-12-07",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-0978",
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "刚把阳台的衣服收进来，天突然就阴了",
+      "condition": "分享天气变化与家务场景",
+      "response": "收得真是时候！刚才还出太阳呢，这下阴下来，衣服没淋着就算赚到了。要不要顺手把窗户关上，免得一会儿飘雨进来。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "闲聊",
+        "天气",
+        "家务"
+      ],
+      "generated_date": "2026-12-07",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-0979",
+      "category": "daily_conversation",
+      "category_cn": "日常问候",
+      "trigger": "晚上好，今天风太大把我的伞吹翻了",
+      "condition": "晚间问候并讲述遭遇",
+      "response": "晚上好！伞被风吹翻那种无力感我懂，撑着还反过来被拽一把。人没淋着吧？要是雨还在下，先找地方避一避，别硬撑着走。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "问候",
+        "晚上",
+        "天气"
+      ],
+      "generated_date": "2026-12-07",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-0980",
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "我妈给我寄了一箱土特产，打开全是吃的",
+      "condition": "家人寄来食物的分享",
+      "response": "这一箱打开得太幸福了！妈妈寄的东西总是又多又实在，满满都是惦记。挑一样最想吃的先尝尝，记得跟她说一声你收到了、很喜欢。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "闲聊",
+        "家人",
+        "食物"
+      ],
+      "generated_date": "2026-12-07",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-0981",
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "刚发现楼下便利店24小时营业，半夜都能买东西了",
+      "condition": "发现生活便利设施",
+      "response": "这可太实用了！半夜突然想吃东西或者临时缺个小东西，下楼就能买到，安全感直接拉满。不过深夜零食悠着点，别把胃给惯坏了。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "闲聊",
+        "便利店",
+        "生活便利"
+      ],
+      "generated_date": "2026-12-07",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-0982",
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "收到一条很久没联系的朋友的消息，有点惊喜",
+      "condition": "久未联系的朋友突然联系",
+      "response": "这种突然的惊喜最暖了！好久不联系的人发来消息，说明心里还惦记着你。回一句轻松的就行，别有压力，聊得来就接着聊。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "闲聊",
+        "朋友",
+        "惊喜"
+      ],
+      "generated_date": "2026-12-07",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-0983",
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "我把头发剪短了，洗头时间直接减半",
+      "condition": "分享形象改变",
+      "response": "剪短发的快乐懂的人懂！洗头吹头发的时间直接砍半，早上能多赖几分钟床。刚剪完可能还有点不习惯，过几天看顺眼了就越来越喜欢了。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "闲聊",
+        "发型",
+        "生活变化"
+      ],
+      "generated_date": "2026-12-07",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-0984",
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "今天食堂的菜太咸了，我喝了一下午水",
+      "condition": "抱怨饭菜口味",
+      "response": "一下午都在喝水，这顿饭的咸度可见一斑。下次打饭可以跟师傅说少放点盐，或者自己带杯水配着吃。实在吃不惯，换家窗口试试也许有惊喜。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "闲聊",
+        "食堂",
+        "饮食"
+      ],
+      "generated_date": "2026-12-07",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-0985",
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "我煮的粥溢了一灶台，收拾了半天",
+      "condition": "分享做饭小事故",
+      "response": "煮粥溢锅太常见了，火一大就扑出来。收拾半天确实累，不过灶台终于干净了也算安慰。下次把火调小、锅盖留条缝，就不容易再溢了。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "闲聊",
+        "做饭",
+        "家务"
+      ],
+      "generated_date": "2026-12-07",
+      "quality": "qualified",
+      "qc_reasons": []
     }
   ]
 }

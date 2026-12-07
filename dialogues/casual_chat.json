@@ -1,6 +1,6 @@
 {
   "category": "casual_chat",
-  "count": 170,
+  "count": 176,
   "entries": [
     {
       "id": "casual_chat-0084",
@@ -3517,6 +3517,114 @@
       "quality": "qualified",
       "qc_reasons": [],
       "id": "casual_chat-0963"
+    },
+    {
+      "id": "casual_chat-0988",
+      "category": "casual_chat",
+      "category_cn": "开心与分享",
+      "trigger": "今天被领导当众夸了一句，我耳朵都红了",
+      "condition": "被公开表扬的害羞与开心",
+      "response": "当众被夸还能耳朵红，这份不好意思里全是开心呀！说明你的努力真被看见了。别光顾着脸红，这份认可值得好好收着，回头跟家里人也说说。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "开心分享",
+        "工作",
+        "被表扬"
+      ],
+      "generated_date": "2026-12-07",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-0989",
+      "category": "casual_chat",
+      "category_cn": "开心与分享",
+      "trigger": "我终于把那本厚书读完了，成就感爆棚",
+      "condition": "读完长篇书籍的成就感",
+      "response": "啃完一本厚书的成就感真的不一样！合上最后一页那一刻，感觉整本书都变成了自己的。有没有哪一段特别想跟人聊？趁热把感想记两句，过段时间再看会很有意思。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "开心分享",
+        "读书",
+        "成就感"
+      ],
+      "generated_date": "2026-12-07",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-0990",
+      "category": "casual_chat",
+      "category_cn": "开心与分享",
+      "trigger": "第一次煎出溏心蛋，开心得想转圈",
+      "condition": "掌握新烹饪技巧的喜悦",
+      "response": "第一次煎出溏心蛋，那种蛋白凝住、蛋黄还能流的状态，确实值得转个圈！火候拿捏住了就是进步。下次可以试试不同的时间，找到自己最喜欢的那口流心程度。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "开心分享",
+        "做饭",
+        "新技能"
+      ],
+      "generated_date": "2026-12-07",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-0991",
+      "category": "casual_chat",
+      "category_cn": "兴趣爱好",
+      "trigger": "最近学手冲咖啡，豆子磨的粗细总掌握不好",
+      "condition": "手冲咖啡爱好与技巧困惑",
+      "response": "手冲的粗细确实是最难拿捏的一环，磨太细容易苦、太粗又寡淡。可以先从中细砂糖那个颗粒感起步，再按口感一点点调。每次只改一个变量，记录一下，很快就能找到适合你的那杯。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "兴趣爱好",
+        "咖啡",
+        "技巧"
+      ],
+      "generated_date": "2026-12-07",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-0992",
+      "category": "casual_chat",
+      "category_cn": "兴趣爱好",
+      "trigger": "我把家里的旧杂志剪成了拼贴画",
+      "condition": "手工创作爱好",
+      "response": "把旧杂志剪成拼贴画，这创意太棒了！旧页面重新拼出一张画，等于给它们第二次生命。挑个相框裱起来，就是独一无二的装饰，比买来的更有意思。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "兴趣爱好",
+        "手工",
+        "创作"
+      ],
+      "generated_date": "2026-12-07",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-0993",
+      "category": "casual_chat",
+      "category_cn": "兴趣爱好",
+      "trigger": "刚看完一部纪录片，讲的是深海生物，太震撼了",
+      "condition": "观看纪录片后的感受分享",
+      "response": "深海纪录片确实容易看呆，那些发光生物和奇特形态，感觉像另一个星球。看完还意犹未尽的话，可以找找同类型的慢慢看，或者查查你最感兴趣的那几种，越了解越觉得神奇。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "兴趣爱好",
+        "纪录片",
+        "分享"
+      ],
+      "generated_date": "2026-12-07",
+      "quality": "qualified",
+      "qc_reasons": []
     }
   ]
 }
