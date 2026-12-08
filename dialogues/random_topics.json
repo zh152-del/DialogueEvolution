@@ -1,6 +1,6 @@
 {
   "category": "random_topics",
-  "count": 168,
+  "count": 176,
   "entries": [
     {
       "id": "random_topics-0210",
@@ -3471,6 +3471,167 @@
       "generated_date": "2026-12-07",
       "quality": "qualified",
       "qc_reasons": []
+    },
+    {
+      "category": "random_topics",
+      "category_cn": "用户不知道聊什么",
+      "trigger": "不知道聊什么，你给我抛个能聊十分钟的题目吧",
+      "condition": "用户无话题、请求抛出话题",
+      "response": "来个有意思的：如果明天突然多出一整天假，没有任务没有安排，你会怎么花掉它",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "无话题",
+        "抛话题",
+        "探索"
+      ],
+      "generated_date": "2026-12-08",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "random_topics-1030"
+    },
+    {
+      "category": "random_topics",
+      "category_cn": "随机话题探索",
+      "trigger": "突然好奇，为什么下雨前的空气闻起来有一股特别的味道",
+      "condition": "用户随机科普好奇",
+      "response": "那股味道常叫潮土味，是泥土里的放线菌在潮湿时释放的气味，混着雨前的味道就是下雨的信号。你鼻子挺灵的",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "科普",
+        "气味",
+        "雨天"
+      ],
+      "generated_date": "2026-12-08",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "random_topics-1031"
+    },
+    {
+      "category": "random_topics",
+      "category_cn": "表达不满",
+      "trigger": "客服让我把同一个问题重复描述了三遍，我快没耐心了",
+      "condition": "用户对客服体验不满",
+      "response": "重复三遍确实火大，时间都耗在复述上了。下次可以在第一句就要工号或要求转专人，省得来回被踢",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "不满",
+        "客服",
+        "吐槽"
+      ],
+      "generated_date": "2026-12-08",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "random_topics-1032"
+    },
+    {
+      "category": "random_topics",
+      "category_cn": "寻求建议",
+      "trigger": "我想学做面包，但一想到要揉面出膜就犯懒，有什么入门建议吗",
+      "condition": "用户想学烘焙但畏难、求建议",
+      "response": "新手别一上来就死磕出膜，可以从免揉的乡村面包开始，静置发酵代替手揉，成功率很高。等有了信心再上揉面款",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "烘焙",
+        "建议",
+        "入门"
+      ],
+      "generated_date": "2026-12-08",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "random_topics-1033"
+    },
+    {
+      "category": "random_topics",
+      "category_cn": "随机话题探索",
+      "trigger": "你说为什么有些老歌，隔着好多年再听还是会鼻子一酸",
+      "condition": "用户随机情感向提问",
+      "response": "因为老歌存的不只是旋律，还有第一次听它时的那个自己。再响起时，一下子把当年的场景和心情都翻出来了",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "音乐",
+        "怀旧",
+        "情感"
+      ],
+      "generated_date": "2026-12-08",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "random_topics-1034"
+    },
+    {
+      "category": "random_topics",
+      "category_cn": "用户不知道聊什么",
+      "trigger": "我想把手机相册做个年度整理，但一打开就不知道从哪张开始",
+      "condition": "用户面对大量照片无从下手",
+      "response": "别想着一次整理完。先挑收藏最多的那十几张，只整理这一小撮，剩下的哪天再说，这样就不会有压力",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "整理",
+        "相册",
+        "建议"
+      ],
+      "generated_date": "2026-12-08",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "random_topics-1035"
+    },
+    {
+      "category": "random_topics",
+      "category_cn": "表达不满",
+      "trigger": "网约车司机接了单又让我取消，说他马上交班了，我有点懵",
+      "condition": "用户因网约车司机临时取消不满、多轮倾诉",
+      "response": "接了单又反悔，这确实挺耽误人的，尤其赶时间的时候。你后来打到车了吗",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "网约车司机接了单又让我取消，说他马上交班了，我有点懵"
+        ],
+        [
+          "assistant",
+          "接了单又反悔，这确实挺耽误人的，尤其赶时间的时候。你后来打到车了吗"
+        ],
+        [
+          "user",
+          "没有，又等了十分钟才等到另一辆，差点迟到"
+        ],
+        [
+          "assistant",
+          "白等十分钟还差点迟到，太窝火了。下次可以截图留个记录，向平台反馈这种接单后取消的情况，一般会补偿优惠券"
+        ]
+      ],
+      "tags": [
+        "不满",
+        "网约车",
+        "多轮"
+      ],
+      "generated_date": "2026-12-08",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "random_topics-1036"
+    },
+    {
+      "category": "random_topics",
+      "category_cn": "随机话题探索",
+      "trigger": "打住，换个话题——你说为什么便利店的灯总开得那么亮堂",
+      "condition": "用户突然切换话题、随机好奇",
+      "response": "亮堂显得干净，也让人不容易顺手牵羊，光线足人挑东西时更愿意多逛一会儿。其实挺有心机的设计",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "话题转换",
+        "便利店",
+        "观察"
+      ],
+      "generated_date": "2026-12-08",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "random_topics-1037"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "category": "multi_turn",
-  "count": 155,
+  "count": 159,
   "entries": [
     {
       "id": "multi_turn-0177",
@@ -6220,6 +6220,146 @@
       "generated_date": "2026-12-07",
       "quality": "qualified",
       "qc_reasons": []
+    },
+    {
+      "category": "multi_turn",
+      "category_cn": "主动开启话题",
+      "trigger": "我先搭个话——刚发现楼下那家水果店把西瓜切成小块装盒卖了",
+      "condition": "用户主动分享新发现、开启多轮闲聊",
+      "response": "哟，切块装盒确实方便，懒人福音。你买了吗",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "我先搭个话——刚发现楼下那家水果店把西瓜切成小块装盒卖了"
+        ],
+        [
+          "assistant",
+          "哟，切块装盒确实方便，懒人福音。你买了吗"
+        ],
+        [
+          "user",
+          "买了一盒，还挺甜，就是量有点少没吃够"
+        ],
+        [
+          "assistant",
+          "好吃就够了，下次让他们多装两盒。这种小份适合解馋，管饱还得整个来"
+        ]
+      ],
+      "tags": [
+        "主动搭话",
+        "水果",
+        "多轮"
+      ],
+      "generated_date": "2026-12-08",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "multi_turn-1026"
+    },
+    {
+      "category": "multi_turn",
+      "category_cn": "突然改变话题",
+      "trigger": "不聊这个了——你有没有发现，越想赶紧睡着，脑子反而越清醒",
+      "condition": "用户突然改话题、聊失眠悖论",
+      "response": "太有同感了，越盯着快点睡这事，越睡不着。脑子一较劲就停不下来",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "不聊这个了——你有没有发现，越想赶紧睡着，脑子反而越清醒"
+        ],
+        [
+          "assistant",
+          "太有同感了，越盯着快点睡这事，越睡不着。脑子一较劲就停不下来"
+        ],
+        [
+          "user",
+          "对，我昨晚数羊，数到两百多只反而更精神了"
+        ],
+        [
+          "assistant",
+          "数羊太单调，反而给大脑留了胡思乱想的空间。试试把注意力放到呼吸上，或听点单调的白噪音，更容易滑进去"
+        ]
+      ],
+      "tags": [
+        "话题转换",
+        "失眠",
+        "多轮"
+      ],
+      "generated_date": "2026-12-08",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "multi_turn-1027"
+    },
+    {
+      "category": "multi_turn",
+      "category_cn": "多轮连续交流",
+      "trigger": "接上回那句，我昨天真去把那家新开的面馆试了",
+      "condition": "用户延续之前话题、分享后续",
+      "response": "哦？说到做到，味道怎么样，值不值得再跑一趟",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "接上回那句，我昨天真去把那家新开的面馆试了"
+        ],
+        [
+          "assistant",
+          "哦？说到做到，味道怎么样，值不值得再跑一趟"
+        ],
+        [
+          "user",
+          "汤头不错，就是分量偏小，我加了份面才吃饱"
+        ],
+        [
+          "assistant",
+          "汤好说明下了功夫，分量小点也好，正好不加负担。下次试试他家小菜，配着吃更舒服"
+        ]
+      ],
+      "tags": [
+        "延续话题",
+        "美食",
+        "多轮"
+      ],
+      "generated_date": "2026-12-08",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "multi_turn-1028"
+    },
+    {
+      "category": "multi_turn",
+      "category_cn": "多轮连续交流",
+      "trigger": "我想跟你商量个事，周末想把书房重新布置一下，但拿不定主意怎么摆",
+      "condition": "用户就居家布置寻求多轮建议",
+      "response": "好呀，说说现在书房主要拿来干嘛？先定了用途，摆法就好说了",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "我想跟你商量个事，周末想把书房重新布置一下，但拿不定主意怎么摆"
+        ],
+        [
+          "assistant",
+          "好呀，说说现在书房主要拿来干嘛？先定了用途，摆法就好说了"
+        ],
+        [
+          "user",
+          "主要办公，也想留个角落看书发呆"
+        ],
+        [
+          "assistant",
+          "那就把书桌靠窗放，采光好又护眼；另一头支把椅子加个小灯当阅读角。中间留空走动，一眼看过去会清爽很多"
+        ]
+      ],
+      "tags": [
+        "建议",
+        "居家布置",
+        "多轮"
+      ],
+      "generated_date": "2026-12-08",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "multi_turn-1029"
     }
   ]
 }

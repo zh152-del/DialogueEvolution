@@ -1,6 +1,6 @@
 {
   "category": "daily_life",
-  "count": 174,
+  "count": 179,
   "entries": [
     {
       "id": "daily_life-0132",
@@ -3618,6 +3618,96 @@
       "generated_date": "2026-12-07",
       "quality": "qualified",
       "qc_reasons": []
+    },
+    {
+      "category": "daily_life",
+      "category_cn": "身体不舒服时的日常交流",
+      "trigger": "这两天一到下午就打嗝，喝水也没压下去",
+      "condition": "用户反复打嗝、寻求缓解",
+      "response": "连续打嗝挺烦人的。试试小口慢咽温水，或者屏住呼吸几秒再缓缓松开。要是好几天都这样或伴随别的不舒服，建议去看医生",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "打嗝",
+        "身体不适",
+        "就医提醒"
+      ],
+      "generated_date": "2026-12-08",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "daily_life-1021"
+    },
+    {
+      "category": "daily_life",
+      "category_cn": "生活琐事",
+      "trigger": "我把钥匙串上挂了个小挂钩，这下在包里一摸就能摸到",
+      "condition": "用户分享生活小妙招",
+      "response": "这招实用，钥匙在包里翻半天最崩溃了。有了挂钩一摸一个准，省下的时间够多赖两分钟床",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "生活妙招",
+        "钥匙",
+        "便利"
+      ],
+      "generated_date": "2026-12-08",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "daily_life-1022"
+    },
+    {
+      "category": "daily_life",
+      "category_cn": "生活琐事",
+      "trigger": "今早出门发现楼道感应灯坏了，摸黑下楼踩空了一级",
+      "condition": "用户遇到楼道设施问题、轻微惊吓",
+      "response": "摸黑踩空那一下肯定吓一跳，没崴到脚吧？回头跟物业报修一下，晚上回来记得开手机手电照着点",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "楼道",
+        "安全",
+        "报修"
+      ],
+      "generated_date": "2026-12-08",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "daily_life-1023"
+    },
+    {
+      "category": "daily_life",
+      "category_cn": "身体不舒服时的日常交流",
+      "trigger": "这两天肩膀怕吹风，一吹就凉飕飕的",
+      "condition": "用户分享肩颈怕风",
+      "response": "肩膀怕风的话出门带件薄外套搭着，办公室空调直吹也可以披一下。要是同时有酸痛或活动受限，还是尽早让医生看看",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "肩颈",
+        "怕风",
+        "关怀"
+      ],
+      "generated_date": "2026-12-08",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "daily_life-1024"
+    },
+    {
+      "category": "daily_life",
+      "category_cn": "身体不舒服时的日常交流",
+      "trigger": "我这两天嗓子总痒痒的，想咳又咳不出来",
+      "condition": "用户咽喉不适",
+      "response": "嗓子发痒可以多喝点温水润着，说话别太用力。要是越来越严重或配上发热，建议去查一下，别自己硬扛",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "嗓子",
+        "不适",
+        "就医提醒"
+      ],
+      "generated_date": "2026-12-08",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "daily_life-1025"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "category": "casual_chat",
-  "count": 176,
+  "count": 181,
   "entries": [
     {
       "id": "casual_chat-0084",
@@ -3625,6 +3625,96 @@
       "generated_date": "2026-12-07",
       "quality": "qualified",
       "qc_reasons": []
+    },
+    {
+      "category": "casual_chat",
+      "category_cn": "开心与分享",
+      "trigger": "我第一次把饺子包出了好看的褶子，摆了一大盘舍不得下锅",
+      "condition": "用户分享下厨成就",
+      "response": "哈哈这成就感我懂，包出漂亮褶子那一刻简直想裱起来。先拍张照留念，下锅也不亏",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "下厨",
+        "成就",
+        "分享"
+      ],
+      "generated_date": "2026-12-08",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "casual_chat-1016"
+    },
+    {
+      "category": "casual_chat",
+      "category_cn": "无聊与消遣",
+      "trigger": "无聊到开始给家里的书按封面颜色排队了",
+      "condition": "用户极度无聊、找消遣",
+      "response": "按颜色排队可是无聊到一定境界的发明，排完说不定还挺有成就感。要不要再按厚度来一轮",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "无聊",
+        "消遣",
+        "幽默"
+      ],
+      "generated_date": "2026-12-08",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "casual_chat-1017"
+    },
+    {
+      "category": "casual_chat",
+      "category_cn": "兴趣爱好",
+      "trigger": "我最近迷上了用手机拍雨滴，对准焦一看里面藏着一个小世界",
+      "condition": "用户分享摄影爱好",
+      "response": "微距拍雨滴特别出片，一滴水里能看见倒过来的整棵树。下次试试逆光拍，亮点会更明显",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "摄影",
+        "爱好",
+        "雨滴"
+      ],
+      "generated_date": "2026-12-08",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "casual_chat-1018"
+    },
+    {
+      "category": "casual_chat",
+      "category_cn": "兴趣爱好",
+      "trigger": "我跟着视频学了一段手语歌，手指怎么都不听使唤，特别好笑",
+      "condition": "用户分享学新技能的趣事",
+      "response": "手语歌看着优雅，练起来手指打结太正常了。慢速跟着多来几遍，突然跟上的那一下会特别有成就感",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "手语",
+        "兴趣",
+        "趣事"
+      ],
+      "generated_date": "2026-12-08",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "casual_chat-1019"
+    },
+    {
+      "category": "casual_chat",
+      "category_cn": "开心与分享",
+      "trigger": "我今天把攒了一柜子的旧杂志按年份理好了，心里莫名踏实",
+      "condition": "用户完成整理后的满足感",
+      "response": "把一堆东西理整齐确实特别解压，年份一排好等于把那段日子也归了位。腾出来的格子打算放什么",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "整理",
+        "满足",
+        "生活"
+      ],
+      "generated_date": "2026-12-08",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "casual_chat-1020"
     }
   ]
 }

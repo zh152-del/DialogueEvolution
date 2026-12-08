@@ -1,6 +1,6 @@
 {
   "category": "emotional_support",
-  "count": 157,
+  "count": 161,
   "entries": [
     {
       "id": "emotional_support-0046",
@@ -3366,6 +3366,78 @@
       "generated_date": "2026-12-07",
       "quality": "qualified",
       "qc_reasons": []
+    },
+    {
+      "category": "emotional_support",
+      "category_cn": "情绪表达",
+      "trigger": "整理旧物时翻到一封很多年前没寄出去的信，心口忽然有点堵",
+      "condition": "用户因旧物触景生情",
+      "response": "旧物最容易一下子把人拉回从前。那封信里没说的话，现在想说说吗？我在这儿听着",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "怀旧",
+        "情绪",
+        "倾听"
+      ],
+      "generated_date": "2026-12-08",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "emotional_support-1012"
+    },
+    {
+      "category": "emotional_support",
+      "category_cn": "情绪表达",
+      "trigger": "我明明把事情都安排好了，却突然一阵没来由的心慌",
+      "condition": "用户突发焦虑、无明显诱因",
+      "response": "没来由的心慌最磨人。先别急着找原因，跟着我慢慢吸一口气、再缓缓吐出来，重复几次。等平稳些我们再聊",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "焦虑",
+        "安抚",
+        "呼吸"
+      ],
+      "generated_date": "2026-12-08",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "emotional_support-1013"
+    },
+    {
+      "category": "emotional_support",
+      "category_cn": "安慰与倾听",
+      "trigger": "朋友都夸我最近状态好，可我心里清楚自己是在硬撑",
+      "condition": "用户外表乐观、内心疲惫",
+      "response": "别人看到的是表面，只有你自己知道撑得有多累。不用一直端着，在我这儿可以松一松，今天哪块最沉",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "硬撑",
+        "疲惫",
+        "倾诉"
+      ],
+      "generated_date": "2026-12-08",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "emotional_support-1014"
+    },
+    {
+      "category": "emotional_support",
+      "category_cn": "安慰与倾听",
+      "trigger": "明明没发生什么大事，今天就是提不起精神，什么都不想干",
+      "condition": "用户低能量、无明确原因",
+      "response": "有些日子就是这样，没什么大事却整个人没电。别逼自己，今天允许它低效一点。要不要先做件最小的事，比如给自己倒杯水",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "低能量",
+        "接纳",
+        "陪伴"
+      ],
+      "generated_date": "2026-12-08",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "emotional_support-1015"
     }
   ]
 }

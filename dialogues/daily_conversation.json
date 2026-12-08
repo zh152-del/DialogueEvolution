@@ -1,6 +1,6 @@
 {
   "category": "daily_conversation",
-  "count": 176,
+  "count": 180,
   "entries": [
     {
       "id": "daily_conversation-0001",
@@ -3343,6 +3343,78 @@
       "generated_date": "2026-12-07",
       "quality": "qualified",
       "qc_reasons": []
+    },
+    {
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "早，刚才晾衣服时发现衬衫袖口沾了片小树叶，摘下来还挺好看",
+      "condition": "清晨用户分享生活里的小细节",
+      "response": "早呀！一片小树叶也能看出好心情，今天开局挺温柔的。出门前记得看看天气",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "清晨",
+        "生活细节",
+        "闲聊"
+      ],
+      "generated_date": "2026-12-08",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "daily_conversation-1008"
+    },
+    {
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "晚上好，我把阳台那盏灯换成暖黄的了，屋里一下子软乎乎的",
+      "condition": "夜晚用户分享居家氛围变化",
+      "response": "晚上好！暖黄光最治疲惫，这种小改动最能把日子过得舒服。今晚打算窝在哪儿",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "夜晚",
+        "居家",
+        "氛围"
+      ],
+      "generated_date": "2026-12-08",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "daily_conversation-1009"
+    },
+    {
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "中午好，刚在窗边晒了会儿太阳，后背暖烘烘的有点犯懒",
+      "condition": "午间用户分享晒太阳的惬意",
+      "response": "中午好呀，晒太阳最不费力也最舒服，犯懒就对了。趁这会儿闭眼歇十分钟吧",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "午间",
+        "放松",
+        "阳光"
+      ],
+      "generated_date": "2026-12-08",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "daily_conversation-1010"
+    },
+    {
+      "category": "daily_conversation",
+      "category_cn": "日常问候",
+      "trigger": "早，昨晚梦见自己会飞，醒来还记得那股轻飘飘的劲儿",
+      "condition": "清晨用户分享梦境",
+      "response": "哇，会飞的梦醒来肯定心情不错。那种轻飘飘的感觉能记一路，今天带着这份劲儿出门正合适",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "清晨",
+        "梦境",
+        "好心情"
+      ],
+      "generated_date": "2026-12-08",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "daily_conversation-1011"
     }
   ]
 }

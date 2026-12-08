@@ -1,131 +1,131 @@
 {
-  "resource_version": "v0.1.28",
+  "resource_version": "v0.1.29",
   "repo": "zh152-del/DialogueEvolution",
-  "generated_date": "2026-12-07",
+  "generated_date": "2026-12-08",
   "stats": {
-    "total": 32,
-    "qualified": 31,
-    "to_review": 1,
+    "total": 30,
+    "qualified": 30,
+    "to_review": 0,
     "unqualified": 0
   },
-  "qualified_total": 1006,
+  "qualified_total": 1036,
   "scene_distribution": {
-    "daily_conversation": 9,
-    "emotional_support": 2,
-    "casual_chat": 6,
-    "daily_life": 9,
-    "multi_turn": 1,
-    "random_topics": 4
+    "daily_conversation": 4,
+    "emotional_support": 4,
+    "casual_chat": 5,
+    "daily_life": 5,
+    "multi_turn": 4,
+    "random_topics": 8
   },
   "samples": [
     {
-      "id": "daily_conversation-0977",
-      "category_cn": "日常问候",
-      "trigger": "早，今天楼下早点摊排了超长的队，我差点迟到",
-      "response": "早呀！排长队还差点迟到，这一早上够忙活的。明天要不早点出门，或者换个不排队的摊子试试？"
-    },
-    {
-      "id": "daily_conversation-0980",
+      "id": "daily_conversation-1008",
       "category_cn": "日常闲聊",
-      "trigger": "我妈给我寄了一箱土特产，打开全是吃的",
-      "response": "这一箱打开得太幸福了！妈妈寄的东西总是又多又实在，满满都是惦记。挑一样最想吃的先尝尝，记得跟她说一声你收到了、很喜欢。"
+      "trigger": "早，刚才晾衣服时发现衬衫袖口沾了片小树叶，摘下来还挺好看",
+      "response": "早呀！一片小树叶也能看出好心情，今天开局挺温柔的。出门前记得看看天气"
     },
     {
-      "id": "emotional_support-0986",
+      "id": "daily_conversation-1009",
+      "category_cn": "日常闲聊",
+      "trigger": "晚上好，我把阳台那盏灯换成暖黄的了，屋里一下子软乎乎的",
+      "response": "晚上好！暖黄光最治疲惫，这种小改动最能把日子过得舒服。今晚打算窝在哪儿"
+    },
+    {
+      "id": "daily_conversation-1010",
+      "category_cn": "日常闲聊",
+      "trigger": "中午好，刚在窗边晒了会儿太阳，后背暖烘烘的有点犯懒",
+      "response": "中午好呀，晒太阳最不费力也最舒服，犯懒就对了。趁这会儿闭眼歇十分钟吧"
+    },
+    {
+      "id": "daily_conversation-1011",
+      "category_cn": "日常问候",
+      "trigger": "早，昨晚梦见自己会飞，醒来还记得那股轻飘飘的劲儿",
+      "response": "哇，会飞的梦醒来肯定心情不错。那种轻飘飘的感觉能记一路，今天带着这份劲儿出门正合适"
+    },
+    {
+      "id": "emotional_support-1012",
       "category_cn": "情绪表达",
-      "trigger": "我把用了好几年的马克杯摔碎了，心里空落落的",
-      "response": "用了好几年的杯子，早就不只是个杯子了，里面全是每天早上的习惯和回忆，碎了会难受太正常了。碎片别用手直接捡，先拿扫把清理干净。"
+      "trigger": "整理旧物时翻到一封很多年前没寄出去的信，心口忽然有点堵",
+      "response": "旧物最容易一下子把人拉回从前。那封信里没说的话，现在想说说吗？我在这儿听着"
     },
     {
-      "id": "emotional_support-0987",
+      "id": "emotional_support-1013",
       "category_cn": "情绪表达",
-      "trigger": "养了三年的绿萝突然黄了几片叶子，莫名有点难过",
-      "response": "养了三年的绿植就像家里一员，看着叶子发黄，心里咯噔一下很正常。先别急着难过，黄几片叶子未必是大事，可能只是水多了或晒少了。看看盆土是不是太湿、最近有没有晒到太阳，调整一下很可能又缓过来。"
+      "trigger": "我明明把事情都安排好了，却突然一阵没来由的心慌",
+      "response": "没来由的心慌最磨人。先别急着找原因，跟着我慢慢吸一口气、再缓缓吐出来，重复几次。等平稳些我们再聊"
     },
     {
-      "id": "casual_chat-0988",
+      "id": "emotional_support-1014",
+      "category_cn": "安慰与倾听",
+      "trigger": "朋友都夸我最近状态好，可我心里清楚自己是在硬撑",
+      "response": "别人看到的是表面，只有你自己知道撑得有多累。不用一直端着，在我这儿可以松一松，今天哪块最沉"
+    },
+    {
+      "id": "emotional_support-1015",
+      "category_cn": "安慰与倾听",
+      "trigger": "明明没发生什么大事，今天就是提不起精神，什么都不想干",
+      "response": "有些日子就是这样，没什么大事却整个人没电。别逼自己，今天允许它低效一点。要不要先做件最小的事，比如给自己倒杯水"
+    },
+    {
+      "id": "casual_chat-1016",
       "category_cn": "开心与分享",
-      "trigger": "今天被领导当众夸了一句，我耳朵都红了",
-      "response": "当众被夸还能耳朵红，这份不好意思里全是开心呀！说明你的努力真被看见了。别光顾着脸红，这份认可值得好好收着，回头跟家里人也说说。"
+      "trigger": "我第一次把饺子包出了好看的褶子，摆了一大盘舍不得下锅",
+      "response": "哈哈这成就感我懂，包出漂亮褶子那一刻简直想裱起来。先拍张照留念，下锅也不亏"
     },
     {
-      "id": "casual_chat-0989",
-      "category_cn": "开心与分享",
-      "trigger": "我终于把那本厚书读完了，成就感爆棚",
-      "response": "啃完一本厚书的成就感真的不一样！合上最后一页那一刻，感觉整本书都变成了自己的。有没有哪一段特别想跟人聊？趁热把感想记两句，过段时间再看会很有意思。"
+      "id": "casual_chat-1017",
+      "category_cn": "无聊与消遣",
+      "trigger": "无聊到开始给家里的书按封面颜色排队了",
+      "response": "按颜色排队可是无聊到一定境界的发明，排完说不定还挺有成就感。要不要再按厚度来一轮"
     },
     {
-      "id": "casual_chat-0990",
-      "category_cn": "开心与分享",
-      "trigger": "第一次煎出溏心蛋，开心得想转圈",
-      "response": "第一次煎出溏心蛋，那种蛋白凝住、蛋黄还能流的状态，确实值得转个圈！火候拿捏住了就是进步。下次可以试试不同的时间，找到自己最喜欢的那口流心程度。"
+      "id": "casual_chat-1018",
+      "category_cn": "兴趣爱好",
+      "trigger": "我最近迷上了用手机拍雨滴，对准焦一看里面藏着一个小世界",
+      "response": "微距拍雨滴特别出片，一滴水里能看见倒过来的整棵树。下次试试逆光拍，亮点会更明显"
     },
     {
-      "id": "daily_life-0995",
-      "category_cn": "生活琐事",
-      "trigger": "钥匙反锁在屋里了，只能等房东送备用钥匙",
-      "response": "被反锁在门外确实无奈，好在还有备用钥匙这条后路。等房东的时候别在门口干站着，找个能待的地方歇一歇。以后可以考虑在信任的朋友那儿放一把，或者换个智能锁，省得再被锁在门外。"
-    },
-    {
-      "id": "daily_life-0996",
-      "category_cn": "生活琐事",
-      "trigger": "洗衣液倒多了，泡沫怎么漂都漂不干净",
-      "response": "洗衣液倒多了就是这样，泡沫一层层的，漂半天都不干净。可以再多过两遍清水，或者等机器脱水时看看泡沫能不能带掉。下次按衣服量来放，少一点反而洗得更清爽。"
-    },
-    {
-      "id": "daily_life-1001",
-      "category_cn": "生活琐事",
-      "trigger": "租房合同快到期了，房东说要涨房租",
-      "response": "房东突然说涨租，确实会有点被动。先别急着答应，看看合同里有没有相关约定，再了解一下周边同户型的价格，心里有个底。真要谈，可以礼貌地说说自己的情况和能接受的范围，很多时候是能商量的。"
-    },
-    {
-      "id": "multi_turn-1003",
-      "category_cn": "主动开启话题",
-      "trigger": "咱们先聊点轻松的，今天别提工作了",
-      "response": "好呀，工作先放一边。你最近有没有追什么剧，或者吃到什么好吃的？"
-    },
-    {
-      "id": "random_topics-1005",
-      "category_cn": "表达不满",
-      "trigger": "同事总把零食盒放我桌上，我该怎么开口",
-      "response": "别人的东西老占你的桌面，心里烦又不好直接说，确实憋得慌。可以找一个轻松的时机，笑着说一句我这桌面有点转不开啦，你那盒零食能不能挪回你那边，语气软一点，事情说明白就行。多数同事听到就会自觉挪走。"
+      "id": "casual_chat-1019",
+      "category_cn": "兴趣爱好",
+      "trigger": "我跟着视频学了一段手语歌，手指怎么都不听使唤，特别好笑",
+      "response": "手语歌看着优雅，练起来手指打结太正常了。慢速跟着多来几遍，突然跟上的那一下会特别有成就感"
     }
   ],
   "github": {
     "repo": "zh152-del/DialogueEvolution",
     "dir": "DialogueEvolution",
-    "verified": true,
-    "commit": "661e02528b26545d740c51856544dc4645611bdb",
+    "verified": false,
+    "commit": null,
     "files": [
       {
         "path": "dialogues/daily_conversation.json",
-        "count": 176,
-        "sha256": "85c827fd417ee946fb61bab29a1c88dc043479fb82619fd672aed0f083283d27"
+        "count": 180,
+        "sha256": "b3a9927a384898123ef2aef46aeb07f4eddef5e42cf724a98dc7ccc402e096cd"
       },
       {
         "path": "dialogues/emotional_support.json",
-        "count": 157,
-        "sha256": "4dd38c2d9d076530804fc3636b5522e83deae2a7ce89a0ca89b4d815516f01ed"
+        "count": 161,
+        "sha256": "b94c10e7841aac47e606c61cc34c7bc248ecd8dfd6dadd23e76bd95217d898e5"
       },
       {
         "path": "dialogues/casual_chat.json",
-        "count": 176,
-        "sha256": "d496a8952e1ff371c114bce0239ab9a75064f34aab0bfab424cf83a0f8f53b16"
+        "count": 181,
+        "sha256": "4b7f5dbb48ea110a1b39962f45161383b9635eb18c5e5237f23cc0294d9203fa"
       },
       {
         "path": "dialogues/daily_life.json",
-        "count": 174,
-        "sha256": "fcd41bf08a7a7f6db8fca8dc79b3585668a0cf24b80550350e1c54e2664bc5e1"
+        "count": 179,
+        "sha256": "3519ac54b874387b3bd23c858083dfcca352e2a01f6991d4da95f3ed2e6866e7"
       },
       {
         "path": "dialogues/multi_turn.json",
-        "count": 155,
-        "sha256": "a6361af37715e3f5a7ae89f7bb8bbeebec6ae88f9cf20c95888f6b65e9b97a9c"
+        "count": 159,
+        "sha256": "90e202cebb5db2807309c1104496882ab8743cb6665ae5b8ec0b26ba5cc2f59c"
       },
       {
         "path": "dialogues/random_topics.json",
-        "count": 168,
-        "sha256": "fa9ee1ab1d5fa66f7992e93d226f24efe9df64dc911140ed2d357c8b01ff1309"
+        "count": 176,
+        "sha256": "7f06df16562c9adc0f45aabf07d2ded230e382a71ab1e562c1a914ca5b17eece"
       }
     ]
   },
