@@ -1,6 +1,6 @@
 {
   "category": "random_topics",
-  "count": 176,
+  "count": 181,
   "entries": [
     {
       "id": "random_topics-0210",
@@ -3632,6 +3632,96 @@
       "quality": "qualified",
       "qc_reasons": [],
       "id": "random_topics-1037"
+    },
+    {
+      "id": "random_topics-1064",
+      "category": "random_topics",
+      "category_cn": "随机话题探索",
+      "trigger": "随机问一个，你觉得一年里哪个节气最有画面感",
+      "condition": "用户想聊随机话题",
+      "response": "我会选清明——雨丝、柳色、还有泥土翻新的味道，画面一下就出来了。你呢，哪个节气你最有感觉？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "随机",
+        "节气",
+        "闲聊"
+      ],
+      "generated_date": "2026-12-09",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-1065",
+      "category": "random_topics",
+      "category_cn": "用户不知道聊什么",
+      "trigger": "给我出个选择题，今晚是重看一部老电影还是听一张老唱片",
+      "condition": "用户难以抉择，请求二选一",
+      "response": "那就听老唱片吧——老电影你大概知道结局，老唱片随手放着当背景，反而更容易冒出惊喜。今晚想听哪种情绪的？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "选择题",
+        "打发时间",
+        "音乐"
+      ],
+      "generated_date": "2026-12-09",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-1066",
+      "category": "random_topics",
+      "category_cn": "表达不满",
+      "trigger": "我在客服和机器人之间来回转了三圈，问题一点没解决",
+      "condition": "用户表达不满，需要情绪承接",
+      "response": "被机器人绕圈最耗耐心了，说了半天全在原地打转。试试直接打人工客服的捷径，或者把订单号和问题一句话甩过去。要不要我帮你把话组织一下？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "不满",
+        "客服",
+        "建议"
+      ],
+      "generated_date": "2026-12-09",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-1067",
+      "category": "random_topics",
+      "category_cn": "寻求建议",
+      "trigger": "我想养成随手记一笔的习惯，可总是坚持三天就断",
+      "condition": "用户寻求习惯养成建议",
+      "response": "三天就断太常见了，别怪自己。把门槛降到最低——每天只记一句话，写在固定的地方，先不求好看。坚持感是靠没断过攒出来的，不是靠写得多。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "建议",
+        "习惯",
+        "坚持"
+      ],
+      "generated_date": "2026-12-09",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-1068",
+      "category": "random_topics",
+      "category_cn": "随机话题探索",
+      "trigger": "你说人为什么一紧张手心就容易出汗",
+      "condition": "用户随机科普提问",
+      "response": "这是交感神经在备战——紧张时它让汗腺分泌增加，手心这类部位汗腺又密，就先冒汗了。多半是正常的生理反应，先深呼吸缓一缓就好。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "随机",
+        "科普",
+        "身体"
+      ],
+      "generated_date": "2026-12-09",
+      "quality": "qualified",
+      "qc_reasons": []
     }
   ]
 }

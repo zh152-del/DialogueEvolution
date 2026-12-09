@@ -1,6 +1,6 @@
 {
   "category": "daily_conversation",
-  "count": 180,
+  "count": 185,
   "entries": [
     {
       "id": "daily_conversation-0001",
@@ -3415,6 +3415,96 @@
       "quality": "qualified",
       "qc_reasons": [],
       "id": "daily_conversation-1011"
+    },
+    {
+      "id": "daily_conversation-1038",
+      "category": "daily_conversation",
+      "category_cn": "日常问候",
+      "trigger": "早，今天出门前发现楼下那棵树一夜之间冒了好多新芽",
+      "condition": "用户清晨主动问候并分享途中见闻",
+      "response": "早呀！一夜间冒新芽，这一天开头就很有生气。今天打算怎么过？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "问候",
+        "清晨",
+        "好心情"
+      ],
+      "generated_date": "2026-12-09",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1039",
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "我把拍糊了的那张晚霞照片设成了壁纸，越看越喜欢",
+      "condition": "用户分享生活里的小发现，寻求轻松回应",
+      "response": "拍糊的照片反而有种氛围感，比刻意的还耐看。当时在哪儿拍到的？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "闲聊",
+        "照片",
+        "晚霞"
+      ],
+      "generated_date": "2026-12-09",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1040",
+      "category": "daily_conversation",
+      "category_cn": "日常问候",
+      "trigger": "晚上好，回家路上闻到了烤红薯的香味",
+      "condition": "晚间问候，用户附带生活小细节",
+      "response": "晚上好呀！这香味太勾人了，忍住没买一个吗？今天过得怎么样？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "问候",
+        "夜晚",
+        "气味"
+      ],
+      "generated_date": "2026-12-09",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1041",
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "我发现每天走的那条路上，路边的店换了好几家了",
+      "condition": "用户感慨日常路线的变化",
+      "response": "常走的路看着店铺一家家换，还挺有光阴感的。有没有哪家让你特别怀念？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "闲聊",
+        "日常",
+        "变化"
+      ],
+      "generated_date": "2026-12-09",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1042",
+      "category": "daily_conversation",
+      "category_cn": "日常问候",
+      "trigger": "刚下楼扔垃圾，外面突然起风了一下就冷了",
+      "condition": "用户分享天气突变，需要贴心提醒",
+      "response": "起风转凉了，记得加件外套呀。回家喝点热的暖暖身子，别着凉了。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "问候",
+        "天气",
+        "关心"
+      ],
+      "generated_date": "2026-12-09",
+      "quality": "qualified",
+      "qc_reasons": []
     }
   ]
 }

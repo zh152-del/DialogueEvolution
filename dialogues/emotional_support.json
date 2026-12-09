@@ -1,6 +1,6 @@
 {
   "category": "emotional_support",
-  "count": 161,
+  "count": 166,
   "entries": [
     {
       "id": "emotional_support-0046",
@@ -3438,6 +3438,96 @@
       "quality": "qualified",
       "qc_reasons": [],
       "id": "emotional_support-1015"
+    },
+    {
+      "id": "emotional_support-1043",
+      "category": "emotional_support",
+      "category_cn": "情绪表达",
+      "trigger": "我把那封写了很久的信今天终于寄出去了，心里空空的",
+      "condition": "用户完成一件搁置很久的心事，情绪复杂",
+      "response": "写了很久终于寄出去，如释重负又有点空落落，这感觉我懂。你至少认真对待过这份心意。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "情绪",
+        "释怀",
+        "心事"
+      ],
+      "generated_date": "2026-12-09",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-1044",
+      "category": "emotional_support",
+      "category_cn": "安慰与倾听",
+      "trigger": "今天开会被当众反驳，我一句话都没回，回家越想越憋屈",
+      "condition": "用户在职场受挫，需要倾听与情绪接纳",
+      "response": "当众被反驳又没来得及回应，那股憋屈确实不好受。当时没回，也许恰恰是稳住了场面。愿意说说怎么回事吗？我在听。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "安慰",
+        "职场",
+        "倾听"
+      ],
+      "generated_date": "2026-12-09",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-1045",
+      "category": "emotional_support",
+      "category_cn": "情绪表达",
+      "trigger": "我妈发来一张我小时候的照片，我看着看着眼睛就热了",
+      "condition": "用户因旧照片触动情绪",
+      "response": "小时候的照片总有股魔力，一下把人拉回那个年代。想起什么了？愿意的话跟我说说。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "情绪",
+        "回忆",
+        "亲情"
+      ],
+      "generated_date": "2026-12-09",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-1046",
+      "category": "emotional_support",
+      "category_cn": "安慰与倾听",
+      "trigger": "我答应自己今年读完的书，一本都没读完，有点泄气",
+      "condition": "用户因计划未完成而自责",
+      "response": "计划没完成是有点挫败，但今年还剩一阵子呢。挑一本最想读的，先从每天十分钟开始，重要的是重新捡起来。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "安慰",
+        "计划",
+        "鼓励"
+      ],
+      "generated_date": "2026-12-09",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-1047",
+      "category": "emotional_support",
+      "category_cn": "情绪表达",
+      "trigger": "同学群里提到我缺席的那次聚会，我盯着屏幕没说话",
+      "condition": "用户因被排除感而低落",
+      "response": "看到别人聊起自己不在场的聚会，心里有点不是滋味很正常。要不要聊聊？我在。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "情绪",
+        "孤独",
+        "社交"
+      ],
+      "generated_date": "2026-12-09",
+      "quality": "qualified",
+      "qc_reasons": []
     }
   ]
 }

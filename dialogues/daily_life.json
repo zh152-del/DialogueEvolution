@@ -1,6 +1,6 @@
 {
   "category": "daily_life",
-  "count": 179,
+  "count": 184,
   "entries": [
     {
       "id": "daily_life-0132",
@@ -3708,6 +3708,96 @@
       "quality": "qualified",
       "qc_reasons": [],
       "id": "daily_life-1025"
+    },
+    {
+      "id": "daily_life-1053",
+      "category": "daily_life",
+      "category_cn": "生活琐事",
+      "trigger": "家里的净水器该换滤芯了，我查了半天才搞懂型号",
+      "condition": "用户遇到生活维护问题",
+      "response": "换滤芯得先对上型号，不然买错装不上。查明白就好，下次照着型号直接买。要我帮你想想怎么记型号吗？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "生活",
+        "家电",
+        "整理"
+      ],
+      "generated_date": "2026-12-09",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-1054",
+      "category": "daily_life",
+      "category_cn": "生活琐事",
+      "trigger": "我把厨房的调料瓶按用的多少重新排了一遍，顺手擦了灶台",
+      "condition": "用户分享整理家务",
+      "response": "顺手整理厨房，看着清清爽爽的，做饭心情都好了。常用的那几瓶是不是都挪到最顺手的位置了？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "生活",
+        "厨房",
+        "整理"
+      ],
+      "generated_date": "2026-12-09",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-1055",
+      "category": "daily_life",
+      "category_cn": "身体不舒服时的日常交流",
+      "trigger": "昨晚空调开太低，今早起来嗓子发紧还连着打了几个喷嚏",
+      "condition": "用户身体不适，需要关怀与就医提醒，不给诊断",
+      "response": "空调吹久了容易嗓子干、鼻子痒。先喝点温水暖一暖，今天别再对着风口。要是迟迟不缓解或加重了，最好去看看医生。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "健康",
+        "关怀",
+        "就医提醒"
+      ],
+      "generated_date": "2026-12-09",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-1056",
+      "category": "daily_life",
+      "category_cn": "生活琐事",
+      "trigger": "洗完澡才发现浴巾被用湿了还没晾，只能拿吹风机吹头发",
+      "condition": "用户遇到生活小麻烦",
+      "response": "湿浴巾这事挺烦的，举着吹风机胳膊还累。以后可以把浴巾挂在不容易溅湿的地方，或者多备一条轮换。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "生活",
+        "小麻烦",
+        "建议"
+      ],
+      "generated_date": "2026-12-09",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-1057",
+      "category": "daily_life",
+      "category_cn": "生活琐事",
+      "trigger": "我把冰箱里过期的东西清了出来，发现有两盒忘得一干二净",
+      "condition": "用户清理冰箱",
+      "response": "清理冰箱总能翻出遗忘角落，清掉就清爽了。以后可以在盒子上贴个日期标签，一眼就知道该不该扔。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "生活",
+        "冰箱",
+        "整理"
+      ],
+      "generated_date": "2026-12-09",
+      "quality": "qualified",
+      "qc_reasons": []
     }
   ]
 }

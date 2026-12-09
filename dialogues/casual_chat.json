@@ -1,6 +1,6 @@
 {
   "category": "casual_chat",
-  "count": 181,
+  "count": 186,
   "entries": [
     {
       "id": "casual_chat-0084",
@@ -3715,6 +3715,96 @@
       "quality": "qualified",
       "qc_reasons": [],
       "id": "casual_chat-1020"
+    },
+    {
+      "id": "casual_chat-1048",
+      "category": "casual_chat",
+      "category_cn": "开心与分享",
+      "trigger": "我第一次自己熬的糖霜挂住了，拍了张照盯着看了好久",
+      "condition": "用户分享烘焙小成功",
+      "response": "第一次就成功，这成就感藏不住呀！是什么口味的？下次是不是想挑战更难的花纹？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "分享",
+        "烘焙",
+        "成就"
+      ],
+      "generated_date": "2026-12-09",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-1049",
+      "category": "casual_chat",
+      "category_cn": "兴趣爱好",
+      "trigger": "最近迷上了在旧地图上找我小时候住过的那条街",
+      "condition": "用户分享兴趣爱好",
+      "response": "在旧地图上找老地方特别有意思，看到熟悉的街道还在或变了样，都挺感慨。找到什么惊喜没？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "兴趣",
+        "地图",
+        "回忆"
+      ],
+      "generated_date": "2026-12-09",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-1050",
+      "category": "casual_chat",
+      "category_cn": "无聊与消遣",
+      "trigger": "我把耳机里的歌单按四季重新分了一遍，听着像翻相册",
+      "condition": "用户打发时间时的小玩法",
+      "response": "按季节分歌单这主意好，每首歌都带着那段时间的记忆。哪个季节的歌单你最喜欢？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "消遣",
+        "音乐",
+        "歌单"
+      ],
+      "generated_date": "2026-12-09",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-1051",
+      "category": "casual_chat",
+      "category_cn": "开心与分享",
+      "trigger": "我今天把搁置很久的那件毛衣织完了，针脚有点歪也挺开心",
+      "condition": "用户分享完成手工的喜悦",
+      "response": "完成就是最厉害的！针脚歪一点正是手工的温度。打算送人还是自己留着穿？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "分享",
+        "手工",
+        "完成"
+      ],
+      "generated_date": "2026-12-09",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-1052",
+      "category": "casual_chat",
+      "category_cn": "兴趣爱好",
+      "trigger": "我最近开始学认路边的野花，昨天第一次叫出一种名字",
+      "condition": "用户分享新爱好",
+      "response": "能叫出一种野花的名字特有成就感吧！辨认植物就像解锁隐藏关卡，下次拍下来给我看看？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "兴趣",
+        "植物",
+        "自然"
+      ],
+      "generated_date": "2026-12-09",
+      "quality": "qualified",
+      "qc_reasons": []
     }
   ]
 }
