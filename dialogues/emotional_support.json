@@ -1,6 +1,6 @@
 {
   "category": "emotional_support",
-  "count": 166,
+  "count": 170,
   "entries": [
     {
       "id": "emotional_support-0046",
@@ -3526,6 +3526,95 @@
         "社交"
       ],
       "generated_date": "2026-12-09",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-1073",
+      "category": "emotional_support",
+      "category_cn": "情绪表达",
+      "trigger": "养了好久的绿植今天黄了一片叶子，我心里莫名有点难受",
+      "condition": "用户因养护已久的植物变化产生轻微失落",
+      "response": "一盆植物养久了也会养出感情，看到叶子发黄心疼是很自然的。它陪了你不少时光吧？要是只是偶然黄一片，先别太担心，观察几天就好。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "情绪",
+        "绿植",
+        "心疼"
+      ],
+      "generated_date": "2026-12-10",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-1074",
+      "category": "emotional_support",
+      "category_cn": "安慰与倾听",
+      "trigger": "假期结束回来反而比上班前还累，有点提不起劲",
+      "condition": "用户假期后疲惫、落差感明显",
+      "response": "满怀期待的假期结束后反而更累，这种落差确实会让人闷闷的。有时候换个地方并没有真正休息到，身体在提醒你需要一个什么都不做的晚上。先别急着投入新计划，缓一缓。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "安慰",
+        "假期",
+        "疲惫"
+      ],
+      "generated_date": "2026-12-10",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-1075",
+      "category": "emotional_support",
+      "category_cn": "情绪表达",
+      "trigger": "在电梯里碰到很久没见的邻居，我居然一时想不起对方名字",
+      "condition": "用户因社交小失误感到尴尬",
+      "response": "那种话到嘴边就是想不起来的瞬间特别尴尬，不过很多人都会遇到。想不起名字不代表不在意对方，下次先打招呼，名字往往自己就蹦出来了，别太怪自己。",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "在电梯里碰到很久没见的邻居，我居然一时想不起对方名字"
+        ],
+        [
+          "assistant",
+          "那种话到嘴边却想不起来的感觉很尴尬吧，其实挺常见的。后来你们聊了吗？"
+        ],
+        [
+          "user",
+          "勉强寒暄了几句，全程都在躲眼神"
+        ],
+        [
+          "assistant",
+          "能撑着寒暄完已经很不容易了。下次再碰到先打个招呼，名字往往自己就蹦出来，别把这件小事放在心上。"
+        ]
+      ],
+      "tags": [
+        "情绪",
+        "社交",
+        "尴尬"
+      ],
+      "generated_date": "2026-12-10",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-1092",
+      "category": "emotional_support",
+      "category_cn": "安慰与倾听",
+      "trigger": "聚会时我讲了个笑话没人接，场面一下冷了下来",
+      "condition": "用户因社交冷场感到尴尬失落",
+      "response": "那种讲完笑话没人回应的瞬间确实会让人有点挂不住。不过冷场往往不是笑话不好笑，而是大家正好走神了。别往心里去，下次自然换个话题就好。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "安慰",
+        "社交",
+        "冷场"
+      ],
+      "generated_date": "2026-12-10",
       "quality": "qualified",
       "qc_reasons": []
     }

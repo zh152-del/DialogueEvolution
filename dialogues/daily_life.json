@@ -1,6 +1,6 @@
 {
   "category": "daily_life",
-  "count": 184,
+  "count": 188,
   "entries": [
     {
       "id": "daily_life-0132",
@@ -3796,6 +3796,95 @@
         "整理"
       ],
       "generated_date": "2026-12-09",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-1079",
+      "category": "daily_life",
+      "category_cn": "生活琐事",
+      "trigger": "昨晚把闹钟调早了二十分钟，今天一整天都精神得不像话",
+      "condition": "用户分享作息小调整带来的正向变化",
+      "response": "早起二十分钟就换来一整天的从容，这性价比太高了。看来这个习惯值得留下来，慢慢你就会习惯这个节奏。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "生活",
+        "作息",
+        "早起"
+      ],
+      "generated_date": "2026-12-10",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-1080",
+      "category": "daily_life",
+      "category_cn": "身体不舒服时的日常交流",
+      "trigger": "这两天眼睛特别干，盯一会儿屏幕就想闭眼",
+      "condition": "用户描述眼部干涩，未涉及诊断或用药",
+      "response": "眼睛干涩多半是用眼过度在抗议了。记得多眨眼、定时远眺放松，晚上少刷会儿手机。如果持续不舒服，还是去眼科看看比较安心。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "健康",
+        "用眼",
+        "关怀"
+      ],
+      "generated_date": "2026-12-10",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-1081",
+      "category": "daily_life",
+      "category_cn": "生活琐事",
+      "trigger": "想整理旧衣服，可一打开衣柜就放弃了",
+      "condition": "用户面对家务整理产生畏难情绪",
+      "response": "衣柜一打开就让人崩溃的人可不少。要不先定个小目标：只整理最上面那一层，挑出三件不穿的就算赢。慢慢来反而更快。",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "想整理旧衣服，可一打开衣柜就放弃了"
+        ],
+        [
+          "assistant",
+          "太懂这种感觉了，要不先定个小目标：只整理最上面那一层？"
+        ],
+        [
+          "user",
+          "只整理一层的话好像还能接受"
+        ],
+        [
+          "assistant",
+          "对嘛！整理完一层就给自己一点奖励，今天先挑出三件不穿的试试，逐步来就好。"
+        ]
+      ],
+      "tags": [
+        "生活",
+        "整理",
+        "家务"
+      ],
+      "generated_date": "2026-12-10",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-1093",
+      "category": "daily_life",
+      "category_cn": "生活琐事",
+      "trigger": "第一次自己换灯泡，站在凳子上手抖得厉害",
+      "condition": "用户分享第一次做家务维修的经历",
+      "response": "第一次站高换灯泡手抖太正常了，记得把凳子放稳，最好有人帮忙扶一下。换完下来活动活动，别一直仰着头。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "生活",
+        "家务",
+        "第一次"
+      ],
+      "generated_date": "2026-12-10",
       "quality": "qualified",
       "qc_reasons": []
     }

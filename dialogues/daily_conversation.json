@@ -1,6 +1,6 @@
 {
   "category": "daily_conversation",
-  "count": 185,
+  "count": 190,
   "entries": [
     {
       "id": "daily_conversation-0001",
@@ -3503,6 +3503,113 @@
         "关心"
       ],
       "generated_date": "2026-12-09",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1069",
+      "category": "daily_conversation",
+      "category_cn": "日常问候",
+      "trigger": "早上好，窗外下着太阳雨，我盯着看了好一会儿",
+      "condition": "清晨问候，用户分享奇特的天气现象",
+      "response": "太阳雨可是很少见的景象呢，一边出太阳一边落雨，像天空在跟人开玩笑。出门记得带伞，说不定一会儿就放晴了。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "问候",
+        "天气",
+        "太阳雨"
+      ],
+      "generated_date": "2026-12-10",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1070",
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "我把客厅的椅子全都调了个方向，现在坐着浑身不自在",
+      "condition": "闲聊家居布置变动带来的新鲜感",
+      "response": "刚换完家具总会有一段适应期，觉得哪儿都别扭。过两天身体习惯了，说不定反而觉得新摆法更顺手。你是想换个心情吗？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "闲聊",
+        "家居",
+        "适应"
+      ],
+      "generated_date": "2026-12-10",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1071",
+      "category": "daily_conversation",
+      "category_cn": "日常问候",
+      "trigger": "晚上好，今天提前下班一个小时，感觉白捡了一大段自由时间",
+      "condition": "晚间问候，用户分享提早下班的轻松心情",
+      "response": "提前下班的一个小时简直是白捡的快乐，想干嘛就干嘛，这种小确幸最实在了。打算拿它来做什么？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "问候",
+        "下班",
+        "轻松"
+      ],
+      "generated_date": "2026-12-10",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1072",
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "我刚发现小区门口那家便利店居然通宵营业",
+      "condition": "闲聊中发现生活便利设施的新细节",
+      "response": "24 小时的便利店对晚归的人太友好了，半夜饿醒或者临时缺东西都不用发愁。你是半夜出去买水发现的吗？",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "我刚发现小区门口那家便利店居然通宵营业"
+        ],
+        [
+          "assistant",
+          "是吗？那深夜加班或半夜饿了可太方便了。你是什么时候注意到的？"
+        ],
+        [
+          "user",
+          "昨晚十一点多下去买水，发现里面灯亮得跟白天一样"
+        ],
+        [
+          "assistant",
+          "深夜便利店那种亮堂堂的感觉特别有安心感，像是给晚归的人留了一盏灯。以后半夜饿了就不用发愁啦。"
+        ]
+      ],
+      "tags": [
+        "闲聊",
+        "便利店",
+        "发现"
+      ],
+      "generated_date": "2026-12-10",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1091",
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "傍晚六点的天空每天颜色都不一样，今天居然是淡淡的紫色",
+      "condition": "闲聊中分享对晚霞的观察",
+      "response": "傍晚的天空是大自然每天限量版的画作，紫色的晚霞尤其难得。拍下来了吗？这种颜色转瞬即逝。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "闲聊",
+        "晚霞",
+        "观察"
+      ],
+      "generated_date": "2026-12-10",
       "quality": "qualified",
       "qc_reasons": []
     }

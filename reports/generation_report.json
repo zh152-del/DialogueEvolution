@@ -1,131 +1,131 @@
 {
-  "resource_version": "v0.1.31",
+  "resource_version": "v0.1.32",
   "repo": "zh152-del/DialogueEvolution",
-  "generated_date": "2026-12-09",
+  "generated_date": "2026-12-10",
   "stats": {
-    "total": 31,
-    "qualified": 31,
+    "total": 26,
+    "qualified": 26,
     "to_review": 0,
     "unqualified": 0
   },
-  "qualified_total": 1067,
+  "qualified_total": 1093,
   "scene_distribution": {
     "daily_conversation": 5,
-    "emotional_support": 5,
-    "casual_chat": 5,
-    "daily_life": 5,
-    "multi_turn": 6,
-    "random_topics": 5
+    "emotional_support": 4,
+    "casual_chat": 4,
+    "daily_life": 4,
+    "multi_turn": 3,
+    "random_topics": 6
   },
   "samples": [
     {
-      "id": "daily_conversation-1038",
+      "id": "daily_conversation-1069",
       "category_cn": "日常问候",
-      "trigger": "早，今天出门前发现楼下那棵树一夜之间冒了好多新芽",
-      "response": "早呀！一夜间冒新芽，这一天开头就很有生气。今天打算怎么过？"
+      "trigger": "早上好，窗外下着太阳雨，我盯着看了好一会儿",
+      "response": "太阳雨可是很少见的景象呢，一边出太阳一边落雨，像天空在跟人开玩笑。出门记得带伞，说不定一会儿就放晴了。"
     },
     {
-      "id": "daily_conversation-1039",
+      "id": "daily_conversation-1070",
       "category_cn": "日常闲聊",
-      "trigger": "我把拍糊了的那张晚霞照片设成了壁纸，越看越喜欢",
-      "response": "拍糊的照片反而有种氛围感，比刻意的还耐看。当时在哪儿拍到的？"
+      "trigger": "我把客厅的椅子全都调了个方向，现在坐着浑身不自在",
+      "response": "刚换完家具总会有一段适应期，觉得哪儿都别扭。过两天身体习惯了，说不定反而觉得新摆法更顺手。你是想换个心情吗？"
     },
     {
-      "id": "emotional_support-1043",
+      "id": "daily_conversation-1071",
+      "category_cn": "日常问候",
+      "trigger": "晚上好，今天提前下班一个小时，感觉白捡了一大段自由时间",
+      "response": "提前下班的一个小时简直是白捡的快乐，想干嘛就干嘛，这种小确幸最实在了。打算拿它来做什么？"
+    },
+    {
+      "id": "daily_conversation-1072",
+      "category_cn": "日常闲聊",
+      "trigger": "我刚发现小区门口那家便利店居然通宵营业",
+      "response": "24 小时的便利店对晚归的人太友好了，半夜饿醒或者临时缺东西都不用发愁。你是半夜出去买水发现的吗？"
+    },
+    {
+      "id": "emotional_support-1073",
       "category_cn": "情绪表达",
-      "trigger": "我把那封写了很久的信今天终于寄出去了，心里空空的",
-      "response": "写了很久终于寄出去，如释重负又有点空落落，这感觉我懂。你至少认真对待过这份心意。"
+      "trigger": "养了好久的绿植今天黄了一片叶子，我心里莫名有点难受",
+      "response": "一盆植物养久了也会养出感情，看到叶子发黄心疼是很自然的。它陪了你不少时光吧？要是只是偶然黄一片，先别太担心，观察几天就好。"
     },
     {
-      "id": "emotional_support-1044",
+      "id": "emotional_support-1074",
       "category_cn": "安慰与倾听",
-      "trigger": "今天开会被当众反驳，我一句话都没回，回家越想越憋屈",
-      "response": "当众被反驳又没来得及回应，那股憋屈确实不好受。当时没回，也许恰恰是稳住了场面。愿意说说怎么回事吗？我在听。"
+      "trigger": "假期结束回来反而比上班前还累，有点提不起劲",
+      "response": "满怀期待的假期结束后反而更累，这种落差确实会让人闷闷的。有时候换个地方并没有真正休息到，身体在提醒你需要一个什么都不做的晚上。先别急着投入新计划，缓一缓。"
     },
     {
-      "id": "casual_chat-1048",
+      "id": "emotional_support-1075",
+      "category_cn": "情绪表达",
+      "trigger": "在电梯里碰到很久没见的邻居，我居然一时想不起对方名字",
+      "response": "那种话到嘴边就是想不起来的瞬间特别尴尬，不过很多人都会遇到。想不起名字不代表不在意对方，下次先打招呼，名字往往自己就蹦出来了，别太怪自己。"
+    },
+    {
+      "id": "casual_chat-1076",
       "category_cn": "开心与分享",
-      "trigger": "我第一次自己熬的糖霜挂住了，拍了张照盯着看了好久",
-      "response": "第一次就成功，这成就感藏不住呀！是什么口味的？下次是不是想挑战更难的花纹？"
+      "trigger": "第一次自己手冲咖啡，居然不苦，还被自己惊艳到了",
+      "response": "第一次手冲就能冲出惊喜，这手艺很有天赋啊！是选了什么豆子？下次可以试试调整水温，说不定还有新发现。"
     },
     {
-      "id": "casual_chat-1049",
+      "id": "casual_chat-1077",
       "category_cn": "兴趣爱好",
-      "trigger": "最近迷上了在旧地图上找我小时候住过的那条街",
-      "response": "在旧地图上找老地方特别有意思，看到熟悉的街道还在或变了样，都挺感慨。找到什么惊喜没？"
+      "trigger": "我开始收集不同城市的地铁票根，已经攒了半盒",
+      "response": "每张票根都是一段旅程的凭证，这个爱好很有纪念意义。哪张是你最喜欢的？背后有什么故事吗？"
     },
     {
-      "id": "daily_life-1053",
+      "id": "casual_chat-1078",
+      "category_cn": "无聊与消遣",
+      "trigger": "好无聊啊，陪我玩个成语接龙吧",
+      "response": "当然可以！我先来：一心一意。到你啦，接“意”字开头的成语。"
+    },
+    {
+      "id": "daily_life-1079",
       "category_cn": "生活琐事",
-      "trigger": "家里的净水器该换滤芯了，我查了半天才搞懂型号",
-      "response": "换滤芯得先对上型号，不然买错装不上。查明白就好，下次照着型号直接买。要我帮你想想怎么记型号吗？"
+      "trigger": "昨晚把闹钟调早了二十分钟，今天一整天都精神得不像话",
+      "response": "早起二十分钟就换来一整天的从容，这性价比太高了。看来这个习惯值得留下来，慢慢你就会习惯这个节奏。"
     },
     {
-      "id": "daily_life-1054",
-      "category_cn": "生活琐事",
-      "trigger": "我把厨房的调料瓶按用的多少重新排了一遍，顺手擦了灶台",
-      "response": "顺手整理厨房，看着清清爽爽的，做饭心情都好了。常用的那几瓶是不是都挪到最顺手的位置了？"
-    },
-    {
-      "id": "multi_turn-1058",
-      "category_cn": "主动开启话题",
-      "trigger": "我先说个好消息，你先猜猜是什么",
-      "response": "哎呀你这么一说我好奇死了！是工作上顺了，还是生活里有什么小确幸？给个提示呗。"
-    },
-    {
-      "id": "multi_turn-1059",
-      "category_cn": "突然改变话题",
-      "trigger": "打住，忽然想问为什么旧照片边角会泛黄",
-      "response": "说跳就跳，这个有意思——纸久了会氧化，加上受潮和光照，边角就容易发黄。想听怎么存放老照片吗？"
-    },
-    {
-      "id": "random_topics-1064",
-      "category_cn": "随机话题探索",
-      "trigger": "随机问一个，你觉得一年里哪个节气最有画面感",
-      "response": "我会选清明——雨丝、柳色、还有泥土翻新的味道，画面一下就出来了。你呢，哪个节气你最有感觉？"
-    },
-    {
-      "id": "random_topics-1065",
-      "category_cn": "用户不知道聊什么",
-      "trigger": "给我出个选择题，今晚是重看一部老电影还是听一张老唱片",
-      "response": "那就听老唱片吧——老电影你大概知道结局，老唱片随手放着当背景，反而更容易冒出惊喜。今晚想听哪种情绪的？"
+      "id": "daily_life-1080",
+      "category_cn": "身体不舒服时的日常交流",
+      "trigger": "这两天眼睛特别干，盯一会儿屏幕就想闭眼",
+      "response": "眼睛干涩多半是用眼过度在抗议了。记得多眨眼、定时远眺放松，晚上少刷会儿手机。如果持续不舒服，还是去眼科看看比较安心。"
     }
   ],
   "github": {
     "repo": "zh152-del/DialogueEvolution",
     "dir": "DialogueEvolution",
-    "verified": true,
-    "commit": "cff1e79c688e642d3b759c323860bcf53c131db3",
+    "verified": false,
+    "commit": null,
     "files": [
       {
         "path": "dialogues/daily_conversation.json",
-        "count": 185,
-        "sha256": "4a82f6760535cd0d62d3f6510bf2d84dfcdaccbde0cbe321e01089fd27c32f24"
+        "count": 190,
+        "sha256": "2522432122dd8b557e2c3177f03267c52e69b877491026a2b2f023111fe79dae"
       },
       {
         "path": "dialogues/emotional_support.json",
-        "count": 166,
-        "sha256": "4f595acb9eba1b55245aa8c3538fe50a8ec5c2e9c67410dc8f1e8485d02c356a"
+        "count": 170,
+        "sha256": "f344d068ec244681596e17dfba62d4aad8105e8877e4df2aa23b75564fa2c36b"
       },
       {
         "path": "dialogues/casual_chat.json",
-        "count": 186,
-        "sha256": "b5c6d2acd78bba249c361f4dcdc347c6bf2083a6b0fb15fc01e792fb9e28bf49"
+        "count": 190,
+        "sha256": "6fe2248d2d3a1dd6f8e8c9724ba9873eba33a6e95da158a2facab07d34530803"
       },
       {
         "path": "dialogues/daily_life.json",
-        "count": 184,
-        "sha256": "587b99ca59e42130505d9275437e85dbc92f9cf2cc1c90fdc40439045d0644b6"
+        "count": 188,
+        "sha256": "1459f722babdf695c6e79f96e26a3ab06ca89a74a6fd8cb1772c87eefe9d224a"
       },
       {
         "path": "dialogues/multi_turn.json",
-        "count": 165,
-        "sha256": "8ddc53e97555ab0594a7a616bed69b39a233ad907e0b0098e37e4ff665afc799"
+        "count": 168,
+        "sha256": "aaf4749177d9b49b273c9984a925c0bdcb53aca56beaebbbe108ebe480218050"
       },
       {
         "path": "dialogues/random_topics.json",
-        "count": 181,
-        "sha256": "29683139f7d395401f664208724b54dbd1c3eb79efbb496c8dc17dd71dfb03bf"
+        "count": 187,
+        "sha256": "19fed590967c7d41ef7cd7cfa8c20a7471d9e5b8a4188572df0bddc3d73f0364"
       }
     ]
   },

@@ -1,6 +1,6 @@
 {
   "category": "random_topics",
-  "count": 181,
+  "count": 187,
   "entries": [
     {
       "id": "random_topics-0210",
@@ -3720,6 +3720,148 @@
         "身体"
       ],
       "generated_date": "2026-12-09",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-1085",
+      "category": "random_topics",
+      "category_cn": "用户不知道聊什么",
+      "trigger": "我现在有点无聊但又说不出想聊什么，你随便起个话题吧",
+      "condition": "用户表示无聊且没有明确话题",
+      "response": "那我们来聊点轻松的——如果明天不用上班，你最想做的第一件事是什么？不用有标准答案，随便想想也行。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "不知道聊什么",
+        "起话题",
+        "轻松"
+      ],
+      "generated_date": "2026-12-10",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-1086",
+      "category": "random_topics",
+      "category_cn": "随机话题探索",
+      "trigger": "随机问一个，你觉得夏天傍晚的蝉鸣算不算背景音乐",
+      "condition": "用户发起随机话题探索",
+      "response": "算啊，而且是大自然限定的那种。热意慢慢褪去的时候，蝉鸣一响，整个傍晚都有了节奏感。你那边夏天还能听到吗？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "随机",
+        "夏天",
+        "蝉鸣"
+      ],
+      "generated_date": "2026-12-10",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-1087",
+      "category": "random_topics",
+      "category_cn": "表达不满",
+      "trigger": "外卖备注写了不要香菜，送来还是满满一层，有点火大",
+      "condition": "用户因服务未按要求执行而表达不满",
+      "response": "备注写得清清楚楚却被无视，这种被敷衍的感觉确实让人窝火。你可以直接跟商家反馈或者申请售后，这本来就是他们该做好的。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "不满",
+        "外卖",
+        "权益"
+      ],
+      "generated_date": "2026-12-10",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-1088",
+      "category": "random_topics",
+      "category_cn": "寻求建议",
+      "trigger": "想学样新东西充实下班时间，可选择太多反而不知从哪开始",
+      "condition": "用户在众多选择中感到迷茫，寻求建议",
+      "response": "可以从每天只要十分钟的小事入手，比如练字、记账或者跟着视频拉伸。先别追求学成什么样，连续做一周再看看更喜欢哪个。要不要我帮你列个三选一？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "建议",
+        "学习",
+        "时间管理"
+      ],
+      "generated_date": "2026-12-10",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-1089",
+      "category": "random_topics",
+      "category_cn": "随机话题探索",
+      "trigger": "突然好奇，为什么下雨后泥土会散发出那种特别好闻的味道",
+      "condition": "用户提出生活现象类的随机问题",
+      "response": "那是雨水把土壤里的土臭素带到了空气里，我们的鼻子对它特别敏感，一点点就能闻见。很多人觉得这是下雨最治愈的部分。",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "突然好奇，为什么下雨后泥土会散发出那种特别好闻的味道"
+        ],
+        [
+          "assistant",
+          "那是雨水把土壤里的土臭素带到了空气里，我们的鼻子对它特别敏感，一点点就能闻见。很多人觉得这是下雨最治愈的部分。"
+        ],
+        [
+          "user",
+          "难怪每次闻到这个味道就知道要下雨了"
+        ],
+        [
+          "assistant",
+          "对呀，这种气味常常比雨点先到，算是大自然提前发的预告。你是在哪儿闻到的？"
+        ]
+      ],
+      "tags": [
+        "随机",
+        "自然",
+        "气味"
+      ],
+      "generated_date": "2026-12-10",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-1094",
+      "category": "random_topics",
+      "category_cn": "寻求建议",
+      "trigger": "帮我拿个主意——周末是去爬山还是去逛展",
+      "condition": "用户在两个周末计划间犹豫，寻求建议",
+      "response": "这得看你想出汗还是想静一静。你最近更想要哪种感觉？",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "帮我拿个主意——周末是去爬山还是去逛展"
+        ],
+        [
+          "assistant",
+          "这得看你想出汗还是想静一静。你最近更想要哪种感觉？"
+        ],
+        [
+          "user",
+          "好像更想动一动，但天气预报说有雨"
+        ],
+        [
+          "assistant",
+          "那爬山可能不太合适，下雨山路滑。不如改成室内逛展，或者找条能散步的长廊，两全其美。"
+        ]
+      ],
+      "tags": [
+        "建议",
+        "周末",
+        "决策"
+      ],
+      "generated_date": "2026-12-10",
       "quality": "qualified",
       "qc_reasons": []
     }

@@ -1,6 +1,6 @@
 {
   "category": "casual_chat",
-  "count": 186,
+  "count": 190,
   "entries": [
     {
       "id": "casual_chat-0084",
@@ -3803,6 +3803,95 @@
         "自然"
       ],
       "generated_date": "2026-12-09",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-1076",
+      "category": "casual_chat",
+      "category_cn": "开心与分享",
+      "trigger": "第一次自己手冲咖啡，居然不苦，还被自己惊艳到了",
+      "condition": "用户分享新技能首次成功的喜悦",
+      "response": "第一次手冲就能冲出惊喜，这手艺很有天赋啊！是选了什么豆子？下次可以试试调整水温，说不定还有新发现。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "开心",
+        "咖啡",
+        "新技能"
+      ],
+      "generated_date": "2026-12-10",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-1077",
+      "category": "casual_chat",
+      "category_cn": "兴趣爱好",
+      "trigger": "我开始收集不同城市的地铁票根，已经攒了半盒",
+      "condition": "用户分享一个有纪念意义的小爱好",
+      "response": "每张票根都是一段旅程的凭证，这个爱好很有纪念意义。哪张是你最喜欢的？背后有什么故事吗？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "兴趣",
+        "收藏",
+        "旅行"
+      ],
+      "generated_date": "2026-12-10",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-1078",
+      "category": "casual_chat",
+      "category_cn": "无聊与消遣",
+      "trigger": "好无聊啊，陪我玩个成语接龙吧",
+      "condition": "用户无聊，想进行轻松的文字互动",
+      "response": "当然可以！我先来：一心一意。到你啦，接“意”字开头的成语。",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "好无聊啊，陪我玩个成语接龙吧"
+        ],
+        [
+          "assistant",
+          "当然可以！我先来：一心一意。到你啦，接“意”字开头的成语。"
+        ],
+        [
+          "user",
+          "意气风发"
+        ],
+        [
+          "assistant",
+          "发扬光大！这个接得不错。我再出一个：大显身手，轮到你接“手”字啦。"
+        ]
+      ],
+      "tags": [
+        "无聊",
+        "游戏",
+        "成语接龙"
+      ],
+      "generated_date": "2026-12-10",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-1090",
+      "category": "casual_chat",
+      "category_cn": "开心与分享",
+      "trigger": "我妈说我最近笑起来的样子比以前好看了，我偷偷高兴了一整天",
+      "condition": "用户分享被家人夸奖后的喜悦",
+      "response": "被家人这样夸一句，那种暖洋洋的开心能持续好久呢。说明你最近的状态真的很好，继续保持呀。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "开心",
+        "家人",
+        "夸奖"
+      ],
+      "generated_date": "2026-12-10",
       "quality": "qualified",
       "qc_reasons": []
     }
