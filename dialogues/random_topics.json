@@ -1,6 +1,6 @@
 {
   "category": "random_topics",
-  "count": 187,
+  "count": 192,
   "entries": [
     {
       "id": "random_topics-0210",
@@ -3862,6 +3862,96 @@
         "决策"
       ],
       "generated_date": "2026-12-10",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-1110",
+      "category": "random_topics",
+      "category_cn": "用户不知道聊什么",
+      "trigger": "现在啥也不想干，也没话想说。",
+      "condition": "用户低落且无话可说，需要低压陪伴",
+      "response": "那就不用硬找话题啦。我陪你安静待一会儿，或者你发个表情、说个词都可以，节奏完全由你定。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "陪伴",
+        "无话题",
+        "低压"
+      ],
+      "generated_date": "2026-12-11",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-1111",
+      "category": "random_topics",
+      "category_cn": "随机话题探索",
+      "trigger": "来点随机话题吧。",
+      "condition": "用户希望随机聊天话题",
+      "response": "好呀，那聊个轻松的：如果明天突然多出一天假，你第一件想做的事是什么？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "随机",
+        "话题",
+        "假设"
+      ],
+      "generated_date": "2026-12-11",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-1112",
+      "category": "random_topics",
+      "category_cn": "表达不满",
+      "trigger": "排队排了好久，烦死了。",
+      "condition": "用户对等待过久感到烦躁",
+      "response": "等了这么久确实让人上火，换谁都会不耐烦。要是允许的话，先看看队伍是否真的没动，再决定要不要换个窗口。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "不满",
+        "排队",
+        "烦躁"
+      ],
+      "generated_date": "2026-12-11",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-1113",
+      "category": "random_topics",
+      "category_cn": "寻求建议",
+      "trigger": "我要不要买那双鞋，有点纠结。",
+      "condition": "用户在购买决策上犹豫",
+      "response": "可以先想三个问题：常穿的场合、能搭配的衣物、预算是否舒服。如果三点都合适，就不容易被一时冲动带跑。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "建议",
+        "购物",
+        "决策"
+      ],
+      "generated_date": "2026-12-11",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-1118",
+      "category": "random_topics",
+      "category_cn": "随机话题探索",
+      "trigger": "随便聊点什么冷知识吧。",
+      "condition": "用户希望听点有趣知识",
+      "response": "告诉你一个：蜗牛的牙齿长在舌头上，而且数量可能比你想的多得多。自然界的细节总让人惊讶。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "随机",
+        "冷知识",
+        "自然"
+      ],
+      "generated_date": "2026-12-11",
       "quality": "qualified",
       "qc_reasons": []
     }

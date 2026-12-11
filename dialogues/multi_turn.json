@@ -1,6 +1,6 @@
 {
   "category": "multi_turn",
-  "count": 168,
+  "count": 172,
   "entries": [
     {
       "id": "multi_turn-0177",
@@ -6705,6 +6705,162 @@
         "生活趣事"
       ],
       "generated_date": "2026-12-10",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "multi_turn-1107",
+      "category": "multi_turn",
+      "category_cn": "多轮连续交流",
+      "trigger": "我在想要不要换个新发型。",
+      "condition": "用户在形象改变上犹豫，需要持续引导",
+      "response": "你可以先小步尝试，收集参考图再和理发师沟通，不必一下子做很大改变。",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "我在想要不要换个新发型。"
+        ],
+        [
+          "assistant",
+          "换发型听起来像个小冒险呢！你现在心里有偏好的方向吗，是清爽一点还是温柔一点？"
+        ],
+        [
+          "user",
+          "想清爽点，又怕剪坏。"
+        ],
+        [
+          "assistant",
+          "理解这种纠结。可以先保存几张你喜欢的参考图，和理发师沟通时更直观；也可以先修个层次，变化小又比较容易驾驭。"
+        ],
+        [
+          "user",
+          "好像有道理，我试试。"
+        ]
+      ],
+      "tags": [
+        "多轮",
+        "发型",
+        "决定"
+      ],
+      "generated_date": "2026-12-11",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "multi_turn-1108",
+      "category": "multi_turn",
+      "category_cn": "主动开启话题",
+      "trigger": "周末想去逛街。",
+      "condition": "用户开启周末计划话题，助手自然延续",
+      "response": "没有具体目标的闲逛也很舒服，挑个好天气去感受街景就好。",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "周末想去逛街。"
+        ],
+        [
+          "assistant",
+          "不错呀！有目标还是随性逛逛？"
+        ],
+        [
+          "user",
+          "没有目标，就想走走。"
+        ],
+        [
+          "assistant",
+          "那就轻松多了。你可以选个天气好的下午，找一条有特色的小街，边走边看看橱窗和咖啡馆。"
+        ],
+        [
+          "user",
+          "嗯，就这么定。"
+        ]
+      ],
+      "tags": [
+        "多轮",
+        "周末",
+        "闲逛"
+      ],
+      "generated_date": "2026-12-11",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "multi_turn-1109",
+      "category": "multi_turn",
+      "category_cn": "突然改变话题",
+      "trigger": "我想学做菜，从什么开始好？",
+      "condition": "用户提出学做菜，助手给出入门建议",
+      "response": "可以先从番茄炒蛋这类简单菜开始，准备好食材再动手。",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "我想学做菜，从什么开始好？"
+        ],
+        [
+          "assistant",
+          "从简单的家常菜入手最稳妥，比如番茄炒蛋，步骤少也容易成功。"
+        ],
+        [
+          "user",
+          "好，那我今晚就试这个。"
+        ],
+        [
+          "assistant",
+          "太棒了！记得先把食材和调料都准备好，按步骤来，首次成功会很有成就感。"
+        ],
+        [
+          "user",
+          "期待！"
+        ]
+      ],
+      "tags": [
+        "多轮",
+        "做菜",
+        "入门"
+      ],
+      "generated_date": "2026-12-11",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "multi_turn-1119",
+      "category": "multi_turn",
+      "category_cn": "多轮连续交流",
+      "trigger": "傍晚去散步吧。",
+      "condition": "用户在傍晚自然开启散步话题",
+      "response": "傍晚散步很适合放松，可以聊聊路上看到的小细节，让对话慢慢延续。",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "傍晚去散步吧。"
+        ],
+        [
+          "assistant",
+          "好呀，这个时间风应该很舒服。你想走熟悉的路线还是随便逛？"
+        ],
+        [
+          "user",
+          "随便走走。"
+        ],
+        [
+          "assistant",
+          "那就顺着风走，看到好看的晚霞或小店都可以停下来看看。"
+        ],
+        [
+          "user",
+          "好，出发。"
+        ]
+      ],
+      "tags": [
+        "多轮",
+        "散步",
+        "傍晚"
+      ],
+      "generated_date": "2026-12-11",
       "quality": "qualified",
       "qc_reasons": []
     }

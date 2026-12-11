@@ -1,6 +1,6 @@
 {
   "category": "daily_life",
-  "count": 188,
+  "count": 192,
   "entries": [
     {
       "id": "daily_life-0132",
@@ -3885,6 +3885,78 @@
         "第一次"
       ],
       "generated_date": "2026-12-10",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-1104",
+      "category": "daily_life",
+      "category_cn": "生活琐事",
+      "trigger": "我把钥匙忘在屋里了。",
+      "condition": "用户遇到生活小麻烦",
+      "response": "哎呀，这下进不去了。先别慌，想想有没有备用钥匙或者能帮忙的家人朋友；如果暂时都没有，找物业或开锁师傅也是稳妥办法。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "生活",
+        "钥匙",
+        "小麻烦"
+      ],
+      "generated_date": "2026-12-11",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-1105",
+      "category": "daily_life",
+      "category_cn": "生活琐事",
+      "trigger": "衣服怎么晒了一天还没干。",
+      "condition": "用户遇到晾晒问题",
+      "response": "可能是今天湿度有点高，或者衣服叠得太密了。把它们摊开一点、通通风，会干得快些；急穿的话可以用烘干机低温处理。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "生活",
+        "晾晒",
+        "湿度"
+      ],
+      "generated_date": "2026-12-11",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-1106",
+      "category": "daily_life",
+      "category_cn": "身体不舒服",
+      "trigger": "我头有点晕，站不太稳。",
+      "condition": "用户描述身体不适，不做诊断",
+      "response": "听起来现在不太舒服，先别硬撑。找个安全的地方坐下或躺下，喝点温水，休息一会儿；如果头晕持续或加重，记得尽快联系医生。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "健康",
+        "头晕",
+        "关怀"
+      ],
+      "generated_date": "2026-12-11",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-1115",
+      "category": "daily_life",
+      "category_cn": "身体不舒服",
+      "trigger": "胃有点不舒服，午饭还没吃。",
+      "condition": "用户胃部不适且未进食，不做诊断",
+      "response": "先别吃太刺激或太凉的东西，喝点温水，少量吃些清淡的比如粥或面包；如果胃不舒服持续或明显加重，建议尽快咨询医生。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "健康",
+        "胃部",
+        "关怀"
+      ],
+      "generated_date": "2026-12-11",
       "quality": "qualified",
       "qc_reasons": []
     }

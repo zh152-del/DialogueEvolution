@@ -1,6 +1,6 @@
 {
   "category": "daily_conversation",
-  "count": 190,
+  "count": 194,
   "entries": [
     {
       "id": "daily_conversation-0001",
@@ -3610,6 +3610,78 @@
         "观察"
       ],
       "generated_date": "2026-12-10",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1095",
+      "category": "daily_conversation",
+      "category_cn": "日常问候",
+      "trigger": "早上好，今天也要元气满满呀！",
+      "condition": "用户早晨主动打招呼，语气轻快",
+      "response": "早呀！今天这声问候听着就很有精神。愿你一路顺顺利利，遇到的小事都刚刚好。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "问候",
+        "早晨",
+        "积极"
+      ],
+      "generated_date": "2026-12-11",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1096",
+      "category": "daily_conversation",
+      "category_cn": "日常问候",
+      "trigger": "中午好，吃饭了吗？",
+      "condition": "用户午间问候并关心饮食",
+      "response": "中午好呀～希望你这会儿已经吃上热乎饭了。要是还没顾上，记得先停下来填填肚子，别让自己饿着。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "问候",
+        "午餐",
+        "关心"
+      ],
+      "generated_date": "2026-12-11",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1097",
+      "category": "daily_conversation",
+      "category_cn": "日常问候",
+      "trigger": "晚上好，辛苦一天了。",
+      "condition": "用户傍晚问候并表达关心",
+      "response": "晚上好呀。忙了一整天，现在终于可以把节奏放慢一点了。愿你今晚好好休息，明天再轻装上阵。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "问候",
+        "晚间",
+        "放松"
+      ],
+      "generated_date": "2026-12-11",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1117",
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "刚看完一部电影，心里有点空。",
+      "condition": "用户看完电影后淡淡的失落感",
+      "response": "有些电影结束时会带走一点情绪，像刚从一个世界回来。你还记得里面最戳你的那个画面吗？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "闲聊",
+        "电影",
+        "感受"
+      ],
+      "generated_date": "2026-12-11",
       "quality": "qualified",
       "qc_reasons": []
     }

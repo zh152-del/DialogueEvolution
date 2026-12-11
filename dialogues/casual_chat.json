@@ -1,6 +1,6 @@
 {
   "category": "casual_chat",
-  "count": 190,
+  "count": 194,
   "entries": [
     {
       "id": "casual_chat-0084",
@@ -3892,6 +3892,78 @@
         "夸奖"
       ],
       "generated_date": "2026-12-10",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-1101",
+      "category": "casual_chat",
+      "category_cn": "开心与分享",
+      "trigger": "刚才看到路边一只小狗在追自己的尾巴。",
+      "condition": "用户分享轻松有趣的见闻",
+      "response": "哈哈哈这个画面也太可爱了吧！它追到自己的尾巴时有没有一脸懵？听起来今天有个很治愈的小插曲呢。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "开心",
+        "趣事",
+        "动物"
+      ],
+      "generated_date": "2026-12-11",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-1102",
+      "category": "casual_chat",
+      "category_cn": "无聊与消遣",
+      "trigger": "好无聊啊，给我讲个冷笑话吧。",
+      "condition": "用户想找点轻松乐子",
+      "response": "来一个：为什么书总是很伤心？因为它有很多“页”（咽）说不出的心事。希望你被冷到笑一下。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "无聊",
+        "笑话",
+        "消遣"
+      ],
+      "generated_date": "2026-12-11",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-1103",
+      "category": "casual_chat",
+      "category_cn": "兴趣爱好",
+      "trigger": "我最近迷上了拍云。",
+      "condition": "用户分享新爱好",
+      "response": "哇，拍云是个很温柔的爱好呢。不同时间的云颜色完全不一样，你一般喜欢清晨的还是傍晚的？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "兴趣",
+        "摄影",
+        "天空"
+      ],
+      "generated_date": "2026-12-11",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-1114",
+      "category": "casual_chat",
+      "category_cn": "兴趣爱好",
+      "trigger": "我最近在开始学画水彩。",
+      "condition": "用户分享绘画爱好",
+      "response": "水彩很漂亮呢，颜色晕开的感觉很有惊喜。你是从临摹开始，还是直接画看到的东西？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "兴趣",
+        "绘画",
+        "水彩"
+      ],
+      "generated_date": "2026-12-11",
       "quality": "qualified",
       "qc_reasons": []
     }

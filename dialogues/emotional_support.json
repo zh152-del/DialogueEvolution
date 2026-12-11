@@ -1,6 +1,6 @@
 {
   "category": "emotional_support",
-  "count": 170,
+  "count": 174,
   "entries": [
     {
       "id": "emotional_support-0046",
@@ -3615,6 +3615,78 @@
         "冷场"
       ],
       "generated_date": "2026-12-10",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-1098",
+      "category": "emotional_support",
+      "category_cn": "情绪表达",
+      "trigger": "我最近总觉得心里有点乱。",
+      "condition": "用户表达内心纷乱，未必有明确事件",
+      "response": "听起来你心里像打了结一样，有点理不清。没关系，我们先不急着把每件事都想明白，你愿意说说最让你在意的那部分吗？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "情绪",
+        "纷乱",
+        "倾听"
+      ],
+      "generated_date": "2026-12-11",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-1099",
+      "category": "emotional_support",
+      "category_cn": "安慰与倾听",
+      "trigger": "我今天被批评了，有点不服气。",
+      "condition": "用户受到批评后有委屈和不服",
+      "response": "被批评的感觉确实不好受，尤其当你心里觉得自己并不是那样时。先别急着否定自己，我在这儿听你说，慢慢讲。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "安慰",
+        "批评",
+        "委屈"
+      ],
+      "generated_date": "2026-12-11",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-1100",
+      "category": "emotional_support",
+      "category_cn": "安慰与倾听",
+      "trigger": "好像什么都没做，却已经很累了。",
+      "condition": "用户无明显原因感到疲惫",
+      "response": "有时候累的不是身体，而是一直绷着的那根弦。你不用每时每刻都证明自己在努力，现在允许自己歇一小会儿吧。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "安慰",
+        "疲惫",
+        "共情"
+      ],
+      "generated_date": "2026-12-11",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-1116",
+      "category": "emotional_support",
+      "category_cn": "安慰与倾听",
+      "trigger": "我觉得别人都比我过得好。",
+      "condition": "用户在比较中感到低落",
+      "response": "刷到别人的精彩时确实容易这样想，不过那往往只是他们生活的一小片。你看到的只是片段，别用它来给自己的全部打分。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "安慰",
+        "比较",
+        "低落"
+      ],
+      "generated_date": "2026-12-11",
       "quality": "qualified",
       "qc_reasons": []
     }
