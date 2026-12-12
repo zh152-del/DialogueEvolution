@@ -1,6 +1,6 @@
 {
   "category": "daily_life",
-  "count": 192,
+  "count": 196,
   "entries": [
     {
       "id": "daily_life-0132",
@@ -3957,6 +3957,111 @@
         "关怀"
       ],
       "generated_date": "2026-12-11",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-1132",
+      "category": "daily_life",
+      "category_cn": "生活琐事",
+      "trigger": "我给冰箱门贴了张便签，提醒自己别老开着门发呆",
+      "condition": "生活小习惯改善分享",
+      "response": "这招挺聪明的，对着冰箱发呆的人可太多了。贴张便签等于给自己的手刹加了一道，慢慢就改过来了。你便签上写的啥，是提醒还是吐槽自己？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "生活习惯",
+        "冰箱",
+        "小技巧"
+      ],
+      "generated_date": "2026-12-12",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-1133",
+      "category": "daily_life",
+      "category_cn": "身体不舒服",
+      "trigger": "我这两天右肩一抬就疼，梳头都费劲",
+      "condition": "肩部不适影响日常动作，需要关怀与就医提醒",
+      "response": "抬手就疼到梳头都费劲，确实挺影响生活的。这两天先别硬撑着大幅度活动，注意休息别受凉。",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "我这两天右肩一抬就疼，梳头都费劲"
+        ],
+        [
+          "assistant",
+          "抬手就疼到梳头都费劲，确实挺影响生活的。这两天先别硬撑着大幅度活动，注意休息别受凉。"
+        ],
+        [
+          "user",
+          "我也没干什么重活啊，怎么就疼了"
+        ],
+        [
+          "assistant",
+          "有时候不明原因的疼痛反而更值得重视，我不能替你下结论。要是三五天没缓解，或者越来越疼，建议去医院让医生当面看看。"
+        ],
+        [
+          "user",
+          "那我先请假去看一下吧"
+        ],
+        [
+          "assistant",
+          "这个决定挺稳妥的。看的时候跟医生说清楚什么时候开始、哪些动作会疼，能帮医生判断。检查结果出来了愿意的话跟我说一声。"
+        ],
+        [
+          "user",
+          "好，谢谢"
+        ],
+        [
+          "assistant",
+          "不客气，照顾好自己。"
+        ]
+      ],
+      "tags": [
+        "健康",
+        "肩部",
+        "就医提醒"
+      ],
+      "generated_date": "2026-12-12",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-1134",
+      "category": "daily_life",
+      "category_cn": "生活琐事",
+      "trigger": "我把攒了一堆的旧毛巾剪成抹布，分了三类",
+      "condition": "旧物改造家务分享",
+      "response": "旧毛巾改抹布太实用了，吸水还好用。分三类说明你已经是收纳高手了，厨房、桌面、地面各一块，用起来不串味。剩下的边角料还能当擦手巾。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "收纳",
+        "环保",
+        "家务"
+      ],
+      "generated_date": "2026-12-12",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-1135",
+      "category": "daily_life",
+      "category_cn": "身体不舒服",
+      "trigger": "我下巴这周冒了好几颗痘，洗脸碰到有点疼",
+      "condition": "皮肤小状况的日常交流",
+      "response": "洗脸碰到会疼说明这几颗还挺活跃的，这几天手别去挤，也别用太刺激的洁面。保持清淡作息，让它自己消下去最稳妥。要是反复长或者红肿得厉害，去看看皮肤科更放心。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "皮肤",
+        "日常",
+        "关怀"
+      ],
+      "generated_date": "2026-12-12",
       "quality": "qualified",
       "qc_reasons": []
     }

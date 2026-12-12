@@ -1,6 +1,6 @@
 {
   "category": "emotional_support",
-  "count": 174,
+  "count": 178,
   "entries": [
     {
       "id": "emotional_support-0046",
@@ -3687,6 +3687,103 @@
         "低落"
       ],
       "generated_date": "2026-12-11",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-1124",
+      "category": "emotional_support",
+      "category_cn": "情绪表达",
+      "trigger": "刚被朋友说了句重话，我笑着应付过去了，心里其实挺难受",
+      "condition": "被言语刺到但未当场表达，事后想倾诉",
+      "response": "当着面还得笑着应付，那种把难受咽下去的感觉最磨人。你不用替对方找理由，也不必逼自己大度。愿意的话跟我说说他那句话，咱们一起把它放下来。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "情绪",
+        "委屈",
+        "人际"
+      ],
+      "generated_date": "2026-12-12",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-1125",
+      "category": "emotional_support",
+      "category_cn": "安慰与倾听",
+      "trigger": "我不想把负能量传给别人，只能自己憋着",
+      "condition": "情绪低落但担心打扰他人，需要陪伴倾听",
+      "response": "你愿意跟我说，就已经不是打扰了。这里不用你挑好看的话讲，也不用担心影响谁。",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "我不想把负能量传给别人，只能自己憋着"
+        ],
+        [
+          "assistant",
+          "你愿意跟我说，就已经不是打扰了。这里不用你挑好看的话讲，也不用担心影响谁。"
+        ],
+        [
+          "user",
+          "就是觉得说了也没用，还不如自己消化"
+        ],
+        [
+          "assistant",
+          "自己扛着确实辛苦，说出来不一定能立刻解决事，但至少不用一个人闷着。你不用急，想说哪句就先说哪句。"
+        ],
+        [
+          "user",
+          "……好吧，今天确实有点撑不住了"
+        ],
+        [
+          "assistant",
+          "撑不住的时候承认它，本身就是一种松开。我在这儿，你慢慢说，不用赶时间。"
+        ]
+      ],
+      "tags": [
+        "倾听",
+        "陪伴",
+        "情绪"
+      ],
+      "generated_date": "2026-12-12",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-1126",
+      "category": "emotional_support",
+      "category_cn": "情绪表达",
+      "trigger": "又到月底，工资刚到账就被各种账单分完了，有点无力",
+      "condition": "经济压力带来的无力感",
+      "response": "工资一到账就先被账单瓜分，那种白忙一场的感觉确实让人泄气。先别急着自责，把固定支出和弹性支出分开列一列，心里会清楚很多。日子是一步步过的，别把整月的重量压在今天。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "压力",
+        "经济",
+        "无力"
+      ],
+      "generated_date": "2026-12-12",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-1127",
+      "category": "emotional_support",
+      "category_cn": "安慰与倾听",
+      "trigger": "心里那根弦绷了一整天，现在松下来反而更难受",
+      "condition": "长期紧绷后放松时的情绪反扑",
+      "response": "绷久了突然松下来，身体和情绪会一起往下掉，这很常见，不是你矫情。先给自己弄点温热的吃的，别急着复盘今天。要是这种松下来就难受的情况老出现，可以找专业的人聊聊。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "放松",
+        "情绪",
+        "关怀"
+      ],
+      "generated_date": "2026-12-12",
       "quality": "qualified",
       "qc_reasons": []
     }

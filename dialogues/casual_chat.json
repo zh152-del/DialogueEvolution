@@ -1,6 +1,6 @@
 {
   "category": "casual_chat",
-  "count": 194,
+  "count": 199,
   "entries": [
     {
       "id": "casual_chat-0084",
@@ -3964,6 +3964,121 @@
         "水彩"
       ],
       "generated_date": "2026-12-11",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-1128",
+      "category": "casual_chat",
+      "category_cn": "开心与分享",
+      "trigger": "我养的捕蝇草今天终于夹住了一只小飞虫",
+      "condition": "分享有趣的养植物瞬间",
+      "response": "哇，捕蝇草合拢那一下是不是特别有成就感？等了这么久终于开张，感觉像看自家选手拿了第一。记得别老去逗它，让它自己抓才长得壮。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "植物",
+        "趣事",
+        "分享"
+      ],
+      "generated_date": "2026-12-12",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-1129",
+      "category": "casual_chat",
+      "category_cn": "无聊与消遣",
+      "trigger": "无聊到开始给家里每盆植物取名字了",
+      "condition": "闲得慌想找点轻松话题",
+      "response": "给植物取名字这事儿一旦开始就停不下来吧？取了个名字，感觉它都归你管了。要不要给我讲讲你最得意的那一个，我猜名字肯定有点来头。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "无聊",
+        "植物",
+        "取名"
+      ],
+      "generated_date": "2026-12-12",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-1130",
+      "category": "casual_chat",
+      "category_cn": "兴趣爱好",
+      "trigger": "我最近迷上了用手机拍夜晚的霓虹灯，带点光晕特别好看",
+      "condition": "分享手机摄影爱好并希望深入交流",
+      "response": "夜景带光晕那种朦胧感特别出片，手机拍这个关键是把曝光压低一点，光就不会糊成一片。",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "我最近迷上了用手机拍夜晚的霓虹灯，带点光晕特别好看"
+        ],
+        [
+          "assistant",
+          "夜景带光晕那种朦胧感特别出片，手机拍这个关键是把曝光压低一点，光就不会糊成一片。"
+        ],
+        [
+          "user",
+          "对，我昨晚试了试，点一下屏幕暗的地方就能压下来"
+        ],
+        [
+          "assistant",
+          "对，就是这个手动调曝光的方法，你上手挺快。下次可以试试找个有水坑的地方，倒影加霓虹会更梦幻。"
+        ],
+        [
+          "user",
+          "好主意，我今晚就去楼下那家店门口试试"
+        ],
+        [
+          "assistant",
+          "去吧，拍到满意的记得回来给我看看。晚上出门注意脚下，别光顾着看镜头。"
+        ]
+      ],
+      "tags": [
+        "摄影",
+        "兴趣",
+        "夜景"
+      ],
+      "generated_date": "2026-12-12",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-1131",
+      "category": "casual_chat",
+      "category_cn": "开心与分享",
+      "trigger": "我烤的饼干这次没糊，边缘还是金黄的",
+      "condition": "烘焙小有成就想分享",
+      "response": "边缘金黄就说明火候刚好，这可是烘焙进阶的一大步！第一炉没糊的人不多，你这手艺可以开始挑战花样造型了。先别急着炫，等彻底凉了再掰开看组织。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "烘焙",
+        "成就感",
+        "分享"
+      ],
+      "generated_date": "2026-12-12",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-1145",
+      "category": "casual_chat",
+      "category_cn": "兴趣爱好",
+      "trigger": "我开始学着认乐谱了，识谱那一瞬间有点小激动",
+      "condition": "分享学音乐的新进展",
+      "response": "能自己把谱子上的符号对上琴键那一刻，真的会有种我读懂了的激动。刚开始慢没关系，认得多了就顺了，坚持下来进步会很明显。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "音乐",
+        "兴趣",
+        "学习"
+      ],
+      "generated_date": "2026-12-12",
       "quality": "qualified",
       "qc_reasons": []
     }

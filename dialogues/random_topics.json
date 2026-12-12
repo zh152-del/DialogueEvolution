@@ -1,6 +1,6 @@
 {
   "category": "random_topics",
-  "count": 192,
+  "count": 196,
   "entries": [
     {
       "id": "random_topics-0210",
@@ -3952,6 +3952,78 @@
         "自然"
       ],
       "generated_date": "2026-12-11",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-1140",
+      "category": "random_topics",
+      "category_cn": "用户不知道聊什么",
+      "trigger": "我今天一句话都不想说，就随便翻翻手机",
+      "condition": "用户想陪伴但无话可说",
+      "response": "那就不聊具体的，我陪你安静待着也行。要不你翻手机的时候，看到什么好玩的就随手丢给我，我们一人抛一个，不用动脑。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "不知道聊什么",
+        "陪伴",
+        "轻松"
+      ],
+      "generated_date": "2026-12-12",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-1141",
+      "category": "random_topics",
+      "category_cn": "随机话题探索",
+      "trigger": "突然好奇，为什么人看到圆的、软的东西就想捏",
+      "condition": "探索生活现象的好奇问题",
+      "response": "这个念头好多人都有：圆润柔软的东西看着就让人觉得没威胁，捏一下的手感又很解压，大脑会自动把这种安全又舒服的信号跟愉悦连起来。所以解压玩具才那么受欢迎。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "好奇",
+        "科普",
+        "心理"
+      ],
+      "generated_date": "2026-12-12",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-1142",
+      "category": "random_topics",
+      "category_cn": "表达不满",
+      "trigger": "快递员把包裹直接扔门口，连个电话都不打",
+      "condition": "用户对服务态度不满想吐槽",
+      "response": "包裹直接扔门口也不提前说一声，确实让人不踏实，万一磕了碰了都不知道找谁。你可以先看看包装有没有破损，再在平台里留个备注或评价，下次派送前要求电话联系，一般能有效改善。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "不满",
+        "快递",
+        "维权"
+      ],
+      "generated_date": "2026-12-12",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-1143",
+      "category": "random_topics",
+      "category_cn": "寻求建议",
+      "trigger": "我手里有笔闲钱，想存起来又想投资，拿不准",
+      "condition": "用户对闲钱如何处理寻求建议",
+      "response": "这事没有标准答案，关键先看这笔钱短期内会不会用到。要是不确定，先放个稳妥的地方比急着投更安心；真想投资，建议先搞清楚自己的风险承受范围，必要时问问专业人士，别听一句话就下手。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "寻求建议",
+        "理财",
+        "谨慎"
+      ],
+      "generated_date": "2026-12-12",
       "quality": "qualified",
       "qc_reasons": []
     }

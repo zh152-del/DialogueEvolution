@@ -1,6 +1,6 @@
 {
   "category": "daily_conversation",
-  "count": 194,
+  "count": 199,
   "entries": [
     {
       "id": "daily_conversation-0001",
@@ -3682,6 +3682,96 @@
         "感受"
       ],
       "generated_date": "2026-12-11",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1120",
+      "category": "daily_conversation",
+      "category_cn": "日常问候",
+      "trigger": "早上好，今天阳光直接照到床上了，晃得我睁不开眼",
+      "condition": "清晨被阳光叫醒，想跟助手打个招呼",
+      "response": "早上好呀！被阳光叫醒的感觉其实挺幸福的，拉窗帘的时候顺便让眼睛缓缓。今天出门记得涂点防晒，先把水喝上一杯再忙。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "问候",
+        "清晨",
+        "阳光"
+      ],
+      "generated_date": "2026-12-12",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1121",
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "刚路过小区门口，看见有人在遛一只柯基，屁股一扭一扭的",
+      "condition": "偶遇可爱小动物，想分享轻松瞬间",
+      "response": "哈哈柯基那个小短腿配上一扭一扭的屁股，简直是行走的表情包。你有没有忍不住多看两眼？这种小偶遇最能给一天加点糖了。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "闲聊",
+        "宠物",
+        "偶遇"
+      ],
+      "generated_date": "2026-12-12",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1122",
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "我把厨房的瓷砖缝重新擦了一遍，蹲得腿有点麻",
+      "condition": "做完家务分享日常细节",
+      "response": "瓷砖缝擦干净整个厨房都亮一个档次，就是蹲久了腿麻这代价有点实在。起来的时候慢一点，先站直缓两秒再走，别一个踉跄。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "家务",
+        "日常",
+        "厨房"
+      ],
+      "generated_date": "2026-12-12",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1123",
+      "category": "daily_conversation",
+      "category_cn": "日常问候",
+      "trigger": "晚安，今晚我把手机放到客厅充电了，想早点睡",
+      "condition": "睡前告别，表达早睡打算",
+      "response": "晚安！把手机放客厅这个决定挺有行动力的，少了刷手机的诱惑，觉也睡得踏实。祝你今晚一觉到天亮，明天精神满满。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "晚安",
+        "睡眠",
+        "自律"
+      ],
+      "generated_date": "2026-12-12",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1144",
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "路边的梧桐叶被风卷着转了好几圈，我站着看了一会儿",
+      "condition": "分享街头小景",
+      "response": "叶子被风卷着打转的样子特别治愈，像在跳一段没人编排的舞。你愿意为这种小事停下来看，说明今天节奏还挺舒服的。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "闲聊",
+        "街景",
+        "放松"
+      ],
+      "generated_date": "2026-12-12",
       "quality": "qualified",
       "qc_reasons": []
     }

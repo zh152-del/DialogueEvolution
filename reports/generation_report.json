@@ -1,131 +1,131 @@
 {
-  "resource_version": "v0.1.33",
+  "resource_version": "v0.1.34",
   "repo": "zh152-del/DialogueEvolution",
-  "generated_date": "2026-12-11",
+  "generated_date": "2026-12-12",
   "stats": {
-    "total": 25,
-    "qualified": 25,
+    "total": 26,
+    "qualified": 26,
     "to_review": 0,
     "unqualified": 0
   },
-  "qualified_total": 1118,
+  "qualified_total": 1144,
   "scene_distribution": {
-    "daily_conversation": 4,
+    "daily_conversation": 5,
     "emotional_support": 4,
-    "casual_chat": 4,
+    "casual_chat": 5,
     "daily_life": 4,
     "multi_turn": 4,
-    "random_topics": 5
+    "random_topics": 4
   },
   "samples": [
     {
-      "id": "daily_conversation-1095",
+      "id": "daily_conversation-1120",
       "category_cn": "日常问候",
-      "trigger": "早上好，今天也要元气满满呀！",
-      "response": "早呀！今天这声问候听着就很有精神。愿你一路顺顺利利，遇到的小事都刚刚好。"
+      "trigger": "早上好，今天阳光直接照到床上了，晃得我睁不开眼",
+      "response": "早上好呀！被阳光叫醒的感觉其实挺幸福的，拉窗帘的时候顺便让眼睛缓缓。今天出门记得涂点防晒，先把水喝上一杯再忙。"
     },
     {
-      "id": "daily_conversation-1096",
-      "category_cn": "日常问候",
-      "trigger": "中午好，吃饭了吗？",
-      "response": "中午好呀～希望你这会儿已经吃上热乎饭了。要是还没顾上，记得先停下来填填肚子，别让自己饿着。"
+      "id": "daily_conversation-1121",
+      "category_cn": "日常闲聊",
+      "trigger": "刚路过小区门口，看见有人在遛一只柯基，屁股一扭一扭的",
+      "response": "哈哈柯基那个小短腿配上一扭一扭的屁股，简直是行走的表情包。你有没有忍不住多看两眼？这种小偶遇最能给一天加点糖了。"
     },
     {
-      "id": "daily_conversation-1097",
-      "category_cn": "日常问候",
-      "trigger": "晚上好，辛苦一天了。",
-      "response": "晚上好呀。忙了一整天，现在终于可以把节奏放慢一点了。愿你今晚好好休息，明天再轻装上阵。"
+      "id": "daily_conversation-1122",
+      "category_cn": "日常闲聊",
+      "trigger": "我把厨房的瓷砖缝重新擦了一遍，蹲得腿有点麻",
+      "response": "瓷砖缝擦干净整个厨房都亮一个档次，就是蹲久了腿麻这代价有点实在。起来的时候慢一点，先站直缓两秒再走，别一个踉跄。"
     },
     {
-      "id": "emotional_support-1098",
+      "id": "daily_conversation-1123",
+      "category_cn": "日常问候",
+      "trigger": "晚安，今晚我把手机放到客厅充电了，想早点睡",
+      "response": "晚安！把手机放客厅这个决定挺有行动力的，少了刷手机的诱惑，觉也睡得踏实。祝你今晚一觉到天亮，明天精神满满。"
+    },
+    {
+      "id": "emotional_support-1124",
       "category_cn": "情绪表达",
-      "trigger": "我最近总觉得心里有点乱。",
-      "response": "听起来你心里像打了结一样，有点理不清。没关系，我们先不急着把每件事都想明白，你愿意说说最让你在意的那部分吗？"
+      "trigger": "刚被朋友说了句重话，我笑着应付过去了，心里其实挺难受",
+      "response": "当着面还得笑着应付，那种把难受咽下去的感觉最磨人。你不用替对方找理由，也不必逼自己大度。愿意的话跟我说说他那句话，咱们一起把它放下来。"
     },
     {
-      "id": "emotional_support-1099",
+      "id": "emotional_support-1125",
       "category_cn": "安慰与倾听",
-      "trigger": "我今天被批评了，有点不服气。",
-      "response": "被批评的感觉确实不好受，尤其当你心里觉得自己并不是那样时。先别急着否定自己，我在这儿听你说，慢慢讲。"
+      "trigger": "我不想把负能量传给别人，只能自己憋着",
+      "response": "你愿意跟我说，就已经不是打扰了。这里不用你挑好看的话讲，也不用担心影响谁。"
     },
     {
-      "id": "emotional_support-1100",
+      "id": "emotional_support-1126",
+      "category_cn": "情绪表达",
+      "trigger": "又到月底，工资刚到账就被各种账单分完了，有点无力",
+      "response": "工资一到账就先被账单瓜分，那种白忙一场的感觉确实让人泄气。先别急着自责，把固定支出和弹性支出分开列一列，心里会清楚很多。日子是一步步过的，别把整月的重量压在今天。"
+    },
+    {
+      "id": "emotional_support-1127",
       "category_cn": "安慰与倾听",
-      "trigger": "好像什么都没做，却已经很累了。",
-      "response": "有时候累的不是身体，而是一直绷着的那根弦。你不用每时每刻都证明自己在努力，现在允许自己歇一小会儿吧。"
+      "trigger": "心里那根弦绷了一整天，现在松下来反而更难受",
+      "response": "绷久了突然松下来，身体和情绪会一起往下掉，这很常见，不是你矫情。先给自己弄点温热的吃的，别急着复盘今天。要是这种松下来就难受的情况老出现，可以找专业的人聊聊。"
     },
     {
-      "id": "casual_chat-1101",
+      "id": "casual_chat-1128",
       "category_cn": "开心与分享",
-      "trigger": "刚才看到路边一只小狗在追自己的尾巴。",
-      "response": "哈哈哈这个画面也太可爱了吧！它追到自己的尾巴时有没有一脸懵？听起来今天有个很治愈的小插曲呢。"
+      "trigger": "我养的捕蝇草今天终于夹住了一只小飞虫",
+      "response": "哇，捕蝇草合拢那一下是不是特别有成就感？等了这么久终于开张，感觉像看自家选手拿了第一。记得别老去逗它，让它自己抓才长得壮。"
     },
     {
-      "id": "casual_chat-1102",
+      "id": "casual_chat-1129",
       "category_cn": "无聊与消遣",
-      "trigger": "好无聊啊，给我讲个冷笑话吧。",
-      "response": "来一个：为什么书总是很伤心？因为它有很多“页”（咽）说不出的心事。希望你被冷到笑一下。"
+      "trigger": "无聊到开始给家里每盆植物取名字了",
+      "response": "给植物取名字这事儿一旦开始就停不下来吧？取了个名字，感觉它都归你管了。要不要给我讲讲你最得意的那一个，我猜名字肯定有点来头。"
     },
     {
-      "id": "casual_chat-1103",
+      "id": "casual_chat-1130",
       "category_cn": "兴趣爱好",
-      "trigger": "我最近迷上了拍云。",
-      "response": "哇，拍云是个很温柔的爱好呢。不同时间的云颜色完全不一样，你一般喜欢清晨的还是傍晚的？"
+      "trigger": "我最近迷上了用手机拍夜晚的霓虹灯，带点光晕特别好看",
+      "response": "夜景带光晕那种朦胧感特别出片，手机拍这个关键是把曝光压低一点，光就不会糊成一片。"
     },
     {
-      "id": "daily_life-1104",
-      "category_cn": "生活琐事",
-      "trigger": "我把钥匙忘在屋里了。",
-      "response": "哎呀，这下进不去了。先别慌，想想有没有备用钥匙或者能帮忙的家人朋友；如果暂时都没有，找物业或开锁师傅也是稳妥办法。"
-    },
-    {
-      "id": "daily_life-1105",
-      "category_cn": "生活琐事",
-      "trigger": "衣服怎么晒了一天还没干。",
-      "response": "可能是今天湿度有点高，或者衣服叠得太密了。把它们摊开一点、通通风，会干得快些；急穿的话可以用烘干机低温处理。"
-    },
-    {
-      "id": "daily_life-1106",
-      "category_cn": "身体不舒服",
-      "trigger": "我头有点晕，站不太稳。",
-      "response": "听起来现在不太舒服，先别硬撑。找个安全的地方坐下或躺下，喝点温水，休息一会儿；如果头晕持续或加重，记得尽快联系医生。"
+      "id": "casual_chat-1131",
+      "category_cn": "开心与分享",
+      "trigger": "我烤的饼干这次没糊，边缘还是金黄的",
+      "response": "边缘金黄就说明火候刚好，这可是烘焙进阶的一大步！第一炉没糊的人不多，你这手艺可以开始挑战花样造型了。先别急着炫，等彻底凉了再掰开看组织。"
     }
   ],
   "github": {
     "repo": "zh152-del/DialogueEvolution",
     "dir": "DialogueEvolution",
-    "verified": true,
-    "commit": "f5292b5e35f4cad70ce53ddf49c9d04fa0da41f0",
+    "verified": false,
+    "commit": null,
     "files": [
       {
         "path": "dialogues/daily_conversation.json",
-        "count": 194,
-        "sha256": "6ab7da680b21407d9246b8309f90a323faa56751d4c161bc18ee77761f10458d"
+        "count": 199,
+        "sha256": "2ec5666f5b7c307d1a35f7768f9d07d83ab72bb53b9afcd7b6dc7f883a47054f"
       },
       {
         "path": "dialogues/emotional_support.json",
-        "count": 174,
-        "sha256": "f96d359f425886d6ce9f4a06a733a1d7c10cf5197a62ec099179ea60022de41b"
+        "count": 178,
+        "sha256": "6f2dcb626e53940270d577be3744cdfefa7b00e495e19f7bc58a4fdc880a0e4c"
       },
       {
         "path": "dialogues/casual_chat.json",
-        "count": 194,
-        "sha256": "15dca4c6eebd010a069aa46636832b40211cd6ba0efb0df1f34ee8d47ef164dc"
+        "count": 199,
+        "sha256": "7c556c97b1ce71bd90c1ba3473a0786e515ffaf56b443dcf3ee6bcabc2fe2a33"
       },
       {
         "path": "dialogues/daily_life.json",
-        "count": 192,
-        "sha256": "7b5ddbc0cd89d69d5db60b056cacf9663baa7bbd2fc793e1d18f0c48e41d49a4"
+        "count": 196,
+        "sha256": "a4a5780b6c469ea73c9453c751d165717dbdf949249692f40f21f6024a5de52f"
       },
       {
         "path": "dialogues/multi_turn.json",
-        "count": 172,
-        "sha256": "92598082891da19bcb9d227adec909b99599f7e7eaff14eaebfbc3cd7e322c79"
+        "count": 176,
+        "sha256": "67752fe9ee0a431a30d31298c53f7ae7dbe6e3ffa41c55cbf686762a751ea620"
       },
       {
         "path": "dialogues/random_topics.json",
-        "count": 192,
-        "sha256": "680dbc2eba1dbde453d05855d1971e96d264dc88af58aa385a2442aea71fc79b"
+        "count": 196,
+        "sha256": "1072a3f9b14e5cafaa242468c10a666dcf1add9a6fd110efb991921bde27a9a0"
       }
     ]
   },
