@@ -129,5 +129,7 @@
       }
     ]
   },
-  "issues": []
+  "issues": [
+    "邮件推送失败：smtp.163.com SMTP AUTH 登录返回 550 User has no permission（465 SSL / 25 STARTTLS / 587 均失败），sendmail 未执行，邮件未送达 18677684490@163.com。原因：邮箱客户端授权未开通或授权码无效（非网络问题）。"
+  ]
 }
