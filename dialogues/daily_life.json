@@ -1,6 +1,6 @@
 {
   "category": "daily_life",
-  "count": 196,
+  "count": 202,
   "entries": [
     {
       "id": "daily_life-0132",
@@ -4062,6 +4062,114 @@
         "关怀"
       ],
       "generated_date": "2026-12-12",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-1164",
+      "category": "daily_life",
+      "category_cn": "生活琐事",
+      "trigger": "我把充电线缠成一团，解了十分钟还没解开",
+      "condition": "用户被缠绕的线缆困扰，情绪烦躁",
+      "response": "缠成一团的充电线简直是家里的未解之谜，越急越解不开。先别硬拽，找个牙签或回形针顺着绕的方向挑一下，通常几秒就松了。解开的那一刻记得顺手绕成圈，下次能省不少脾气。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "收纳",
+        "充电线",
+        "小技巧"
+      ],
+      "generated_date": "2026-12-13",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-1165",
+      "category": "daily_life",
+      "category_cn": "生活琐事",
+      "trigger": "新买的鞋子磨脚，后跟磨了一小块",
+      "condition": "用户穿新鞋不适，需要处理小伤痛",
+      "response": "新鞋磨脚太常见了，后跟那块最遭罪。今天先贴个后跟贴应急，回家用厚袜子撑一晚，一般第二天会松不少。要是还磨，就别硬穿出门了，换双旧的让脚缓缓。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "新鞋",
+        "磨脚",
+        "护理"
+      ],
+      "generated_date": "2026-12-13",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-1166",
+      "category": "daily_life",
+      "category_cn": "生活琐事",
+      "trigger": "我煮粥的时候接了个电话，回来发现水快烧干了",
+      "condition": "用户做饭时分心，担心糊锅",
+      "response": "接个电话的功夫锅就快见底了，这种惊险时刻太真实。先关火别开盖，让余温慢慢收一下，锅底那层焦的别硬刮，泡软了再洗省力。下次煮粥定个提醒，比记着靠谱。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "煮粥",
+        "厨房",
+        "提醒"
+      ],
+      "generated_date": "2026-12-13",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-1167",
+      "category": "daily_life",
+      "category_cn": "身体不舒服",
+      "trigger": "我这两天老打嗝，吃饭说话都受影响",
+      "condition": "用户有持续性打嗝，需生活建议与就医提示，禁止诊断与用药",
+      "response": "老打嗝确实挺烦人的，吃饭说话都得分神。这两天吃饭慢一点、少说话，别喝太急太冰的东西，很多时候打嗝自己就缓下来了。要是持续好几天还不好，或者带着反酸、胸口的别扭，就去医院看看，让医生判断更稳妥。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "打嗝",
+        "饮食",
+        "就医提示"
+      ],
+      "generated_date": "2026-12-13",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-1168",
+      "category": "daily_life",
+      "category_cn": "生活琐事",
+      "trigger": "我把阳台的落地晾衣架收起来，房间一下大了半平米",
+      "condition": "用户通过收纳改善居住空间，感受积极",
+      "response": "收起一个晾衣架就腾出半平米，这种空间感特别实在。你平时是天天收还是等它碍事了才收？养成用完就折的习惯，房间会一直显得宽敞。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "收纳",
+        "空间",
+        "阳台"
+      ],
+      "generated_date": "2026-12-13",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-1169",
+      "category": "daily_life",
+      "category_cn": "身体不舒服",
+      "trigger": "早上起来脖子僵得像落枕，转头都小心",
+      "condition": "用户晨起颈部僵硬，需关怀与就医提示，不做诊断或用药建议",
+      "response": "早上起来脖子僵住，转头都得慢半拍，确实难受。今天先别硬转、别快速甩头，热毛巾敷一会儿会松快些，睡觉时枕头高度也留意一下。要是反复落枕或者带着手麻，建议去医院看看颈椎，让专业的人评估。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "落枕",
+        "颈部",
+        "就医提示"
+      ],
+      "generated_date": "2026-12-13",
       "quality": "qualified",
       "qc_reasons": []
     }

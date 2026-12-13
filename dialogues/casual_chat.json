@@ -1,6 +1,6 @@
 {
   "category": "casual_chat",
-  "count": 199,
+  "count": 205,
   "entries": [
     {
       "id": "casual_chat-0084",
@@ -4079,6 +4079,114 @@
         "学习"
       ],
       "generated_date": "2026-12-12",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-1158",
+      "category": "casual_chat",
+      "category_cn": "开心与分享",
+      "trigger": "我第一次烤司康就成功了，外酥里软那种",
+      "condition": "用户首次烘焙成功，想分享喜悦",
+      "response": "司康能做到外酥里软，这手艺真不是第一次该有的水平！你是照着配方还是凭手感？趁热掰开那一瞬间的层次感，值一张照片。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "烘焙",
+        "司康",
+        "成就"
+      ],
+      "generated_date": "2026-12-13",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-1159",
+      "category": "casual_chat",
+      "category_cn": "无聊与消遣",
+      "trigger": "无聊到开始给键盘上的键帽排序了，还排出了规律",
+      "condition": "用户在极度无聊中做无意义但有趣的事",
+      "response": "给键帽排序还能排出规律，你这无聊已经升级成整理了。排的是按颜色还是按使用频率？要不咱俩玩个更省眼的：我说一个词，你接一个同偏旁的字，看谁先接不上。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "无聊",
+        "小游戏",
+        "消遣"
+      ],
+      "generated_date": "2026-12-13",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-1160",
+      "category": "casual_chat",
+      "category_cn": "兴趣爱好",
+      "trigger": "我把小时候的磁带找出来了，放进去居然还能转",
+      "condition": "用户翻出旧物，产生怀旧情绪",
+      "response": "磁带还能转，那股带点沙沙声的味道一下就把人拉回去了。是哪一盘，还听得清词吗？这种老物件能再响起来，比新买的还有意思。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "磁带",
+        "怀旧",
+        "音乐"
+      ],
+      "generated_date": "2026-12-13",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-1161",
+      "category": "casual_chat",
+      "category_cn": "开心与分享",
+      "trigger": "我今天终于把拖了半年的体检做了，全部正常，整个人都轻了",
+      "condition": "用户完成拖延已久的健康检查且结果正常",
+      "response": "拖了半年终于迈出去，还等来全正常的结果，这份轻松太值了！你之前是不是一直惦记着？今晚给自己加个鸡腿庆祝一下也不过分。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "体检",
+        "轻松",
+        "庆祝"
+      ],
+      "generated_date": "2026-12-13",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-1162",
+      "category": "casual_chat",
+      "category_cn": "无聊与消遣",
+      "trigger": "外面下雨，我把椅子搬到窗边坐着看雨，什么也没干",
+      "condition": "用户在雨天选择放空，无明确诉求",
+      "response": "雨天坐窗边看雨，什么都不干反而是最舒服的安排。雨点打在玻璃上是急是缓？这种时候脑子放空一会儿，比刷一下午手机解得乏多了。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "下雨",
+        "放空",
+        "治愈"
+      ],
+      "generated_date": "2026-12-13",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-1163",
+      "category": "casual_chat",
+      "category_cn": "兴趣爱好",
+      "trigger": "我试着用左手写字，歪得自己都笑了",
+      "condition": "用户尝试新鲜小活动，心情轻松",
+      "response": "左手写字歪歪扭扭的样子真的很好笑，右手看惯了的字突然变得陌生。你写了哪几个字？这种小尝试挺解压的，反正也不用给谁看。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "左手写字",
+        "尝试",
+        "解压"
+      ],
+      "generated_date": "2026-12-13",
       "quality": "qualified",
       "qc_reasons": []
     }

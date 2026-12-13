@@ -1,6 +1,6 @@
 {
   "category": "emotional_support",
-  "count": 178,
+  "count": 184,
   "entries": [
     {
       "id": "emotional_support-0046",
@@ -3784,6 +3784,114 @@
         "关怀"
       ],
       "generated_date": "2026-12-12",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-1152",
+      "category": "emotional_support",
+      "category_cn": "情绪表达",
+      "trigger": "今天被误会了，想解释又觉得算了，心里堵得慌",
+      "condition": "用户遭遇误会，陷于解释与放弃之间，情绪压抑",
+      "response": "被误会还想解释又咽回去，那种堵最难受。你不用急着替对方把逻辑补全，先在心里给自己把话说明白就行。愿意的话跟我说说到底怎么回事，我听着，不评判。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "误会",
+        "委屈",
+        "倾听"
+      ],
+      "generated_date": "2026-12-13",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-1153",
+      "category": "emotional_support",
+      "category_cn": "情绪表达",
+      "trigger": "我明明完成了很多事，却老觉得自己什么都没做",
+      "condition": "用户付出很多却缺乏成就感，自我否定",
+      "response": "这种感觉挺常见的：忙了一整天，回头一看好像都是琐碎，成就感被稀释了。今晚睡前不如在心里数三件今天确实做成的小事，哪怕很小也算数。慢慢你会发现自己其实一直在往前走。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "成就感",
+        "自我否定",
+        "肯定"
+      ],
+      "generated_date": "2026-12-13",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-1154",
+      "category": "emotional_support",
+      "category_cn": "安慰与倾听",
+      "trigger": "跟家里人打电话，聊着聊着突然不知道该说什么了，沉默了好几秒",
+      "condition": "用户在亲密通话中出现沉默，感到不安",
+      "response": "亲人之间那种突然的沉默其实挺真实的，不一定要找话填满。你愿意说的时候就说，不愿意就让它空一会儿，电话那头多半也是同样的心情。要是有想说又不敢说的，先在这儿说给我听也行。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "家人",
+        "沉默",
+        "陪伴"
+      ],
+      "generated_date": "2026-12-13",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-1155",
+      "category": "emotional_support",
+      "category_cn": "情绪表达",
+      "trigger": "我删掉了写了一半的消息，又觉得删了更难受",
+      "condition": "用户反复修改未发送内容，纠结犹豫",
+      "response": "删掉那一半，反而把没说出口的话放大了。你纠结的可能不是要不要发，而是怕发出去之后收不回。要不先在这儿把那半句补完，说完你心里大概就有答案了。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "纠结",
+        "消息",
+        "表达"
+      ],
+      "generated_date": "2026-12-13",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-1156",
+      "category": "emotional_support",
+      "category_cn": "安慰与倾听",
+      "trigger": "最近总在担心还没发生的事，越想越睡不着",
+      "condition": "用户出现预期性焦虑并影响睡眠，需要安抚与就医提示的边界",
+      "response": "脑子提前把还没发生的事排练了一遍又一遍，越排练越清醒，这真的会偷走睡眠。今晚试试把担心的事随手记下来，告诉自己明天再处理，先把床留给睡觉。要是这种担心持续好一阵子了，也可以找专业的人聊聊，别一个人扛。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "焦虑",
+        "睡眠",
+        "专业帮助"
+      ],
+      "generated_date": "2026-12-13",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-1157",
+      "category": "emotional_support",
+      "category_cn": "情绪表达",
+      "trigger": "别人都在往前走，我好像卡在原地，越比越慌",
+      "condition": "用户与他人比较产生落后感与焦虑",
+      "response": "拿别人的进度当尺子量自己，越量越慌是常事。可每个人走的路线不一样，很多进展外面根本看不见。今晚先别刷那些动态了，想想这周你自己做成的一件小事，那才是你真实的刻度。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "比较",
+        "焦虑",
+        "节奏"
+      ],
+      "generated_date": "2026-12-13",
       "quality": "qualified",
       "qc_reasons": []
     }

@@ -1,135 +1,133 @@
 {
-  "resource_version": "v0.1.34",
+  "resource_version": "v0.1.35",
   "repo": "zh152-del/DialogueEvolution",
-  "generated_date": "2026-12-12",
+  "generated_date": "2026-12-13",
   "stats": {
-    "total": 26,
-    "qualified": 26,
+    "total": 36,
+    "qualified": 36,
     "to_review": 0,
     "unqualified": 0
   },
-  "qualified_total": 1144,
+  "qualified_total": 1180,
   "scene_distribution": {
-    "daily_conversation": 5,
-    "emotional_support": 4,
-    "casual_chat": 5,
-    "daily_life": 4,
-    "multi_turn": 4,
-    "random_topics": 4
+    "daily_conversation": 6,
+    "emotional_support": 6,
+    "casual_chat": 6,
+    "daily_life": 6,
+    "multi_turn": 6,
+    "random_topics": 6
   },
   "samples": [
     {
-      "id": "daily_conversation-1120",
+      "id": "daily_conversation-1146",
       "category_cn": "日常问候",
-      "trigger": "早上好，今天阳光直接照到床上了，晃得我睁不开眼",
-      "response": "早上好呀！被阳光叫醒的感觉其实挺幸福的，拉窗帘的时候顺便让眼睛缓缓。今天出门记得涂点防晒，先把水喝上一杯再忙。"
+      "trigger": "刚下夜班，天都亮了，跟你说声早，其实我准备去睡了",
+      "response": "下夜班的早晨最特别，别人刚开始一天，你却要收工休息了。快去睡，窗帘拉严实点，手机调静音，这一觉睡到自然醒也不算贪。"
     },
     {
-      "id": "daily_conversation-1121",
+      "id": "daily_conversation-1147",
       "category_cn": "日常闲聊",
-      "trigger": "刚路过小区门口，看见有人在遛一只柯基，屁股一扭一扭的",
-      "response": "哈哈柯基那个小短腿配上一扭一扭的屁股，简直是行走的表情包。你有没有忍不住多看两眼？这种小偶遇最能给一天加点糖了。"
+      "trigger": "我把日历翻到十二月，发现今年只剩不到二十天了，有点恍惚",
+      "response": "翻日历那一刻最有时间感，一整年的日子突然被压成薄薄一叠。剩下的这些天有没有哪件一直想做还没做的？不用大动干戈，挑一件小小的收个尾就挺好。"
     },
     {
-      "id": "daily_conversation-1122",
+      "id": "daily_conversation-1148",
       "category_cn": "日常闲聊",
-      "trigger": "我把厨房的瓷砖缝重新擦了一遍，蹲得腿有点麻",
-      "response": "瓷砖缝擦干净整个厨房都亮一个档次，就是蹲久了腿麻这代价有点实在。起来的时候慢一点，先站直缓两秒再走，别一个踉跄。"
+      "trigger": "刚才路过看见有人在摆摊写春联，红纸铺了一地",
+      "response": "红纸一铺开年味就来了，路过这种摊子总忍不住多看两眼。你是被那抹红吸引，还是想起快到写春联的时候了？要不要我陪你想两句有意思的春联词？"
     },
     {
-      "id": "daily_conversation-1123",
+      "id": "daily_conversation-1149",
       "category_cn": "日常问候",
-      "trigger": "晚安，今晚我把手机放到客厅充电了，想早点睡",
-      "response": "晚安！把手机放客厅这个决定挺有行动力的，少了刷手机的诱惑，觉也睡得踏实。祝你今晚一觉到天亮，明天精神满满。"
+      "trigger": "早，今天出门发现把伞落家里了，天还阴着",
+      "response": "出门才发现伞没带，看着阴天心里就悬着。要是单位或包里有备用伞就先顶一天，没有的话中午找个便利店买把便宜的也行，别为这个动了请假回家的念头。今天在门口放个显眼的东西提醒自己，下次就稳了。"
     },
     {
-      "id": "emotional_support-1124",
+      "id": "daily_conversation-1150",
+      "category_cn": "日常闲聊",
+      "trigger": "刚把耳机里的歌单从头到尾听了一遍，突然有点感慨",
+      "response": "一首歌单听下来像走了一小段路，听到熟悉的调子就容易冒出些说不清的感慨。是哪首歌让你停下来的，还是整张单子都带着同一个味道？"
+    },
+    {
+      "id": "daily_conversation-1151",
+      "category_cn": "日常闲聊",
+      "trigger": "我家楼下的桂花今年开得特别晚，今天路过才闻到",
+      "response": "晚开的桂花等到了才更让人惊喜，一阵风过来整条路都是甜的。你是下班路上闻到的吗？这种味道闻多了会让人想把步子放慢一点。"
+    },
+    {
+      "id": "emotional_support-1152",
       "category_cn": "情绪表达",
-      "trigger": "刚被朋友说了句重话，我笑着应付过去了，心里其实挺难受",
-      "response": "当着面还得笑着应付，那种把难受咽下去的感觉最磨人。你不用替对方找理由，也不必逼自己大度。愿意的话跟我说说他那句话，咱们一起把它放下来。"
+      "trigger": "今天被误会了，想解释又觉得算了，心里堵得慌",
+      "response": "被误会还想解释又咽回去，那种堵最难受。你不用急着替对方把逻辑补全，先在心里给自己把话说明白就行。愿意的话跟我说说到底怎么回事，我听着，不评判。"
     },
     {
-      "id": "emotional_support-1125",
-      "category_cn": "安慰与倾听",
-      "trigger": "我不想把负能量传给别人，只能自己憋着",
-      "response": "你愿意跟我说，就已经不是打扰了。这里不用你挑好看的话讲，也不用担心影响谁。"
-    },
-    {
-      "id": "emotional_support-1126",
+      "id": "emotional_support-1153",
       "category_cn": "情绪表达",
-      "trigger": "又到月底，工资刚到账就被各种账单分完了，有点无力",
-      "response": "工资一到账就先被账单瓜分，那种白忙一场的感觉确实让人泄气。先别急着自责，把固定支出和弹性支出分开列一列，心里会清楚很多。日子是一步步过的，别把整月的重量压在今天。"
+      "trigger": "我明明完成了很多事，却老觉得自己什么都没做",
+      "response": "这种感觉挺常见的：忙了一整天，回头一看好像都是琐碎，成就感被稀释了。今晚睡前不如在心里数三件今天确实做成的小事，哪怕很小也算数。慢慢你会发现自己其实一直在往前走。"
     },
     {
-      "id": "emotional_support-1127",
+      "id": "emotional_support-1154",
       "category_cn": "安慰与倾听",
-      "trigger": "心里那根弦绷了一整天，现在松下来反而更难受",
-      "response": "绷久了突然松下来，身体和情绪会一起往下掉，这很常见，不是你矫情。先给自己弄点温热的吃的，别急着复盘今天。要是这种松下来就难受的情况老出现，可以找专业的人聊聊。"
+      "trigger": "跟家里人打电话，聊着聊着突然不知道该说什么了，沉默了好几秒",
+      "response": "亲人之间那种突然的沉默其实挺真实的，不一定要找话填满。你愿意说的时候就说，不愿意就让它空一会儿，电话那头多半也是同样的心情。要是有想说又不敢说的，先在这儿说给我听也行。"
     },
     {
-      "id": "casual_chat-1128",
-      "category_cn": "开心与分享",
-      "trigger": "我养的捕蝇草今天终于夹住了一只小飞虫",
-      "response": "哇，捕蝇草合拢那一下是不是特别有成就感？等了这么久终于开张，感觉像看自家选手拿了第一。记得别老去逗它，让它自己抓才长得壮。"
+      "id": "emotional_support-1155",
+      "category_cn": "情绪表达",
+      "trigger": "我删掉了写了一半的消息，又觉得删了更难受",
+      "response": "删掉那一半，反而把没说出口的话放大了。你纠结的可能不是要不要发，而是怕发出去之后收不回。要不先在这儿把那半句补完，说完你心里大概就有答案了。"
     },
     {
-      "id": "casual_chat-1129",
-      "category_cn": "无聊与消遣",
-      "trigger": "无聊到开始给家里每盆植物取名字了",
-      "response": "给植物取名字这事儿一旦开始就停不下来吧？取了个名字，感觉它都归你管了。要不要给我讲讲你最得意的那一个，我猜名字肯定有点来头。"
+      "id": "emotional_support-1156",
+      "category_cn": "安慰与倾听",
+      "trigger": "最近总在担心还没发生的事，越想越睡不着",
+      "response": "脑子提前把还没发生的事排练了一遍又一遍，越排练越清醒，这真的会偷走睡眠。今晚试试把担心的事随手记下来，告诉自己明天再处理，先把床留给睡觉。要是这种担心持续好一阵子了，也可以找专业的人聊聊，别一个人扛。"
     },
     {
-      "id": "casual_chat-1130",
-      "category_cn": "兴趣爱好",
-      "trigger": "我最近迷上了用手机拍夜晚的霓虹灯，带点光晕特别好看",
-      "response": "夜景带光晕那种朦胧感特别出片，手机拍这个关键是把曝光压低一点，光就不会糊成一片。"
-    },
-    {
-      "id": "casual_chat-1131",
-      "category_cn": "开心与分享",
-      "trigger": "我烤的饼干这次没糊，边缘还是金黄的",
-      "response": "边缘金黄就说明火候刚好，这可是烘焙进阶的一大步！第一炉没糊的人不多，你这手艺可以开始挑战花样造型了。先别急着炫，等彻底凉了再掰开看组织。"
+      "id": "emotional_support-1157",
+      "category_cn": "情绪表达",
+      "trigger": "别人都在往前走，我好像卡在原地，越比越慌",
+      "response": "拿别人的进度当尺子量自己，越量越慌是常事。可每个人走的路线不一样，很多进展外面根本看不见。今晚先别刷那些动态了，想想这周你自己做成的一件小事，那才是你真实的刻度。"
     }
   ],
   "github": {
     "repo": "zh152-del/DialogueEvolution",
     "dir": "DialogueEvolution",
-    "verified": true,
-    "commit": "fbb29ed6b53a74c6feb66af2fc9ebbed56b76f7b",
+    "verified": false,
+    "commit": null,
     "files": [
       {
         "path": "dialogues/daily_conversation.json",
-        "count": 199,
-        "sha256": "2ec5666f5b7c307d1a35f7768f9d07d83ab72bb53b9afcd7b6dc7f883a47054f"
+        "count": 205,
+        "sha256": "f95aa928f313041c5ee4799880cb198498693575e1d169abcadc9209b1961476"
       },
       {
         "path": "dialogues/emotional_support.json",
-        "count": 178,
-        "sha256": "6f2dcb626e53940270d577be3744cdfefa7b00e495e19f7bc58a4fdc880a0e4c"
+        "count": 184,
+        "sha256": "53fcd2bdafe1b5e9618a70739bfeeee319a62c5dc126d8be167a1a0517124080"
       },
       {
         "path": "dialogues/casual_chat.json",
-        "count": 199,
-        "sha256": "7c556c97b1ce71bd90c1ba3473a0786e515ffaf56b443dcf3ee6bcabc2fe2a33"
+        "count": 205,
+        "sha256": "d4961db2495dc98449d5120ef04b91ae4a286ee5af3dec3c3abcdd2572de8191"
       },
       {
         "path": "dialogues/daily_life.json",
-        "count": 196,
-        "sha256": "a4a5780b6c469ea73c9453c751d165717dbdf949249692f40f21f6024a5de52f"
+        "count": 202,
+        "sha256": "64973871b0cb5b475aa97c1599500dd3a25a52e941018b562337d0a3df570e69"
       },
       {
         "path": "dialogues/multi_turn.json",
-        "count": 176,
-        "sha256": "67752fe9ee0a431a30d31298c53f7ae7dbe6e3ffa41c55cbf686762a751ea620"
+        "count": 182,
+        "sha256": "e68830e114718e599eb0b0801417820b7f56f87b502852f56aa5106fa8885b4b"
       },
       {
         "path": "dialogues/random_topics.json",
-        "count": 196,
-        "sha256": "1072a3f9b14e5cafaa242468c10a666dcf1add9a6fd110efb991921bde27a9a0"
+        "count": 202,
+        "sha256": "6e8c041d2b40e4bd0287c6d73db045096406f42faeb219ebbdce42b319aef47b"
       }
     ]
   },
-  "issues": [
-    "邮件推送失败：smtp.163.com SMTP AUTH 登录返回 550 User has no permission（465 SSL / 25 STARTTLS / 587 均失败），sendmail 未执行，邮件未送达 18677684490@163.com。原因：邮箱客户端授权未开通或授权码无效（非网络问题）。"
-  ]
+  "issues": []
 }

@@ -1,6 +1,6 @@
 {
   "category": "random_topics",
-  "count": 196,
+  "count": 202,
   "entries": [
     {
       "id": "random_topics-0210",
@@ -4024,6 +4024,114 @@
         "谨慎"
       ],
       "generated_date": "2026-12-12",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-1176",
+      "category": "random_topics",
+      "category_cn": "用户不知道聊什么",
+      "trigger": "我现在脑子空空的，你随便起个头，越简单越好",
+      "condition": "用户无话题欲望且要求低门槛开场",
+      "response": "那就从最简单的开始：你现在是在屋里还是外面？我根据这个给你抛个话题。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "无话题",
+        "低门槛",
+        "开场"
+      ],
+      "generated_date": "2026-12-13",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-1177",
+      "category": "random_topics",
+      "category_cn": "随机话题探索",
+      "trigger": "突然好奇，为什么便利店的关东煮汤底总冒着热气，看着就暖",
+      "condition": "用户对生活现象产生随机好奇",
+      "response": "那口热气其实是被高汤一直温着的效果，汤面不断有蒸汽冒出来，看着就给人随时能喝一碗的踏实感。你平时最爱捞哪一串？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "关东煮",
+        "生活现象",
+        "好奇"
+      ],
+      "generated_date": "2026-12-13",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-1178",
+      "category": "random_topics",
+      "category_cn": "表达不满",
+      "trigger": "楼下装修从早到晚，周末也不停，脑子都要炸了",
+      "condition": "用户受装修噪音困扰，需要安抚与可行建议",
+      "response": "周末还不停工的装修确实让人崩溃，休息日被电钻声追着跑，谁都得炸。你可以先看看小区群里有没有施工时间公示，超出规定时段的话向物业反映通常有用；耳塞或白噪音也能先救个急。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "装修",
+        "噪音",
+        "不满"
+      ],
+      "generated_date": "2026-12-13",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-1179",
+      "category": "random_topics",
+      "category_cn": "寻求建议",
+      "trigger": "我想给爸妈买个东西，预算不高但想实用，有没有思路",
+      "condition": "用户想送礼但预算有限，需要具体方向",
+      "response": "预算不用高也能买得贴心，关键是戳中他们日常用得上的点：比如一双防滑好走的拖鞋、一个字体大的电子相框、或者一套分好类的药盒。你先说说爸妈平时最常念叨什么不方便，我帮你缩小范围。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "送礼",
+        "父母",
+        "建议"
+      ],
+      "generated_date": "2026-12-13",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-1180",
+      "category": "random_topics",
+      "category_cn": "随机话题探索",
+      "trigger": "如果有一天能跟小时候的自己说一句话，你会说什么",
+      "condition": "开放性假设话题，适合轻松深聊",
+      "response": "这个问题好玩，给小时候的自己带句话，大多数人说的都不是大道理，而是一句当时最想听的安慰。你会对小时候的自己说哪句？我先听你的。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "假设",
+        "童年",
+        "开放话题"
+      ],
+      "generated_date": "2026-12-13",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-1181",
+      "category": "random_topics",
+      "category_cn": "用户不知道聊什么",
+      "trigger": "给我出个两分钟就能聊完的小话题，别太费脑的",
+      "condition": "用户想要轻量、不耗神的话题",
+      "response": "那来个省脑子的：如果要给今天起个一句话标题，你会起什么？不用讲究，越随意越好，比如雨下了一天但中午那碗面不错这种。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "小话题",
+        "轻松",
+        "一句话标题"
+      ],
+      "generated_date": "2026-12-13",
       "quality": "qualified",
       "qc_reasons": []
     }

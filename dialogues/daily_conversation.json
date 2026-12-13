@@ -1,6 +1,6 @@
 {
   "category": "daily_conversation",
-  "count": 199,
+  "count": 205,
   "entries": [
     {
       "id": "daily_conversation-0001",
@@ -3772,6 +3772,114 @@
         "放松"
       ],
       "generated_date": "2026-12-12",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1146",
+      "category": "daily_conversation",
+      "category_cn": "日常问候",
+      "trigger": "刚下夜班，天都亮了，跟你说声早，其实我准备去睡了",
+      "condition": "用户刚结束通宵工作，作息与他人相反，需要被理解而非被劝起床",
+      "response": "下夜班的早晨最特别，别人刚开始一天，你却要收工休息了。快去睡，窗帘拉严实点，手机调静音，这一觉睡到自然醒也不算贪。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "夜班",
+        "作息",
+        "问候"
+      ],
+      "generated_date": "2026-12-13",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1147",
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "我把日历翻到十二月，发现今年只剩不到二十天了，有点恍惚",
+      "condition": "用户在年末产生时间流逝的感慨",
+      "response": "翻日历那一刻最有时间感，一整年的日子突然被压成薄薄一叠。剩下的这些天有没有哪件一直想做还没做的？不用大动干戈，挑一件小小的收个尾就挺好。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "时间感",
+        "年末",
+        "闲聊"
+      ],
+      "generated_date": "2026-12-13",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1148",
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "刚才路过看见有人在摆摊写春联，红纸铺了一地",
+      "condition": "用户被节庆氛围吸引，想分享街景",
+      "response": "红纸一铺开年味就来了，路过这种摊子总忍不住多看两眼。你是被那抹红吸引，还是想起快到写春联的时候了？要不要我陪你想两句有意思的春联词？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "春联",
+        "街景",
+        "节庆"
+      ],
+      "generated_date": "2026-12-13",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1149",
+      "category": "daily_conversation",
+      "category_cn": "日常问候",
+      "trigger": "早，今天出门发现把伞落家里了，天还阴着",
+      "condition": "用户早晨发现忘带物品且天气不佳，情绪略烦",
+      "response": "出门才发现伞没带，看着阴天心里就悬着。要是单位或包里有备用伞就先顶一天，没有的话中午找个便利店买把便宜的也行，别为这个动了请假回家的念头。今天在门口放个显眼的东西提醒自己，下次就稳了。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "早晨",
+        "忘带伞",
+        "提醒"
+      ],
+      "generated_date": "2026-12-13",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1150",
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "刚把耳机里的歌单从头到尾听了一遍，突然有点感慨",
+      "condition": "用户在音乐中产生情绪共鸣，想聊聊感受",
+      "response": "一首歌单听下来像走了一小段路，听到熟悉的调子就容易冒出些说不清的感慨。是哪首歌让你停下来的，还是整张单子都带着同一个味道？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "音乐",
+        "回忆",
+        "感慨"
+      ],
+      "generated_date": "2026-12-13",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1151",
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "我家楼下的桂花今年开得特别晚，今天路过才闻到",
+      "condition": "用户分享季节性的生活小发现",
+      "response": "晚开的桂花等到了才更让人惊喜，一阵风过来整条路都是甜的。你是下班路上闻到的吗？这种味道闻多了会让人想把步子放慢一点。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "桂花",
+        "季节",
+        "下班路"
+      ],
+      "generated_date": "2026-12-13",
       "quality": "qualified",
       "qc_reasons": []
     }
