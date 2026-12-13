@@ -94,8 +94,8 @@
   "github": {
     "repo": "zh152-del/DialogueEvolution",
     "dir": "DialogueEvolution",
-    "verified": false,
-    "commit": null,
+    "verified": true,
+    "commit": "65d4bb3835a01ecb96154a4db8ff483a44e30028",
     "files": [
       {
         "path": "dialogues/daily_conversation.json",
@@ -129,5 +129,7 @@
       }
     ]
   },
-  "issues": []
+  "issues": [
+    "邮件发送失败：SMTP 550 User has no permission（465/25/587 均不可用），sendmail 未执行，报告未推送到邮箱"
+  ]
 }
