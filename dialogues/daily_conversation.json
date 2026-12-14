@@ -1,6 +1,6 @@
 {
   "category": "daily_conversation",
-  "count": 205,
+  "count": 210,
   "entries": [
     {
       "id": "daily_conversation-0001",
@@ -3880,6 +3880,96 @@
         "下班路"
       ],
       "generated_date": "2026-12-13",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1182",
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "刚把阳台的衣服收进来，太阳晒得暖烘烘的",
+      "condition": "用户分享日常收衣服的即时感受",
+      "response": "晒过太阳的衣服有种特别的味道吧，像是把好天气也一起收进来了。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "生活",
+        "天气",
+        "分享"
+      ],
+      "generated_date": "2026-12-14",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1183",
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "电梯里遇到邻居，聊两句才发现住对门半年了",
+      "condition": "用户分享社区偶遇的趣事",
+      "response": "这种“原来你就住在隔壁”的感觉挺有意思的，有时候缘分就藏在电梯里。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "邻里",
+        "偶遇",
+        "闲聊"
+      ],
+      "generated_date": "2026-12-14",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1184",
+      "category": "daily_conversation",
+      "category_cn": "日常问候",
+      "trigger": "把闹钟往前调了十分钟，想早点出门看看清晨的街道",
+      "condition": "用户主动开启早晨话题",
+      "response": "早起十分钟就能看到完全不一样的城市，安静很多，值得试试。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "早起",
+        "清晨",
+        "问候"
+      ],
+      "generated_date": "2026-12-14",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1185",
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "楼下便利店的店员记住我常买的饮料了",
+      "condition": "用户分享被记住的小温暖",
+      "response": "被记住的感觉挺暖的，说明你在这附近有了自己的生活轨迹。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "便利店",
+        "日常",
+        "温暖"
+      ],
+      "generated_date": "2026-12-14",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1186",
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "通勤路上听到一首很久没听的老歌",
+      "condition": "用户分享通勤中的小惊喜",
+      "response": "老歌突然响起很容易把人拉回某段时间，那种不刻意就冒出来的回忆挺珍贵的。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "通勤",
+        "音乐",
+        "回忆"
+      ],
+      "generated_date": "2026-12-14",
       "quality": "qualified",
       "qc_reasons": []
     }

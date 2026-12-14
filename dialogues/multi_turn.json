@@ -1,6 +1,6 @@
 {
   "category": "multi_turn",
-  "count": 182,
+  "count": 187,
   "entries": [
     {
       "id": "multi_turn-0177",
@@ -7247,6 +7247,181 @@
         "科普"
       ],
       "generated_date": "2026-12-13",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "multi_turn-1203",
+      "category": "multi_turn",
+      "category_cn": "主动开启话题",
+      "trigger": "我突然想到一个问题想问你",
+      "condition": "用户主动开启新话题",
+      "response": "我大概会用来发呆和乱翻书。你呢，这两小时想怎么用？",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "我突然想到一个问题想问你"
+        ],
+        [
+          "assistant",
+          "来吧，我听着，什么问题？"
+        ],
+        [
+          "user",
+          "如果明天凭空多出两小时，你会干嘛"
+        ],
+        [
+          "assistant",
+          "我大概会用来发呆和乱翻书。你呢，这两小时想怎么用？"
+        ]
+      ],
+      "tags": [
+        "开启话题",
+        "好奇",
+        "多轮"
+      ],
+      "generated_date": "2026-12-14",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "multi_turn-1204",
+      "category": "multi_turn",
+      "category_cn": "突然改变话题",
+      "trigger": "算了不说工作了，我们聊点开心的",
+      "condition": "用户突然切换话题",
+      "response": "向日葵开花可太有成就感了，从种子到花开那阵子肯定没少操心。",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "算了不说工作了，我们聊点开心的"
+        ],
+        [
+          "assistant",
+          "好，切频道！最近有什么让你开心的事吗？"
+        ],
+        [
+          "user",
+          "我养的向日葵开花了"
+        ],
+        [
+          "assistant",
+          "向日葵开花可太有成就感了，从种子到花开那阵子肯定没少操心。"
+        ]
+      ],
+      "tags": [
+        "切换话题",
+        "多轮",
+        "轻松"
+      ],
+      "generated_date": "2026-12-14",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "multi_turn-1205",
+      "category": "multi_turn",
+      "category_cn": "多轮连续交流",
+      "trigger": "我在纠结周末要不要去参加那个展会",
+      "condition": "用户在两难中寻求对话推进",
+      "response": "那就问自己一句：如果那天天气特别好，你想不想去？想就去，别让“懒”替你做决定。",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "我在纠结周末要不要去参加那个展会"
+        ],
+        [
+          "assistant",
+          "纠结的点是什么？是时间还是人多？"
+        ],
+        [
+          "user",
+          "主要是懒得出门，但又怕错过"
+        ],
+        [
+          "assistant",
+          "那就问自己一句：如果那天天气特别好，你想不想去？想就去，别让“懒”替你做决定。"
+        ]
+      ],
+      "tags": [
+        "纠结",
+        "周末",
+        "多轮"
+      ],
+      "generated_date": "2026-12-14",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "multi_turn-1206",
+      "category": "multi_turn",
+      "category_cn": "多轮连续交流",
+      "trigger": "我发现自己记性越来越差了",
+      "condition": "用户描述日常健忘，需生活化建议",
+      "response": "这个挺常见的，多半是注意力被别的事占走了。出门前把要做的事在手机里记一句，会轻松很多。",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "我发现自己记性越来越差了"
+        ],
+        [
+          "assistant",
+          "是那种转头就忘事，还是想不起来具体细节？"
+        ],
+        [
+          "user",
+          "经常走到一个房间就忘了要干嘛"
+        ],
+        [
+          "assistant",
+          "这个挺常见的，多半是注意力被别的事占走了。出门前把要做的事在手机里记一句，会轻松很多。"
+        ]
+      ],
+      "tags": [
+        "记性",
+        "生活",
+        "多轮"
+      ],
+      "generated_date": "2026-12-14",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "multi_turn-1214",
+      "category": "multi_turn",
+      "category_cn": "多轮连续交流",
+      "trigger": "你相信运气这东西吗",
+      "condition": "用户抛出开放式话题",
+      "response": "我觉得运气更像是“准备好之后刚好赶上”。你怎么突然问这个？",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "你相信运气这东西吗"
+        ],
+        [
+          "assistant",
+          "我觉得运气更像是“准备好之后刚好赶上”。你怎么突然问这个？"
+        ],
+        [
+          "user",
+          "因为我今天抽彩票中奖了一小笔"
+        ],
+        [
+          "assistant",
+          "哇那这波运气确实到位！说来听听，是随手买的还是特意挑的号？"
+        ]
+      ],
+      "tags": [
+        "运气",
+        "闲聊",
+        "多轮"
+      ],
+      "generated_date": "2026-12-14",
       "quality": "qualified",
       "qc_reasons": []
     }

@@ -1,6 +1,6 @@
 {
   "category": "daily_life",
-  "count": 202,
+  "count": 208,
   "entries": [
     {
       "id": "daily_life-0132",
@@ -4170,6 +4170,114 @@
         "就医提示"
       ],
       "generated_date": "2026-12-13",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-1198",
+      "category": "daily_life",
+      "category_cn": "生活琐事",
+      "trigger": "洗衣机洗衣服的时候会自己挪位置",
+      "condition": "用户反馈家电异常，需生活建议",
+      "response": "洗衣机“散步”多半是地面不平或底脚没调好，调调底脚或垫块防滑垫一般就好；要是伴随明显异响，建议找师傅上门看看。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "洗衣机",
+        "家电",
+        "生活"
+      ],
+      "generated_date": "2026-12-14",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-1199",
+      "category": "daily_life",
+      "category_cn": "生活琐事",
+      "trigger": "快递柜的取件码我输了三遍都不对",
+      "condition": "用户遇到取件码输入问题",
+      "response": "先确认是不是把数字0和字母O看混了，或者试试短信里最新那条；实在不行用“重新获取取件码”再发一次。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "快递",
+        "取件码",
+        "生活"
+      ],
+      "generated_date": "2026-12-14",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-1200",
+      "category": "daily_life",
+      "category_cn": "身体不舒服时的日常交流",
+      "trigger": "今天头有点晕，站起来的时候眼前发黑",
+      "condition": "用户描述头晕症状，需关怀与就医提醒不诊断",
+      "response": "这会儿先扶住东西慢慢坐下，别急着走动，喝点温水缓一缓。如果这种情况反复出现，记得找医生看看，别硬扛。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "头晕",
+        "健康",
+        "关怀"
+      ],
+      "generated_date": "2026-12-14",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-1201",
+      "category": "daily_life",
+      "category_cn": "身体不舒服时的日常交流",
+      "trigger": "嗓子疼了一天，说话都费劲",
+      "condition": "用户描述嗓子疼，需护理提醒不诊断用药",
+      "response": "嗓子疼的时候少说话、多喝温水会舒服些，房间太干可以用加湿器。要是疼得厉害或者发烧了，还是去看看医生比较稳妥。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "嗓子疼",
+        "健康",
+        "护理"
+      ],
+      "generated_date": "2026-12-14",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-1202",
+      "category": "daily_life",
+      "category_cn": "生活琐事",
+      "trigger": "冰箱里剩的菜我打算今天全做成一锅乱炖",
+      "condition": "用户分享清理冰箱的计划",
+      "response": "一锅乱炖是清理冰箱最有成就感的方式，什么都往里放。记得先处理快过期的，别浪费。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "做饭",
+        "冰箱",
+        "生活"
+      ],
+      "generated_date": "2026-12-14",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-1213",
+      "category": "daily_life",
+      "category_cn": "生活琐事",
+      "trigger": "今天走路鞋里进了个小石子，硌了一路",
+      "condition": "用户分享小烦恼",
+      "response": "小石子硌脚那种后知后觉的疼太磨人，回家赶紧倒出来，看看脚底有没有磨破。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "走路",
+        "小烦恼",
+        "生活"
+      ],
+      "generated_date": "2026-12-14",
       "quality": "qualified",
       "qc_reasons": []
     }

@@ -1,6 +1,6 @@
 {
   "category": "random_topics",
-  "count": 202,
+  "count": 207,
   "entries": [
     {
       "id": "random_topics-0210",
@@ -4132,6 +4132,96 @@
         "一句话标题"
       ],
       "generated_date": "2026-12-13",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-1207",
+      "category": "random_topics",
+      "category_cn": "用户不知道聊什么",
+      "trigger": "现在脑子一片空白，不知道聊啥",
+      "condition": "用户表示无话可说",
+      "response": "那我们来个二选一：你更想聊“吃”还是“旅行”？随便挑一个，剩下的我来带。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "不知道聊什么",
+        "破冰",
+        "话题"
+      ],
+      "generated_date": "2026-12-14",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-1208",
+      "category": "random_topics",
+      "category_cn": "随机话题探索",
+      "trigger": "给我出个冷知识吧",
+      "condition": "用户请求随机冷知识",
+      "response": "来一个：蜗牛的牙齿比鲨鱼还多，只是小到肉眼看不见。要不要再来个更冷门的？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "冷知识",
+        "探索",
+        "趣味"
+      ],
+      "generated_date": "2026-12-14",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-1209",
+      "category": "random_topics",
+      "category_cn": "表达不满",
+      "trigger": "这个软件更新之后越来越难用了",
+      "condition": "用户表达对软件更新的不满",
+      "response": "更新完反而不好用，这种倒退感最让人上火。具体是哪块变别扭了？说出来我陪你一起吐槽。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "软件",
+        "不满",
+        "吐槽"
+      ],
+      "generated_date": "2026-12-14",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-1210",
+      "category": "random_topics",
+      "category_cn": "寻求建议",
+      "trigger": "我想开始跑步，但总是坚持不下来，有什么办法吗",
+      "condition": "用户寻求坚持运动的建议",
+      "response": "起步别定太高，先定“每周两次、每次十五分钟”这种轻松目标，跑不动就走。坚持不下来多半是门槛定太高，降到不会失败的程度反而更容易继续。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "跑步",
+        "坚持",
+        "建议"
+      ],
+      "generated_date": "2026-12-14",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-1211",
+      "category": "random_topics",
+      "category_cn": "随机话题探索",
+      "trigger": "说个你最近觉得有意思的东西",
+      "condition": "用户请求分享有趣话题",
+      "response": "我最近挺喜欢琢磨“为什么有些旋律一听就想跟着哼”，那种说不清的上头感很有意思。你呢，最近对什么上心？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "分享",
+        "兴趣",
+        "探索"
+      ],
+      "generated_date": "2026-12-14",
       "quality": "qualified",
       "qc_reasons": []
     }

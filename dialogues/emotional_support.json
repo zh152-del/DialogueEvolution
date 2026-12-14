@@ -1,6 +1,6 @@
 {
   "category": "emotional_support",
-  "count": 184,
+  "count": 190,
   "entries": [
     {
       "id": "emotional_support-0046",
@@ -3892,6 +3892,131 @@
         "节奏"
       ],
       "generated_date": "2026-12-13",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-1187",
+      "category": "emotional_support",
+      "category_cn": "情绪表达",
+      "trigger": "今天被领导当众点名批评，道理我认但脸好烫",
+      "condition": "用户表达当众受批评的委屈",
+      "response": "被当众点名那种脸上发烫的感觉很难受，哪怕道理你认，情绪上也会觉得委屈。先缓一缓，这会儿最重要的是有人站你这边。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "工作",
+        "委屈",
+        "批评"
+      ],
+      "generated_date": "2026-12-14",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-1188",
+      "category": "emotional_support",
+      "category_cn": "情绪表达",
+      "trigger": "和朋友约好见面，对方临时爽约还没道歉",
+      "condition": "用户表达被放鸽子的不满",
+      "response": "期待已久的事被轻轻放下，最扎人的是那份不被重视的感觉。你有理由在意，不用替对方找台阶。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "朋友",
+        "爽约",
+        "情绪"
+      ],
+      "generated_date": "2026-12-14",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-1189",
+      "category": "emotional_support",
+      "category_cn": "安慰与倾听",
+      "trigger": "我好像总把最坏的脾气留给最亲近的人",
+      "condition": "用户表达自责与反思",
+      "response": "能意识到这一点已经很不容易了。亲近的人承受了我们的疲惫，事后想起来会心疼——这份自责本身说明你很在乎他们。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "自责",
+        "家人",
+        "反思"
+      ],
+      "generated_date": "2026-12-14",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-1190",
+      "category": "emotional_support",
+      "category_cn": "安慰与倾听",
+      "trigger": "最近晚上老睡不着，脑子停不下来",
+      "condition": "用户倾诉睡眠困扰，需关怀不诊断",
+      "response": "脑子一到夜里就自动开始复盘，这种感觉挺熬人的。睡前把惦记的事随手记下来，先把脑子腾空试试；如果持续很久还是找专业的人聊聊更稳妥。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "睡眠",
+        "压力",
+        "关怀"
+      ],
+      "generated_date": "2026-12-14",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-1191",
+      "category": "emotional_support",
+      "category_cn": "情绪表达",
+      "trigger": "项目终于结束了，突然有点空落落的",
+      "condition": "用户表达完成后的失落感",
+      "response": "紧绷很久突然松下来，那种空落落其实是身体在等你慢下来。享受这段空白就好，不用急着填满它。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "项目",
+        "结束",
+        "情绪"
+      ],
+      "generated_date": "2026-12-14",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-1192",
+      "category": "emotional_support",
+      "category_cn": "情绪表达",
+      "trigger": "我今天真的不想说话",
+      "condition": "用户情绪低落、不想交流",
+      "response": "嗯，那种什么都懒得动的状态确实难受。不用逼自己振作，先待着就好，我一直在。",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "我今天真的不想说话"
+        ],
+        [
+          "assistant",
+          "没关系，我在这儿陪着，你不说也没关系。"
+        ],
+        [
+          "user",
+          "就是觉得什么都提不起劲"
+        ],
+        [
+          "assistant",
+          "嗯，那种什么都懒得动的状态确实难受。不用逼自己振作，先待着就好，我一直在。"
+        ]
+      ],
+      "tags": [
+        "低落",
+        "陪伴",
+        "倾听"
+      ],
+      "generated_date": "2026-12-14",
       "quality": "qualified",
       "qc_reasons": []
     }

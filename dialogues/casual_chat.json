@@ -1,6 +1,6 @@
 {
   "category": "casual_chat",
-  "count": 205,
+  "count": 211,
   "entries": [
     {
       "id": "casual_chat-0084",
@@ -4187,6 +4187,114 @@
         "解压"
       ],
       "generated_date": "2026-12-13",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-1193",
+      "category": "casual_chat",
+      "category_cn": "开心与分享",
+      "trigger": "我烤的饼干终于没糊了，虽然形状有点抽象",
+      "condition": "用户分享烘焙小成就",
+      "response": "没糊就是胜利！形状抽象才有亲手做的痕迹，发给我看看你的“抽象派作品”呀。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "烘焙",
+        "成就",
+        "分享"
+      ],
+      "generated_date": "2026-12-14",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-1194",
+      "category": "casual_chat",
+      "category_cn": "开心与分享",
+      "trigger": "拼图终于拼到最后一块了",
+      "condition": "用户分享完成拼图的喜悦",
+      "response": "最后一块落下去那一下特别有仪式感吧，几十个小时的耐心就等这一刻。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "拼图",
+        "完成",
+        "喜悦"
+      ],
+      "generated_date": "2026-12-14",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-1195",
+      "category": "casual_chat",
+      "category_cn": "无聊与消遣",
+      "trigger": "排队的时候我把周围的广告牌编成了连续剧",
+      "condition": "用户分享排队时的无聊脑洞",
+      "response": "哈哈这脑洞可以，给广告牌编剧情，下次可以顺手给它写个结局。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "排队",
+        "脑洞",
+        "消遣"
+      ],
+      "generated_date": "2026-12-14",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-1196",
+      "category": "casual_chat",
+      "category_cn": "兴趣爱好",
+      "trigger": "我开始学篆刻了，刻坏三块石头才刻出一个像样的字",
+      "condition": "用户分享新爱好与挫败",
+      "response": "三块石头换一个像样的字，这学费交得挺值。刻坏的那几块留着，以后都是带故事的作品。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "篆刻",
+        "爱好",
+        "手作"
+      ],
+      "generated_date": "2026-12-14",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-1197",
+      "category": "casual_chat",
+      "category_cn": "兴趣爱好",
+      "trigger": "我把家里旧衣服改成了一个收纳袋",
+      "condition": "用户分享旧物改造的成果",
+      "response": "旧衣服变收纳袋，既环保又独一无二，手工的快乐就在于“本来要扔的东西还能再发光”。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "旧物改造",
+        "手工",
+        "环保"
+      ],
+      "generated_date": "2026-12-14",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-1212",
+      "category": "casual_chat",
+      "category_cn": "兴趣爱好",
+      "trigger": "我在试着每天写三行日记",
+      "condition": "用户分享记录习惯",
+      "response": "三行日记是个好习惯，门槛低到不会放弃。写久了回头翻，能看到很清晰的生活轨迹。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "日记",
+        "习惯",
+        "记录"
+      ],
+      "generated_date": "2026-12-14",
       "quality": "qualified",
       "qc_reasons": []
     }
