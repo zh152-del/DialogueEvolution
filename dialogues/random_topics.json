@@ -1,6 +1,6 @@
 {
   "category": "random_topics",
-  "count": 207,
+  "count": 211,
   "entries": [
     {
       "id": "random_topics-0210",
@@ -4222,6 +4222,95 @@
         "探索"
       ],
       "generated_date": "2026-12-14",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-1235",
+      "category": "random_topics",
+      "category_cn": "用户不知道聊什么",
+      "trigger": "给我出个选择题：周末是去图书馆还是去爬山",
+      "condition": "用户在两个选项间犹豫，难以决定",
+      "response": "想安静充电就去图书馆，想透透气放空就爬山。你这两天更缺哪一种？我帮你拍板。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "用户不知道聊什么",
+        "选择题",
+        "周末安排"
+      ],
+      "generated_date": "2026-12-15",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-1236",
+      "category": "random_topics",
+      "category_cn": "随机话题探索",
+      "trigger": "突然好奇，为什么指甲刀剪下来的指甲总是到处飞",
+      "condition": "用户提出一个日常现象的好奇问题",
+      "response": "这个太真实了，稍微一用力就弹得老远。大概是弧形刀口把碎屑往外挤的缘故，剪的时候垫张纸就好多了。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "随机话题探索",
+        "生活现象",
+        "冷知识"
+      ],
+      "generated_date": "2026-12-15",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-1237",
+      "category": "random_topics",
+      "category_cn": "表达不满",
+      "trigger": "我跟你说个糟心事，快递员把我包裹放错单元了",
+      "condition": "用户遇到服务问题感到不满，想倾诉",
+      "response": "辛苦你了，还好找着了。下次地址后头备注下单元号，能少出这种岔子。",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "我跟你说个糟心事，快递员把我包裹放错单元了"
+        ],
+        [
+          "assistant",
+          "啊？那你现在拿到了吗，别着急。"
+        ],
+        [
+          "user",
+          "在别的单元门口，我下楼转了一圈才看见"
+        ],
+        [
+          "assistant",
+          "辛苦你了，还好找着了。下次地址后头备注下单元号，能少出这种岔子。"
+        ]
+      ],
+      "tags": [
+        "表达不满",
+        "快递",
+        "吐槽"
+      ],
+      "generated_date": "2026-12-15",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-1238",
+      "category": "random_topics",
+      "category_cn": "寻求建议",
+      "trigger": "我想给住院的朋友带点东西，又怕带得不合适",
+      "condition": "用户想探病但拿不准带什么合适，寻求建议",
+      "response": "带点清淡、好存放的就行，比如当季水果或一束小花。先问下医院有没有忌口要求，稳妥又贴心。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "寻求建议",
+        "探病",
+        "礼物"
+      ],
+      "generated_date": "2026-12-15",
       "quality": "qualified",
       "qc_reasons": []
     }

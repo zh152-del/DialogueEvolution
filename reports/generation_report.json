@@ -1,131 +1,131 @@
 {
-  "resource_version": "v0.1.36",
+  "resource_version": "v0.1.37",
   "repo": "zh152-del/DialogueEvolution",
-  "generated_date": "2026-12-14",
+  "generated_date": "2026-12-15",
   "stats": {
-    "total": 33,
-    "qualified": 33,
+    "total": 24,
+    "qualified": 24,
     "to_review": 0,
     "unqualified": 0
   },
-  "qualified_total": 33,
+  "qualified_total": 1237,
   "scene_distribution": {
-    "daily_conversation": 5,
-    "emotional_support": 6,
-    "casual_chat": 6,
-    "daily_life": 6,
-    "multi_turn": 5,
-    "random_topics": 5
+    "daily_conversation": 4,
+    "emotional_support": 4,
+    "casual_chat": 4,
+    "daily_life": 4,
+    "multi_turn": 4,
+    "random_topics": 4
   },
   "samples": [
     {
-      "id": "daily_conversation-1182",
+      "id": "daily_conversation-1215",
       "category_cn": "日常闲聊",
-      "trigger": "刚把阳台的衣服收进来，太阳晒得暖烘烘的",
-      "response": "晒过太阳的衣服有种特别的味道吧，像是把好天气也一起收进来了。"
+      "trigger": "我刚给扫地机器人清了滚刷，缠了一大团头发",
+      "response": "哈哈这小东西胃口还挺好，连头发丝都不放过。清完它是不是跑得又欢实了？"
     },
     {
-      "id": "daily_conversation-1183",
+      "id": "daily_conversation-1216",
       "category_cn": "日常闲聊",
-      "trigger": "电梯里遇到邻居，聊两句才发现住对门半年了",
-      "response": "这种“原来你就住在隔壁”的感觉挺有意思的，有时候缘分就藏在电梯里。"
+      "trigger": "刚发现我家的电表好像走得比以前快了",
+      "response": "那可能是最近空调或热水器用得勤了些。留意下哪几天跳得特别快，先找找规律，心里就有数了。"
     },
     {
-      "id": "daily_conversation-1184",
+      "id": "daily_conversation-1217",
       "category_cn": "日常问候",
-      "trigger": "把闹钟往前调了十分钟，想早点出门看看清晨的街道",
-      "response": "早起十分钟就能看到完全不一样的城市，安静很多，值得试试。"
+      "trigger": "这个点幽幽地冒个泡，没别的意思",
+      "response": "是啊，不用非聊出个所以然，有人在就踏实。"
     },
     {
-      "id": "daily_conversation-1185",
+      "id": "daily_conversation-1218",
       "category_cn": "日常闲聊",
-      "trigger": "楼下便利店的店员记住我常买的饮料了",
-      "response": "被记住的感觉挺暖的，说明你在这附近有了自己的生活轨迹。"
+      "trigger": "我把车停在地下车库，找了十分钟才找到",
+      "response": "地库寻车是真费腿，尤其一排长得都差不多。下次停好先拍张柱子编号，能省不少事。"
     },
     {
-      "id": "daily_conversation-1186",
-      "category_cn": "日常闲聊",
-      "trigger": "通勤路上听到一首很久没听的老歌",
-      "response": "老歌突然响起很容易把人拉回某段时间，那种不刻意就冒出来的回忆挺珍贵的。"
-    },
-    {
-      "id": "emotional_support-1187",
+      "id": "emotional_support-1219",
       "category_cn": "情绪表达",
-      "trigger": "今天被领导当众点名批评，道理我认但脸好烫",
-      "response": "被当众点名那种脸上发烫的感觉很难受，哪怕道理你认，情绪上也会觉得委屈。先缓一缓，这会儿最重要的是有人站你这边。"
+      "trigger": "我明明挺期待这件事的，真到跟前却怂了",
+      "response": "越看重的事越容易紧张，这不叫怂，是你在乎。要不要跟我说说，具体是哪一关让你发怵？"
     },
     {
-      "id": "emotional_support-1188",
-      "category_cn": "情绪表达",
-      "trigger": "和朋友约好见面，对方临时爽约还没道歉",
-      "response": "期待已久的事被轻轻放下，最扎人的是那份不被重视的感觉。你有理由在意，不用替对方找台阶。"
-    },
-    {
-      "id": "emotional_support-1189",
+      "id": "emotional_support-1220",
       "category_cn": "安慰与倾听",
-      "trigger": "我好像总把最坏的脾气留给最亲近的人",
-      "response": "能意识到这一点已经很不容易了。亲近的人承受了我们的疲惫，事后想起来会心疼——这份自责本身说明你很在乎他们。"
+      "trigger": "心里有点堵，但我今天不想把事情讲出来",
+      "response": "不用谢，你愿意把这份沉默留给我，我已经很荣幸了。"
     },
     {
-      "id": "emotional_support-1190",
-      "category_cn": "安慰与倾听",
-      "trigger": "最近晚上老睡不着，脑子停不下来",
-      "response": "脑子一到夜里就自动开始复盘，这种感觉挺熬人的。睡前把惦记的事随手记下来，先把脑子腾空试试；如果持续很久还是找专业的人聊聊更稳妥。"
-    },
-    {
-      "id": "emotional_support-1191",
+      "id": "emotional_support-1221",
       "category_cn": "情绪表达",
-      "trigger": "项目终于结束了，突然有点空落落的",
-      "response": "紧绷很久突然松下来，那种空落落其实是身体在等你慢下来。享受这段空白就好，不用急着填满它。"
+      "trigger": "帮了别人一把，结果好像还落了埋怨",
+      "response": "好心没被领情，那种憋屈最难咽。你先别急着怪自己，我站你这边，想说就慢慢说。"
     },
     {
-      "id": "emotional_support-1192",
+      "id": "emotional_support-1222",
       "category_cn": "情绪表达",
-      "trigger": "我今天真的不想说话",
-      "response": "嗯，那种什么都懒得动的状态确实难受。不用逼自己振作，先待着就好，我一直在。"
+      "trigger": "我突然有点怀念以前那种慢悠悠的日子",
+      "response": "是那种不用赶时间、心也跟着慢下来的感觉吧。愿意的话说说你怀念的那个片段，我陪你回味一会儿。"
     },
     {
-      "id": "casual_chat-1193",
+      "id": "casual_chat-1223",
+      "category_cn": "兴趣爱好",
+      "trigger": "我把快递纸箱剪成了一个临时的小书架",
+      "response": "这都能变出来？动手能力强的人看什么都像材料。摆上几本书压一压，稳不稳当呀？"
+    },
+    {
+      "id": "casual_chat-1224",
       "category_cn": "开心与分享",
-      "trigger": "我烤的饼干终于没糊了，虽然形状有点抽象",
-      "response": "没糊就是胜利！形状抽象才有亲手做的痕迹，发给我看看你的“抽象派作品”呀。"
+      "trigger": "猜猜我今天午饭吃到了什么稀罕东西",
+      "response": "哇那可真够稀罕，食堂做这个排队老长了，你今天运气不错呀。"
+    },
+    {
+      "id": "casual_chat-1225",
+      "category_cn": "兴趣爱好",
+      "trigger": "我最近迷上了给拍糊的照片编故事",
+      "response": "模糊反而留出了想象空间，一张照片能编出好几个版本。挑一张最糊的讲给我听听？"
+    },
+    {
+      "id": "casual_chat-1226",
+      "category_cn": "无聊与消遣",
+      "trigger": "一个人太闲，我给自己找了个拆旧钟表的活",
+      "response": "这活儿可考验耐心，零件小得眨眼就找不着。拆之前记得拍张照，不然装回去有你好看的。"
     }
   ],
   "github": {
     "repo": "zh152-del/DialogueEvolution",
     "dir": "DialogueEvolution",
-    "verified": true,
-    "commit": "e6497582dce42fa396b2013d1068de48790c5216",
+    "verified": false,
+    "commit": null,
     "files": [
       {
         "path": "dialogues/daily_conversation.json",
-        "count": 210,
-        "sha256": "e836a732c4ce3c836839b25cf4d02464b5708347177327fc56c3e97be18fe027"
+        "count": 214,
+        "sha256": "d71d7c953d71c0ce2406d444968fedaff6e7746b15b6db6b4b564280f95206e7"
       },
       {
         "path": "dialogues/emotional_support.json",
-        "count": 190,
-        "sha256": "6fc4d03e1788be4134a4131e67c1fc28c19a831e76d1136ac1ec96d2bfdc98d6"
+        "count": 194,
+        "sha256": "eed86971a5b953dc8ee7de7ecc842f1068e77a2b95643cbee6cfa40ff45555db"
       },
       {
         "path": "dialogues/casual_chat.json",
-        "count": 211,
-        "sha256": "817d1b99db5077a8858bb3ba7ba8b9fd7e3e8cd61d021bdf5f9ac82b4e0b6784"
+        "count": 215,
+        "sha256": "e6c55036bc42959b546c8e6c759ba3d0b9c960bb8be623002b5ac9acc1e76869"
       },
       {
         "path": "dialogues/daily_life.json",
-        "count": 208,
-        "sha256": "965096c312973ea26b5f77b673029220ddf325bf84b39d52db476c2c30fd179f"
+        "count": 212,
+        "sha256": "de9f64afc0a3a11a89e9cb4427beee9d70388bc3845d20cd01f77dfa8e77cbc8"
       },
       {
         "path": "dialogues/multi_turn.json",
-        "count": 187,
-        "sha256": "85c18f47394b69fc19488c0838b9ea0e4d518068dc451e0ee527701ff75cd034"
+        "count": 191,
+        "sha256": "bba9dad396083b529ffd602a7a268ae31021f2d7b7aef94b7e22c63cfbef4bec"
       },
       {
         "path": "dialogues/random_topics.json",
-        "count": 207,
-        "sha256": "d67b74afe11e211dae3e6dfd02be1f02dbf903baf57b1328326bcc6273bed33c"
+        "count": 211,
+        "sha256": "b33f0849dc4edd66486ba37b5bfd7f8bf46e0736839f1bf1c9ecc7efe428bbb8"
       }
     ]
   },

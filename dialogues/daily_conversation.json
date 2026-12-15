@@ -1,6 +1,6 @@
 {
   "category": "daily_conversation",
-  "count": 210,
+  "count": 214,
   "entries": [
     {
       "id": "daily_conversation-0001",
@@ -3970,6 +3970,95 @@
         "回忆"
       ],
       "generated_date": "2026-12-14",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1215",
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "我刚给扫地机器人清了滚刷，缠了一大团头发",
+      "condition": "用户分享打扫家居的日常小插曲",
+      "response": "哈哈这小东西胃口还挺好，连头发丝都不放过。清完它是不是跑得又欢实了？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "日常闲聊",
+        "扫地机器人",
+        "家居"
+      ],
+      "generated_date": "2026-12-15",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1216",
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "刚发现我家的电表好像走得比以前快了",
+      "condition": "用户注意到家里用电变化，想找原因",
+      "response": "那可能是最近空调或热水器用得勤了些。留意下哪几天跳得特别快，先找找规律，心里就有数了。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "日常闲聊",
+        "用电",
+        "生活观察"
+      ],
+      "generated_date": "2026-12-15",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1217",
+      "category": "daily_conversation",
+      "category_cn": "日常问候",
+      "trigger": "这个点幽幽地冒个泡，没别的意思",
+      "condition": "用户在深夜或空闲时想有人陪着，不一定要聊正事",
+      "response": "是啊，不用非聊出个所以然，有人在就踏实。",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "这个点幽幽地冒个泡，没别的意思"
+        ],
+        [
+          "assistant",
+          "收到～我这正好也醒着，你一句我一句地待着就挺好。"
+        ],
+        [
+          "user",
+          "嗯，就这么待着挺舒服的"
+        ],
+        [
+          "assistant",
+          "是啊，不用非聊出个所以然，有人在就踏实。"
+        ]
+      ],
+      "tags": [
+        "日常问候",
+        "深夜陪伴",
+        "轻松"
+      ],
+      "generated_date": "2026-12-15",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1218",
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "我把车停在地下车库，找了十分钟才找到",
+      "condition": "用户分享停车找车的日常烦恼",
+      "response": "地库寻车是真费腿，尤其一排长得都差不多。下次停好先拍张柱子编号，能省不少事。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "日常闲聊",
+        "停车",
+        "小技巧"
+      ],
+      "generated_date": "2026-12-15",
       "quality": "qualified",
       "qc_reasons": []
     }

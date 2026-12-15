@@ -1,6 +1,6 @@
 {
   "category": "emotional_support",
-  "count": 190,
+  "count": 194,
   "entries": [
     {
       "id": "emotional_support-0046",
@@ -4017,6 +4017,95 @@
         "倾听"
       ],
       "generated_date": "2026-12-14",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-1219",
+      "category": "emotional_support",
+      "category_cn": "情绪表达",
+      "trigger": "我明明挺期待这件事的，真到跟前却怂了",
+      "condition": "用户对期待的事临场退缩，感到自我怀疑",
+      "response": "越看重的事越容易紧张，这不叫怂，是你在乎。要不要跟我说说，具体是哪一关让你发怵？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "情绪表达",
+        "紧张",
+        "自我怀疑"
+      ],
+      "generated_date": "2026-12-15",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-1220",
+      "category": "emotional_support",
+      "category_cn": "安慰与倾听",
+      "trigger": "心里有点堵，但我今天不想把事情讲出来",
+      "condition": "用户情绪低落但暂时不想倾诉细节，只想被陪着",
+      "response": "不用谢，你愿意把这份沉默留给我，我已经很荣幸了。",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "心里有点堵，但我今天不想把事情讲出来"
+        ],
+        [
+          "assistant",
+          "那就不讲，我在这儿陪你待着。想说的时候随时开口。"
+        ],
+        [
+          "user",
+          "嗯，谢谢你懂我"
+        ],
+        [
+          "assistant",
+          "不用谢，你愿意把这份沉默留给我，我已经很荣幸了。"
+        ]
+      ],
+      "tags": [
+        "安慰与倾听",
+        "陪伴",
+        "不追问"
+      ],
+      "generated_date": "2026-12-15",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-1221",
+      "category": "emotional_support",
+      "category_cn": "情绪表达",
+      "trigger": "帮了别人一把，结果好像还落了埋怨",
+      "condition": "用户好心帮忙却不被领情，感到委屈",
+      "response": "好心没被领情，那种憋屈最难咽。你先别急着怪自己，我站你这边，想说就慢慢说。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "情绪表达",
+        "委屈",
+        "好心被误解"
+      ],
+      "generated_date": "2026-12-15",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-1222",
+      "category": "emotional_support",
+      "category_cn": "情绪表达",
+      "trigger": "我突然有点怀念以前那种慢悠悠的日子",
+      "condition": "用户流露出对过往简单生活的怀念",
+      "response": "是那种不用赶时间、心也跟着慢下来的感觉吧。愿意的话说说你怀念的那个片段，我陪你回味一会儿。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "情绪表达",
+        "怀念",
+        "慢生活"
+      ],
+      "generated_date": "2026-12-15",
       "quality": "qualified",
       "qc_reasons": []
     }

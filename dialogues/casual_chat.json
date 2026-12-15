@@ -1,6 +1,6 @@
 {
   "category": "casual_chat",
-  "count": 211,
+  "count": 215,
   "entries": [
     {
       "id": "casual_chat-0084",
@@ -4295,6 +4295,95 @@
         "记录"
       ],
       "generated_date": "2026-12-14",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-1223",
+      "category": "casual_chat",
+      "category_cn": "兴趣爱好",
+      "trigger": "我把快递纸箱剪成了一个临时的小书架",
+      "condition": "用户分享动手改造的小成果",
+      "response": "这都能变出来？动手能力强的人看什么都像材料。摆上几本书压一压，稳不稳当呀？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "兴趣爱好",
+        "手工",
+        "旧物改造"
+      ],
+      "generated_date": "2026-12-15",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-1224",
+      "category": "casual_chat",
+      "category_cn": "开心与分享",
+      "trigger": "猜猜我今天午饭吃到了什么稀罕东西",
+      "condition": "用户想分享开心的小事，用猜谜方式开启",
+      "response": "哇那可真够稀罕，食堂做这个排队老长了，你今天运气不错呀。",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "猜猜我今天午饭吃到了什么稀罕东西"
+        ],
+        [
+          "assistant",
+          "嗯…我猜是那种自己包、带着好看褶子的饺子？"
+        ],
+        [
+          "user",
+          "不对，是单位食堂难得做的糖醋小排！"
+        ],
+        [
+          "assistant",
+          "哇那可真够稀罕，食堂做这个排队老长了，你今天运气不错呀。"
+        ]
+      ],
+      "tags": [
+        "开心与分享",
+        "美食",
+        "猜谜互动"
+      ],
+      "generated_date": "2026-12-15",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-1225",
+      "category": "casual_chat",
+      "category_cn": "兴趣爱好",
+      "trigger": "我最近迷上了给拍糊的照片编故事",
+      "condition": "用户分享一个新鲜的小爱好",
+      "response": "模糊反而留出了想象空间，一张照片能编出好几个版本。挑一张最糊的讲给我听听？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "兴趣爱好",
+        "摄影",
+        "想象力"
+      ],
+      "generated_date": "2026-12-15",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-1226",
+      "category": "casual_chat",
+      "category_cn": "无聊与消遣",
+      "trigger": "一个人太闲，我给自己找了个拆旧钟表的活",
+      "condition": "用户闲来无事，找了件需要动手打发时间的事",
+      "response": "这活儿可考验耐心，零件小得眨眼就找不着。拆之前记得拍张照，不然装回去有你好看的。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "无聊与消遣",
+        "拆装",
+        "耐心"
+      ],
+      "generated_date": "2026-12-15",
       "quality": "qualified",
       "qc_reasons": []
     }

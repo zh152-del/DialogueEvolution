@@ -1,6 +1,6 @@
 {
   "category": "daily_life",
-  "count": 208,
+  "count": 212,
   "entries": [
     {
       "id": "daily_life-0132",
@@ -4278,6 +4278,95 @@
         "生活"
       ],
       "generated_date": "2026-12-14",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-1227",
+      "category": "daily_life",
+      "category_cn": "身体不舒服",
+      "trigger": "这两天味觉好像变淡了，吃什么都没滋味",
+      "condition": "用户描述持续的身体感受变化，需要关怀而非诊断",
+      "response": "吃什么都没滋味，日子都跟着少了颜色。要是最近休息不好，先让自己缓一缓；如果连着好几天没改善，还是去看看医生更放心。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "身体不舒服",
+        "味觉",
+        "就医提醒"
+      ],
+      "generated_date": "2026-12-15",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-1228",
+      "category": "daily_life",
+      "category_cn": "生活琐事",
+      "trigger": "电风扇的开关接触不良，得拍两下才转",
+      "condition": "用户遇到小家电故障，想找处理思路",
+      "response": "拍两下才肯转，这毛病拖久了可能真罢工。断电后看看是不是开关松了，弄不定换个开关也不贵。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "生活琐事",
+        "小家电",
+        "维修"
+      ],
+      "generated_date": "2026-12-15",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-1229",
+      "category": "daily_life",
+      "category_cn": "生活琐事",
+      "trigger": "我要给家里换个新门牌，挑花眼了",
+      "condition": "用户在挑选家居用品时犹豫，想有人一起参谋",
+      "response": "那木质或磨砂金属的都不错，刻上门牌号或家姓，低调又耐看。",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "我要给家里换个新门牌，挑花眼了"
+        ],
+        [
+          "assistant",
+          "是想挑个好看的样式，还是要带门铃功能的那种？"
+        ],
+        [
+          "user",
+          "就想要个素净的、上面能刻字的"
+        ],
+        [
+          "assistant",
+          "那木质或磨砂金属的都不错，刻上门牌号或家姓，低调又耐看。"
+        ]
+      ],
+      "tags": [
+        "生活琐事",
+        "家居",
+        "选择参谋"
+      ],
+      "generated_date": "2026-12-15",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-1230",
+      "category": "daily_life",
+      "category_cn": "生活琐事",
+      "trigger": "家里的挂钟今天走着走着停了",
+      "condition": "用户发现家中物品出故障，寻求简单排查",
+      "response": "挂钟一停，屋里那份安静还挺明显。先换节电池试试，要还不走，多半是机芯该换了。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "生活琐事",
+        "挂钟",
+        "排查"
+      ],
+      "generated_date": "2026-12-15",
       "quality": "qualified",
       "qc_reasons": []
     }

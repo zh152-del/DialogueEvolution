@@ -1,6 +1,6 @@
 {
   "category": "multi_turn",
-  "count": 187,
+  "count": 191,
   "entries": [
     {
       "id": "multi_turn-0177",
@@ -7422,6 +7422,129 @@
         "多轮"
       ],
       "generated_date": "2026-12-14",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "multi_turn-1231",
+      "category": "multi_turn",
+      "category_cn": "突然改变话题",
+      "trigger": "打住——我突然想问，为什么手机充电到八成以后就慢下来了",
+      "condition": "用户在聊天中突然转向一个好奇的科学问题",
+      "response": "偶尔满电插着没事，但长期一直保持在满电状态，确实会加速老化。",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "打住——我突然想问，为什么手机充电到八成以后就慢下来了"
+        ],
+        [
+          "assistant",
+          "这其实是电池在自我保护，快满时故意放慢，减少发热和损耗。"
+        ],
+        [
+          "user",
+          "那充满后一直插着，是不是也不太好"
+        ],
+        [
+          "assistant",
+          "偶尔满电插着没事，但长期一直保持在满电状态，确实会加速老化。"
+        ]
+      ],
+      "tags": [
+        "突然改变话题",
+        "充电",
+        "科普"
+      ],
+      "generated_date": "2026-12-15",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "multi_turn-1232",
+      "category": "multi_turn",
+      "category_cn": "主动开启话题",
+      "trigger": "我来主动搭个话——你今天有没有闻到楼下在炒什么",
+      "condition": "用户主动开启轻松话题，想随便聊聊",
+      "response": "那香味最勾人，晚饭想好吃什么了吗？要不就着这股劲儿自己也炒一个。",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "我来主动搭个话——你今天有没有闻到楼下在炒什么"
+        ],
+        [
+          "assistant",
+          "哈哈我这闻不到，但你这么一说我倒好奇了，是傍晚那种炒菜的香味吗？"
+        ],
+        [
+          "user",
+          "对，热油下锅那股香，闻着突然就饿了"
+        ],
+        [
+          "assistant",
+          "那香味最勾人，晚饭想好吃什么了吗？要不就着这股劲儿自己也炒一个。"
+        ]
+      ],
+      "tags": [
+        "主动开启话题",
+        "生活气味",
+        "闲聊"
+      ],
+      "generated_date": "2026-12-15",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "multi_turn-1233",
+      "category": "multi_turn",
+      "category_cn": "多轮连续交流",
+      "trigger": "接着刚才的话题，我后来真去查了那个词的来历",
+      "condition": "用户延续之前的对话，带来新的探索结果",
+      "response": "这种词最有意思，背后都带着一股地方生活气息。是哪个词，说来听听？",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "接着刚才的话题，我后来真去查了那个词的来历"
+        ],
+        [
+          "assistant",
+          "哦？查出来了吗，我正好奇呢。"
+        ],
+        [
+          "user",
+          "挺有意思，本来是个方言词，后来被大家用开了"
+        ],
+        [
+          "assistant",
+          "这种词最有意思，背后都带着一股地方生活气息。是哪个词，说来听听？"
+        ]
+      ],
+      "tags": [
+        "多轮连续交流",
+        "词语",
+        "探索"
+      ],
+      "generated_date": "2026-12-15",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "multi_turn-1234",
+      "category": "multi_turn",
+      "category_cn": "突然改变话题",
+      "trigger": "聊到这儿我岔一句：你有没有深夜突然特别想吃某样东西的时候",
+      "condition": "用户在聊天中途转向一个轻松的生活话题",
+      "response": "太有了，那种半夜冒出来的馋劲儿特别执着。你今晚惦记的是哪一口？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "突然改变话题",
+        "深夜",
+        "馋食"
+      ],
+      "generated_date": "2026-12-15",
       "quality": "qualified",
       "qc_reasons": []
     }
