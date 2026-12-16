@@ -1,6 +1,6 @@
 {
   "category": "random_topics",
-  "count": 211,
+  "count": 217,
   "entries": [
     {
       "id": "random_topics-0210",
@@ -4311,6 +4311,114 @@
         "礼物"
       ],
       "generated_date": "2026-12-15",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-1263",
+      "category": "random_topics",
+      "category_cn": "用户不知道聊什么",
+      "trigger": "我今晚不想聊工作也不想聊自己，你随便给我讲讲别处的生活吧",
+      "condition": "用户想暂离自身话题，寻求轻松的外部视角",
+      "response": "那我给你讲个画面：海边小镇的清晨，渔船刚回港，筐里的虾还在蹦，卖早点的铺子冒着白气。你喜欢这种热闹的清晨，还是安静一点的？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "用户不知道聊什么",
+        "话题转移",
+        "轻松"
+      ],
+      "generated_date": "2026-12-16",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-1264",
+      "category": "random_topics",
+      "category_cn": "随机话题探索",
+      "trigger": "突然好奇，为什么有人能把一支铅笔在手指上转得飞快",
+      "condition": "用户提出一个生活化的好奇问题",
+      "response": "那靠的是手指的协调和铅笔重心刚好合适，练多了就顺了。看着像耍帅，其实手上功夫不少。你想学的话，从粗一点的笔开始更容易转起来。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "随机话题探索",
+        "好奇",
+        "小知识"
+      ],
+      "generated_date": "2026-12-16",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-1265",
+      "category": "random_topics",
+      "category_cn": "随机话题探索",
+      "trigger": "我刚发现个怪现象：越急着找的东西，越是最后才在显眼的地方翻到",
+      "condition": "用户分享一个日常观察，寻求共鸣",
+      "response": "太真实了，越急眼神越像筛子，专挑显眼的地方略过去。等你不找了，它反倒自己冒出来。下次急的时候，先停下三秒，从最显眼的那一层看起。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "随机话题探索",
+        "日常观察",
+        "共鸣"
+      ],
+      "generated_date": "2026-12-16",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-1266",
+      "category": "random_topics",
+      "category_cn": "表达不满",
+      "trigger": "电梯里有人抽烟，我不太敢直接说，只能一路捂着鼻子",
+      "condition": "用户对公共场合的不适经历表达不满但碍于情面",
+      "response": "不想当面说又确实难受，这种憋着的感觉我懂。下次可以不用正面冲突，出电梯后跟物业反映一下，也比自己一路忍着强。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "表达不满",
+        "公共场所",
+        "委婉"
+      ],
+      "generated_date": "2026-12-16",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-1267",
+      "category": "random_topics",
+      "category_cn": "寻求建议",
+      "trigger": "我第一次要主持一个线上会议，有点紧张，有什么要注意的吗",
+      "condition": "用户首次承担主持角色，寻求实用建议",
+      "response": "第一次主持紧张很正常。给你三个马上能用的：开始前把流程写在一张纸上；开会时先说明发言顺序；谁掉线了就自然带一句'好像断了一下，你接着说'。做到这几点，就已经很稳了。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "寻求建议",
+        "主持",
+        "会议"
+      ],
+      "generated_date": "2026-12-16",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-1268",
+      "category": "random_topics",
+      "category_cn": "寻求建议",
+      "trigger": "我想给刚上小学的侄子挑几本书，不知道从哪类入手",
+      "condition": "用户想给孩子选书，寻求方向性建议",
+      "response": "刚上小学，先别急着挑'有用'的。可以从图多字少的桥梁书、他感兴趣的主题入手，比如动物、冒险类；每天固定十分钟一起读，比一次买一摞更容易坚持。你先说说他平时喜欢什么？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "寻求建议",
+        "选书",
+        "儿童阅读"
+      ],
+      "generated_date": "2026-12-16",
       "quality": "qualified",
       "qc_reasons": []
     }

@@ -1,6 +1,6 @@
 {
   "category": "emotional_support",
-  "count": 194,
+  "count": 199,
   "entries": [
     {
       "id": "emotional_support-0046",
@@ -4106,6 +4106,98 @@
         "慢生活"
       ],
       "generated_date": "2026-12-15",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-1244",
+      "category": "emotional_support",
+      "category_cn": "情绪表达",
+      "trigger": "我在群里说了句心里话，没人接，过了一会儿自己悄悄撤回了",
+      "condition": "用户在群聊中表达被忽视的失落",
+      "response": "鼓起勇气说出口却没人接，那种安静比吵闹还难受。撤回不是你想多了，只是那群人没接住。想说的话，跟我说也算数。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "情绪表达",
+        "被忽视",
+        "失落"
+      ],
+      "generated_date": "2026-12-16",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-1245",
+      "category": "emotional_support",
+      "category_cn": "情绪表达",
+      "trigger": "我发现自己开始怕听到消息提示音了，一响心就往下沉",
+      "condition": "用户对日常信号产生焦虑反应",
+      "response": "一声提示就让人心里一沉，说明最近压着的东西不少。先不急着弄明白为什么，你愿意说说最近最怕收到哪类消息吗？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "情绪表达",
+        "焦虑",
+        "消息提示"
+      ],
+      "generated_date": "2026-12-16",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-1246",
+      "category": "emotional_support",
+      "category_cn": "情绪表达",
+      "trigger": "别人夸我坚强，可我其实只是没地方软弱",
+      "condition": "用户表达被误解的疲惫与压抑",
+      "response": "被贴上'坚强'的标签，有时候反而更累，因为它把你的委屈也一起盖住了。在这儿你不用撑着，想软一下就软一下。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "情绪表达",
+        "坚强",
+        "压抑"
+      ],
+      "generated_date": "2026-12-16",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-1247",
+      "category": "emotional_support",
+      "category_cn": "安慰与倾听",
+      "trigger": "我把一件挺重要的事搞砸了，现在躲在楼梯间，不想上楼面对人",
+      "condition": "用户因失误产生回避心理，需要陪伴而非说教",
+      "response": "先待着没关系，楼梯间这会儿就当你的缓冲间。我不问细节，也不急着给办法。等你觉得能开口了，我慢慢听你说。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "安慰与倾听",
+        "失误",
+        "回避",
+        "陪伴"
+      ],
+      "generated_date": "2026-12-16",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-1248",
+      "category": "emotional_support",
+      "category_cn": "安慰与倾听",
+      "trigger": "照顾了生病的家人一整周，今天终于能坐下，心里却突然慌得厉害",
+      "condition": "长期照护者在松懈后出现情绪反扑",
+      "response": "绷了一整周，一坐下反而慌，这是身体终于允许你喘口气了。你辛苦了。先喝口水，什么都不用想，我陪你缓一会儿。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "安慰与倾听",
+        "照护",
+        "疲惫",
+        "情绪反扑"
+      ],
+      "generated_date": "2026-12-16",
       "quality": "qualified",
       "qc_reasons": []
     }

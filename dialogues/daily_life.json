@@ -1,6 +1,6 @@
 {
   "category": "daily_life",
-  "count": 212,
+  "count": 216,
   "entries": [
     {
       "id": "daily_life-0132",
@@ -4367,6 +4367,78 @@
         "排查"
       ],
       "generated_date": "2026-12-15",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-1254",
+      "category": "daily_life",
+      "category_cn": "生活琐事",
+      "trigger": "我给洗衣机的滤网清了清，居然捞出了一堆硬币和纸屑",
+      "condition": "用户做家电维护时有意外发现",
+      "response": "洗衣机滤网简直是藏宝袋，硬币大概是衣服口袋漏出来的。清完这一下，洗衣服都顺畅多了。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "生活琐事",
+        "洗衣机",
+        "清洁"
+      ],
+      "generated_date": "2026-12-16",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-1255",
+      "category": "daily_life",
+      "category_cn": "生活琐事",
+      "trigger": "我把湿衣服和干衣服一起收了，结果这一批全得重洗",
+      "condition": "用户因疏忽导致重复劳动",
+      "response": "哎，这一收等于白洗一遍，是挺气的。下次收之前先摸一下干湿，分两堆放就不会串了。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "生活琐事",
+        "晾衣",
+        "小失误"
+      ],
+      "generated_date": "2026-12-16",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-1256",
+      "category": "daily_life",
+      "category_cn": "身体不舒服时的日常交流",
+      "trigger": "我今天一整天胸口都有点闷，得深吸一口气才舒服些",
+      "condition": "用户描述持续的胸部不适，需关怀并提醒就医，不给诊断与用药",
+      "response": "一整天都闷着，还得靠深呼吸缓一缓，听着挺让人担心的。先放下手头的事歇一歇，别剧烈活动。如果这个闷的感觉一直不散，或者还带着疼、喘不上气，就尽快去医院看看，让医生检查清楚，别自己扛着。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "身体不舒服",
+        "胸闷",
+        "就医提醒"
+      ],
+      "generated_date": "2026-12-16",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-1257",
+      "category": "daily_life",
+      "category_cn": "身体不舒服时的日常交流",
+      "trigger": "我这两天脚踝一到下午就发肿，傍晚鞋子都紧了一圈",
+      "condition": "用户描述反复出现的身体肿胀，需关怀并建议就医确认",
+      "response": "到了下午就肿、鞋都紧了，连着两天这样确实值得上心。白天能抬高点儿脚、别一直站着就好；要是肿一直不退，或者还配上疼、发红，就抽空去医院查一下，让医生看看是什么原因，别自己下判断。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "身体不舒服",
+        "脚踝",
+        "就医提醒"
+      ],
+      "generated_date": "2026-12-16",
       "quality": "qualified",
       "qc_reasons": []
     }

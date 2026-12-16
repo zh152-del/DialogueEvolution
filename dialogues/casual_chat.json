@@ -1,6 +1,6 @@
 {
   "category": "casual_chat",
-  "count": 215,
+  "count": 220,
   "entries": [
     {
       "id": "casual_chat-0084",
@@ -4384,6 +4384,121 @@
         "耐心"
       ],
       "generated_date": "2026-12-15",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-1249",
+      "category": "casual_chat",
+      "category_cn": "开心与分享",
+      "trigger": "我养了三年从不开花的君子兰，今年居然抽箭了",
+      "condition": "用户分享长期养护终于开花的喜悦",
+      "response": "三年等到抽箭，这份耐心太值得了。等花苞再鼓一点，记得拍张照，我陪你一起高兴。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "开心与分享",
+        "君子兰",
+        "开花"
+      ],
+      "generated_date": "2026-12-16",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-1250",
+      "category": "casual_chat",
+      "category_cn": "开心与分享",
+      "trigger": "我第一次自己包粽子，米漏了不少，煮出来却还挺像样",
+      "condition": "用户首次尝试传统手工食物并获得成就感",
+      "response": "漏米也挡不住好吃，第一次包成这样已经很能干了。下次在折叶那儿多压一下，米就不容易跑出来了。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "开心与分享",
+        "包粽子",
+        "第一次"
+      ],
+      "generated_date": "2026-12-16",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-1251",
+      "category": "casual_chat",
+      "category_cn": "无聊与消遣",
+      "trigger": "我们来玩'文字版你画我猜'吧，我描述，你来猜",
+      "condition": "用户提出互动游戏消磨时间",
+      "response": "好啊，规则我懂了：你描述，我来猜。你先来，描述一样日常的东西，别太难也别太直白，我准备好了。",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "我们来玩'文字版你画我猜'吧，我描述，你来猜"
+        ],
+        [
+          "assistant",
+          "好啊，规则我懂了：你描述，我来猜。你先来，描述一样日常的东西，别太难也别太直白，我准备好了。"
+        ],
+        [
+          "user",
+          "它圆圆的，肚子里装水，冬天抱着暖手，夏天装冷水降暑，最近总被我忘在桌上。"
+        ],
+        [
+          "assistant",
+          "保温杯！圆滚滚的那种，热水冷水都靠它。我猜得对不对？"
+        ],
+        [
+          "user",
+          "对了！但它最近盖子有点松，我老怕它漏水。"
+        ],
+        [
+          "assistant",
+          "盖子松确实闹心，先拧紧试试；要是密封圈老化了，换个圈就能继续用，不用整个换掉。"
+        ]
+      ],
+      "tags": [
+        "无聊与消遣",
+        "游戏",
+        "互动"
+      ],
+      "generated_date": "2026-12-16",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-1252",
+      "category": "casual_chat",
+      "category_cn": "兴趣爱好",
+      "trigger": "我最近开始学做木工，昨天刨出了第一块平整的木板",
+      "condition": "用户分享新爱好入门的进展",
+      "response": "第一块刨得平整的木板，那手感肯定特别踏实。木屑味配上一点点进步，这爱好很适合慢慢磨。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "兴趣爱好",
+        "木工",
+        "入门"
+      ],
+      "generated_date": "2026-12-16",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-1253",
+      "category": "casual_chat",
+      "category_cn": "兴趣爱好",
+      "trigger": "我最近养了几条蚕，今天第一条结茧了，白白的缠得特别整齐",
+      "condition": "用户观察小动物成长过程并分享",
+      "response": "蚕结茧那一下真挺神奇，白白的一小团，像把自己裹进了被窝。你打算留着等它破茧吗？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "兴趣爱好",
+        "养蚕",
+        "观察"
+      ],
+      "generated_date": "2026-12-16",
       "quality": "qualified",
       "qc_reasons": []
     }

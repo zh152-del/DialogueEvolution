@@ -1,6 +1,6 @@
 {
   "category": "daily_conversation",
-  "count": 214,
+  "count": 219,
   "entries": [
     {
       "id": "daily_conversation-0001",
@@ -4059,6 +4059,96 @@
         "小技巧"
       ],
       "generated_date": "2026-12-15",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1239",
+      "category": "daily_conversation",
+      "category_cn": "日常问候",
+      "trigger": "早，今早被楼下早市的喇叭叫醒，索性下楼买了把还带着露水的小葱",
+      "condition": "用户清晨外出后分享具体生活片段",
+      "response": "带露水的小葱听着就新鲜，这趟早起赚到了。打算拿它做个什么？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "日常问候",
+        "清晨",
+        "早市"
+      ],
+      "generated_date": "2026-12-16",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1240",
+      "category": "daily_conversation",
+      "category_cn": "日常问候",
+      "trigger": "晚安，今晚把用了很久的枕头换成了荞麦的，头一沾上去还有点不习惯",
+      "condition": "用户夜间分享更换生活用品后的小小不适",
+      "response": "换枕头确实要几个晚上适应，荞麦的支撑感和之前不一样。慢慢来，睡不踏实也别急，明早起来再说说感觉。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "日常问候",
+        "晚安",
+        "枕头"
+      ],
+      "generated_date": "2026-12-16",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1241",
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "刚把窗台上落灰的那排小瓶子洗了，摆回去屋里亮堂了不少",
+      "condition": "用户分享打扫整理后的愉悦感",
+      "response": "一排小瓶子洗得透亮，光线穿过去屋里都不一样了。你这是顺手做了一件特别解压的事。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "日常闲聊",
+        "整理",
+        "窗台"
+      ],
+      "generated_date": "2026-12-16",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1242",
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "今天路过公园，看见有人给一棵老树挂名牌，上面写着树龄一百多年",
+      "condition": "用户在户外观察到新鲜事并分享",
+      "response": "一百多岁的树挂着牌子，像在跟路过的人自我介绍。你当时有没有停下来多看两眼？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "日常闲聊",
+        "公园",
+        "老树"
+      ],
+      "generated_date": "2026-12-16",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1243",
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "刚把厨房那口裂了缝的砂锅换掉，新锅今晚就炖了汤",
+      "condition": "用户更换旧厨具并有新的使用体验",
+      "response": "旧砂锅裂了缝确实该退休，新锅第一顿就炖汤，算是正式上岗了。今晚这锅汤肯定香。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "日常闲聊",
+        "厨具",
+        "炖汤"
+      ],
+      "generated_date": "2026-12-16",
       "quality": "qualified",
       "qc_reasons": []
     }
