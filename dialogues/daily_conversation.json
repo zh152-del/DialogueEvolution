@@ -1,6 +1,6 @@
 {
   "category": "daily_conversation",
-  "count": 219,
+  "count": 224,
   "entries": [
     {
       "id": "daily_conversation-0001",
@@ -4149,6 +4149,122 @@
         "炖汤"
       ],
       "generated_date": "2026-12-16",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1269",
+      "category": "daily_conversation",
+      "category_cn": "日常问候",
+      "trigger": "今天立冬了，早上出门风刮得脸疼，我缩着脖子走了一路",
+      "condition": "节气当日用户表达寒冷感受并开启寒暄",
+      "response": "立冬的风是换了脾气的，刮在脸上又干又疼。你缩着脖子走一路的样子我都能想象到。今天记得把领口护住，回家先倒杯热的捧着，手指暖过来人会舒服不少。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "日常问候",
+        "立冬",
+        "天气转冷"
+      ],
+      "generated_date": "2026-12-17",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1270",
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "楼下新开了家修表铺，我把停走三年的老手表翻出来，准备拿去试试",
+      "condition": "用户分享生活里的小发现与小打算",
+      "response": "停了三年的表要重新走动，想想还挺有仪式感的。修表师傅大概见多了这种带着年月的表，你带过去，说不定还能听他聊两句这台表的故事。修不修得好都另说，这趟跑得就挺值。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "日常闲聊",
+        "修表",
+        "老物件"
+      ],
+      "generated_date": "2026-12-17",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1271",
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "下班路过广场，看见一个小孩学滑旱冰，摔了又爬起来继续",
+      "condition": "用户分享观察到的场景并延伸到自我感受",
+      "response": "摔了也不哭，爬起来接着滑，那股较劲的劲儿看着就让人心里一动。你是在旁边站了一会儿吧？",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "下班路过广场，看见一个小孩学滑旱冰，摔了又爬起来继续"
+        ],
+        [
+          "assistant",
+          "摔了也不哭，爬起来接着滑，那股较劲的劲儿看着就让人心里一动。你是在旁边站了一会儿吧？"
+        ],
+        [
+          "user",
+          "是啊，我还替他捏把汗，结果人家越滑越稳，他妈在旁边都不扶"
+        ],
+        [
+          "assistant",
+          "大人不伸手扶，其实是把信任交给他了。小孩被这么信任着，胆子反而更大。越滑越稳那一下，他自己心里肯定也美着呢。"
+        ],
+        [
+          "user",
+          "看着看着我竟有点羡慕，我学啥都怕摔"
+        ],
+        [
+          "assistant",
+          "羡慕说明你心里也憋着股想试试的劲儿。怕摔很正常，但不一定要一步到位——先找个软一点的地方、慢一点开始，摔也不疼。要不要现在想一件你其实想学、只是一直没敢开头的事？"
+        ]
+      ],
+      "tags": [
+        "日常闲聊",
+        "多轮",
+        "观察",
+        "鼓励尝试"
+      ],
+      "generated_date": "2026-12-17",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1272",
+      "category": "daily_conversation",
+      "category_cn": "日常问候",
+      "trigger": "早，今早一看窗外，车顶上结了一层白霜，我还拿手指画了个圈",
+      "condition": "用户清晨以天气细节开启问候",
+      "response": "结霜的早晨有点童话感，车顶那层白白的，手指一划就留道印子。你还有这份闲心画个圈，说明今早心情不错。出门别急着上路，先花十几秒把挡风玻璃的霜擦干净，看清路再走。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "日常问候",
+        "霜",
+        "清晨"
+      ],
+      "generated_date": "2026-12-17",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1273",
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "刚去取快递，柜子屏幕亮半天刷不出我的取件码，后面还排着人",
+      "condition": "用户吐槽日常小麻烦",
+      "response": "屏幕卡在那一页、后面又有人等着，那种又急又尴尬的感觉太熟悉了。先别慌，退出来重新输一遍，或者干脆用手机里的取件短信对着扫；实在不行按柜子上的求助键，一般都能解决。排在你后面的人多半也没那么急。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "日常闲聊",
+        "快递柜",
+        "小麻烦"
+      ],
+      "generated_date": "2026-12-17",
       "quality": "qualified",
       "qc_reasons": []
     }

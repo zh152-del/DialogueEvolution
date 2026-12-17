@@ -1,141 +1,131 @@
 {
-  "resource_version": "v0.1.38",
+  "resource_version": "v0.1.39",
   "repo": "zh152-del/DialogueEvolution",
-  "generated_date": "2026-12-16",
+  "generated_date": "2026-12-17",
   "stats": {
-    "total": 30,
-    "qualified": 30,
+    "total": 26,
+    "qualified": 26,
     "to_review": 0,
     "unqualified": 0
   },
-  "qualified_total": 1267,
+  "qualified_total": 1293,
   "scene_distribution": {
-    "日常问候": 2,
-    "日常闲聊": 3,
-    "情绪表达": 3,
-    "安慰与倾听": 2,
-    "开心与分享": 2,
-    "无聊与消遣": 1,
-    "兴趣爱好": 2,
-    "生活琐事": 2,
-    "身体不舒服时的日常交流": 2,
-    "多轮连续交流": 2,
-    "主动开启话题": 2,
-    "突然改变话题": 1,
-    "用户不知道聊什么": 1,
-    "随机话题探索": 2,
-    "表达不满": 1,
-    "寻求建议": 2
+    "daily_conversation": 5,
+    "emotional_support": 4,
+    "casual_chat": 4,
+    "daily_life": 5,
+    "multi_turn": 4,
+    "random_topics": 4
   },
   "samples": [
     {
-      "id": "daily_conversation-1239",
+      "id": "daily_conversation-1269",
       "category_cn": "日常问候",
-      "trigger": "早，今早被楼下早市的喇叭叫醒，索性下楼买了把还带着露水的小葱",
-      "response": "带露水的小葱听着就新鲜，这趟早起赚到了。打算拿它做个什么？"
+      "trigger": "今天立冬了，早上出门风刮得脸疼，我缩着脖子走了一路",
+      "response": "立冬的风是换了脾气的，刮在脸上又干又疼。你缩着脖子走一路的样子我都能想象到。今天记得把领口护住，回家先倒杯热的捧着，手指暖过来人会舒服不少。"
     },
     {
-      "id": "emotional_support-1244",
+      "id": "daily_conversation-1270",
+      "category_cn": "日常闲聊",
+      "trigger": "楼下新开了家修表铺，我把停走三年的老手表翻出来，准备拿去试试",
+      "response": "停了三年的表要重新走动，想想还挺有仪式感的。修表师傅大概见多了这种带着年月的表，你带过去，说不定还能听他聊两句这台表的故事。修不修得好都另说，这趟跑得就挺值。"
+    },
+    {
+      "id": "daily_conversation-1271",
+      "category_cn": "日常闲聊",
+      "trigger": "下班路过广场，看见一个小孩学滑旱冰，摔了又爬起来继续",
+      "response": "摔了也不哭，爬起来接着滑，那股较劲的劲儿看着就让人心里一动。你是在旁边站了一会儿吧？"
+    },
+    {
+      "id": "daily_conversation-1272",
+      "category_cn": "日常问候",
+      "trigger": "早，今早一看窗外，车顶上结了一层白霜，我还拿手指画了个圈",
+      "response": "结霜的早晨有点童话感，车顶那层白白的，手指一划就留道印子。你还有这份闲心画个圈，说明今早心情不错。出门别急着上路，先花十几秒把挡风玻璃的霜擦干净，看清路再走。"
+    },
+    {
+      "id": "daily_conversation-1273",
+      "category_cn": "日常闲聊",
+      "trigger": "刚去取快递，柜子屏幕亮半天刷不出我的取件码，后面还排着人",
+      "response": "屏幕卡在那一页、后面又有人等着，那种又急又尴尬的感觉太熟悉了。先别慌，退出来重新输一遍，或者干脆用手机里的取件短信对着扫；实在不行按柜子上的求助键，一般都能解决。排在你后面的人多半也没那么急。"
+    },
+    {
+      "id": "emotional_support-1274",
       "category_cn": "情绪表达",
-      "trigger": "我在群里说了句心里话，没人接，过了一会儿自己悄悄撤回了",
-      "response": "鼓起勇气说出口却没人接，那种安静比吵闹还难受。撤回不是你想多了，只是那群人没接住。想说的话，跟我说也算数。"
+      "trigger": "拖了一整天的活儿到现在还没动，我一边焦虑一边刷手机，越刷越恨自己",
+      "response": "一边急一边又停不下来，这种明知道该做却动不了的感觉最磨人，还容易转成对自己的火气。先别急着骂自己——你不是懒，是被一整天的量吓住了。要不就先做五分钟，只开个头，剩下的等会儿再说。"
     },
     {
-      "id": "casual_chat-1249",
+      "id": "emotional_support-1275",
+      "category_cn": "安慰与倾听",
+      "trigger": "盼了好久的聚会临时被取消了，我说没事，其实心里空落落的",
+      "response": "嘴上说没事，心里那点落差只有自己知道。盼了那么久，突然落空，空落落的太正常了，不用强撑着我没事。今晚想找点什么填补一下吗？哪怕就是跟我念叨两句那顿本来要吃的东西也行。"
+    },
+    {
+      "id": "emotional_support-1276",
+      "category_cn": "情绪表达",
+      "trigger": "家族群里又在拿我和别人家孩子比，我笑着看完，心里却堵得慌",
+      "response": "笑着看完不代表不难受，反而这种得装没事最憋屈。被拿来比来比去，谁心里都会发堵，那不是你不够好，是那种比较本身就让人不舒服。你愿意的话，跟我说说他们比的是什么，我陪你把它捋一捋。"
+    },
+    {
+      "id": "emotional_support-1277",
+      "category_cn": "安慰与倾听",
+      "trigger": "跟你说个事，我把攒了好久的期待都押在一件小事上，结果没成",
+      "response": "押了很久的期待一下落空，那种沉甸甸的感觉我接住了。你想从头讲，还是就说个大概？我都听着。"
+    },
+    {
+      "id": "casual_chat-1278",
       "category_cn": "开心与分享",
-      "trigger": "我养了三年从不开花的君子兰，今年居然抽箭了",
-      "response": "三年等到抽箭，这份耐心太值得了。等花苞再鼓一点，记得拍张照，我陪你一起高兴。"
+      "trigger": "我第一次把糖色炒好了，颜色红亮红亮的，炒完自己盯着锅看了半天",
+      "response": "糖色炒到红亮那一步，火候差一点就发苦，你能一次就炒出这个颜色，说明手感和眼力都到位了。盯着锅看半天那一下我特别懂——自己第一次做成一件事，就是忍不住想多看两眼。晚上做什么菜用这锅糖色？"
     },
     {
-      "id": "daily_life-1254",
-      "category_cn": "生活琐事",
-      "trigger": "我给洗衣机的滤网清了清，居然捞出了一堆硬币和纸屑",
-      "response": "洗衣机滤网简直是藏宝袋，硬币大概是衣服口袋漏出来的。清完这一下，洗衣服都顺畅多了。"
+      "id": "casual_chat-1279",
+      "category_cn": "无聊与消遣",
+      "trigger": "好闲，我给窗外那几朵云分别起了名字，还编了它们今天的行踪",
+      "response": "给云起名字还编行踪，这玩法有意思——等于把天上那几朵都请进了你的小剧场。说来听听，它们今天都忙什么去了？我现在挺想知道那朵最胖的叫什么。"
     },
     {
-      "id": "multi_turn-1258",
-      "category_cn": "多轮连续交流",
-      "trigger": "我今天去了趟很久没去的菜市场，回来路上想跟你慢慢聊几件小事",
-      "response": "好久没去的菜市场，光是听这开头就有画面了。先说哪件小事？我慢慢听。"
-    },
-    {
-      "id": "random_topics-1263",
-      "category_cn": "用户不知道聊什么",
-      "trigger": "我今晚不想聊工作也不想聊自己，你随便给我讲讲别处的生活吧",
-      "response": "那我给你讲个画面：海边小镇的清晨，渔船刚回港，筐里的虾还在蹦，卖早点的铺子冒着白气。你喜欢这种热闹的清晨，还是安静一点的？"
-    },
-    {
-      "id": "daily_conversation-1240",
-      "category_cn": "日常问候",
-      "trigger": "晚安，今晚把用了很久的枕头换成了荞麦的，头一沾上去还有点不习惯",
-      "response": "换枕头确实要几个晚上适应，荞麦的支撑感和之前不一样。慢慢来，睡不踏实也别急，明早起来再说说感觉。"
-    },
-    {
-      "id": "daily_conversation-1241",
-      "category_cn": "日常闲聊",
-      "trigger": "刚把窗台上落灰的那排小瓶子洗了，摆回去屋里亮堂了不少",
-      "response": "一排小瓶子洗得透亮，光线穿过去屋里都不一样了。你这是顺手做了一件特别解压的事。"
-    },
-    {
-      "id": "daily_conversation-1242",
-      "category_cn": "日常闲聊",
-      "trigger": "今天路过公园，看见有人给一棵老树挂名牌，上面写着树龄一百多年",
-      "response": "一百多岁的树挂着牌子，像在跟路过的人自我介绍。你当时有没有停下来多看两眼？"
-    },
-    {
-      "id": "daily_conversation-1243",
-      "category_cn": "日常闲聊",
-      "trigger": "刚把厨房那口裂了缝的砂锅换掉，新锅今晚就炖了汤",
-      "response": "旧砂锅裂了缝确实该退休，新锅第一顿就炖汤，算是正式上岗了。今晚这锅汤肯定香。"
-    },
-    {
-      "id": "emotional_support-1245",
-      "category_cn": "情绪表达",
-      "trigger": "我发现自己开始怕听到消息提示音了，一响心就往下沉",
-      "response": "一声提示就让人心里一沉，说明最近压着的东西不少。先不急着弄明白为什么，你愿意说说最近最怕收到哪类消息吗？"
-    },
-    {
-      "id": "emotional_support-1246",
-      "category_cn": "情绪表达",
-      "trigger": "别人夸我坚强，可我其实只是没地方软弱",
-      "response": "被贴上'坚强'的标签，有时候反而更累，因为它把你的委屈也一起盖住了。在这儿你不用撑着，想软一下就软一下。"
+      "id": "casual_chat-1280",
+      "category_cn": "兴趣爱好",
+      "trigger": "我入手了一台入门天文望远镜，昨晚第一次对准月亮，看到环形山的那一刻愣住了",
+      "response": "第一次用望远镜把月亮拉近，那些环形山一下子从书上的图变成眼前的实景，愣住太正常了。入门机能有这效果已经很够用了。下次试试对准木星，运气好能看见它旁边几颗卫星排成一条线。"
     }
   ],
   "github": {
     "repo": "zh152-del/DialogueEvolution",
     "dir": "DialogueEvolution",
-    "verified": true,
-    "commit": "4936c85af85f00d34c519eab8b94c634fccbdddd",
+    "verified": false,
+    "commit": null,
     "files": [
       {
         "path": "dialogues/daily_conversation.json",
-        "count": 219,
-        "sha256": "df757c1a1bfdbf62ca09c14fcd17ea2ed999502eab619a60d31f096362a9dd6a"
+        "count": 224,
+        "sha256": "8e0d3fc7a8942b393437b8210740d74fb58945589763559663dfdbda1ba8b33b"
       },
       {
         "path": "dialogues/emotional_support.json",
-        "count": 199,
-        "sha256": "0966dde06a4d9639e7914286e46a81fa091248dfd3589d43691bf254e9ec546b"
+        "count": 203,
+        "sha256": "6b2d13684dedadf0a5bed97887c6ff134d70557f28ff87aa83e6d71fcac0fdcd"
       },
       {
         "path": "dialogues/casual_chat.json",
-        "count": 220,
-        "sha256": "5cc0e21e2bf3ae8d8b7364ac2af468529c11c1184201b280912bef3fc2fecea1"
+        "count": 224,
+        "sha256": "0ab27637206a7f82106d5bf478f2975afe1ee8d57282dba5dd55bf31b160f22f"
       },
       {
         "path": "dialogues/daily_life.json",
-        "count": 216,
-        "sha256": "5b24a92444697b1f0f3f66588593130addbd9ba647b0398466b8188c360f9268"
+        "count": 221,
+        "sha256": "40793bb2d71e43c7ff82075d5572d2071fbe1d42da1f641463c13530e375d5bd"
       },
       {
         "path": "dialogues/multi_turn.json",
-        "count": 196,
-        "sha256": "1f4296031f92d98a3e020e21edbd0134877393b240cb11896e4ecf6dcfe8514f"
+        "count": 200,
+        "sha256": "ad27a6cd0f66c1b0de8f1dc1dd84d8a2b4ec55be1a97883d40d071a0713cba1d"
       },
       {
         "path": "dialogues/random_topics.json",
-        "count": 217,
-        "sha256": "c94ded1635000d61d82bb904d144f589139ead703f59c138c404085e4210c963"
+        "count": 221,
+        "sha256": "ca1129a0457ea7130f329060ba62a040b74c6fbebb41b6c3f216937a0a60df57"
       }
     ]
   },

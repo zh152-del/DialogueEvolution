@@ -1,6 +1,6 @@
 {
   "category": "casual_chat",
-  "count": 220,
+  "count": 224,
   "entries": [
     {
       "id": "casual_chat-0084",
@@ -4499,6 +4499,107 @@
         "观察"
       ],
       "generated_date": "2026-12-16",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-1278",
+      "category": "casual_chat",
+      "category_cn": "开心与分享",
+      "trigger": "我第一次把糖色炒好了，颜色红亮红亮的，炒完自己盯着锅看了半天",
+      "condition": "用户分享烹饪上的小成就",
+      "response": "糖色炒到红亮那一步，火候差一点就发苦，你能一次就炒出这个颜色，说明手感和眼力都到位了。盯着锅看半天那一下我特别懂——自己第一次做成一件事，就是忍不住想多看两眼。晚上做什么菜用这锅糖色？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "开心与分享",
+        "烹饪",
+        "糖色",
+        "成就感"
+      ],
+      "generated_date": "2026-12-17",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-1279",
+      "category": "casual_chat",
+      "category_cn": "无聊与消遣",
+      "trigger": "好闲，我给窗外那几朵云分别起了名字，还编了它们今天的行踪",
+      "condition": "用户在无聊中发起轻松互动",
+      "response": "给云起名字还编行踪，这玩法有意思——等于把天上那几朵都请进了你的小剧场。说来听听，它们今天都忙什么去了？我现在挺想知道那朵最胖的叫什么。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "无聊与消遣",
+        "云",
+        "想象",
+        "互动"
+      ],
+      "generated_date": "2026-12-17",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-1280",
+      "category": "casual_chat",
+      "category_cn": "兴趣爱好",
+      "trigger": "我入手了一台入门天文望远镜，昨晚第一次对准月亮，看到环形山的那一刻愣住了",
+      "condition": "用户分享新爱好中的惊喜发现",
+      "response": "第一次用望远镜把月亮拉近，那些环形山一下子从书上的图变成眼前的实景，愣住太正常了。入门机能有这效果已经很够用了。下次试试对准木星，运气好能看见它旁边几颗卫星排成一条线。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "兴趣爱好",
+        "天文",
+        "望远镜",
+        "月亮"
+      ],
+      "generated_date": "2026-12-17",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-1281",
+      "category": "casual_chat",
+      "category_cn": "开心与分享",
+      "trigger": "跟你说个开心事：我养了半年的那盆琴叶榕，今天终于冒了一片新叶",
+      "condition": "用户分享养植物取得进展的喜悦",
+      "response": "养了半年终于等到一片新叶，那种它终于回应我了的感觉，养植物的人都懂。新叶是卷着的还是已经展开了？",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "跟你说个开心事：我养了半年的那盆琴叶榕，今天终于冒了一片新叶"
+        ],
+        [
+          "assistant",
+          "养了半年终于等到一片新叶，那种它终于回应我了的感觉，养植物的人都懂。新叶是卷着的还是已经展开了？"
+        ],
+        [
+          "user",
+          "还卷着呢，绿得发亮，摸上去滑滑的"
+        ],
+        [
+          "assistant",
+          "卷着的新叶是最嫩的时候，等它慢慢展开，面积会大得让你吃惊。你这半年没少操心吧？"
+        ],
+        [
+          "user",
+          "可不是，浇多了怕烂根，浇少了怕干死，天天看它"
+        ],
+        [
+          "assistant",
+          "天天盯着一盆植物看，听着像受罪，其实你心里是乐在其中的。这片新叶就是对你这半年细心最好的回礼。再过一阵子，说不定它一口气冒两片给你看。"
+        ]
+      ],
+      "tags": [
+        "开心与分享",
+        "多轮",
+        "植物",
+        "新叶"
+      ],
+      "generated_date": "2026-12-17",
       "quality": "qualified",
       "qc_reasons": []
     }

@@ -1,6 +1,6 @@
 {
   "category": "random_topics",
-  "count": 217,
+  "count": 221,
   "entries": [
     {
       "id": "random_topics-0210",
@@ -4419,6 +4419,81 @@
         "儿童阅读"
       ],
       "generated_date": "2026-12-16",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-1291",
+      "category": "random_topics",
+      "category_cn": "用户不知道聊什么",
+      "trigger": "今天话到嘴边又咽回去了，算了，你给我出个能聊十分钟的题目",
+      "condition": "用户想聊天但缺乏话题",
+      "response": "行，给你一个：如果明天突然多出一整天假、哪儿也去不了，你最想在家把哪件一直想做又没空做的事做完？慢慢说，我听着。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "随机话题",
+        "话到嘴边",
+        "假期想象"
+      ],
+      "generated_date": "2026-12-17",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-1292",
+      "category": "random_topics",
+      "category_cn": "用户表达不满",
+      "trigger": "我明明提前预约了，到店却被告知预约不算数，现场重新排队",
+      "condition": "用户遭遇预约未被兑现的不满",
+      "response": "约好了还不算数，这事儿放谁身上都窝火——你守时守信，结果被一句重新排队打发了。要是不赶时间，可以客气但明确地问一句预约是怎么安排的；赶时间的话，直接换个地方也别跟自己较劲。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "表达不满",
+        "预约",
+        "排队",
+        "维权"
+      ],
+      "generated_date": "2026-12-17",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-1293",
+      "category": "random_topics",
+      "category_cn": "寻求建议",
+      "trigger": "同事离职了，我想送个告别小礼物，但又怕太隆重显得尴尬，怎么处理合适",
+      "condition": "用户就送礼分寸寻求建议",
+      "response": "告别礼物讲究个轻重点到为止。太贵反而让人有负担，太随意又像走过场。送个小而实用的——比如一本不错的笔记本、一份她爱喝的茶，附一句合作愉快、常联系就刚刚好。关键是那份心意，不在价钱。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "寻求建议",
+        "送礼",
+        "同事离职",
+        "分寸"
+      ],
+      "generated_date": "2026-12-17",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-1294",
+      "category": "random_topics",
+      "category_cn": "随机话题探索",
+      "trigger": "突然好奇：为什么老式的搪瓷缸子，现在又有人开始用了",
+      "condition": "用户抛出随机好奇话题",
+      "response": "搪瓷缸子这波回潮挺有意思——它结实、好洗、摔不坏，还带着股子旧时光的踏实感。现在的人用着它，像把日子过得慢一点、实在一点。你是不是也觉得那种厚实的搪瓷握着特别有分量？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "随机话题",
+        "搪瓷缸",
+        "怀旧",
+        "生活美学"
+      ],
+      "generated_date": "2026-12-17",
       "quality": "qualified",
       "qc_reasons": []
     }
