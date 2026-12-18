@@ -1,6 +1,6 @@
 {
   "category": "random_topics",
-  "count": 221,
+  "count": 226,
   "entries": [
     {
       "id": "random_topics-0210",
@@ -4494,6 +4494,96 @@
         "生活美学"
       ],
       "generated_date": "2026-12-17",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-1315",
+      "category": "random_topics",
+      "category_cn": "寻求建议",
+      "trigger": "给我推荐个能在通勤地铁上听完的播客类型",
+      "condition": "用户寻求通勤时收听的播客推荐",
+      "response": "通勤场景的话，推荐这几类：轻松的知识科普、故事讲述类、或者短的脱口秀，单集别太长，十几二十分钟刚好一站路。你平时偏好涨知识还是听故事？我再帮你缩到具体方向。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "寻求建议",
+        "播客",
+        "通勤"
+      ],
+      "generated_date": "2026-12-18",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-1316",
+      "category": "random_topics",
+      "category_cn": "随机话题探索",
+      "trigger": "突然好奇，为什么一到年末就特别想收拾屋子、断舍离",
+      "condition": "用户探索年末整理心理的随机话题",
+      "response": "大概是因为年末天然像个'结算点'，人想清掉旧的、轻装上阵。也可以理解成一种对掌控感的追求——外面事多，先把手边能管的收拾利索。你今年有想清掉的东西吗？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "随机话题探索",
+        "年末",
+        "整理"
+      ],
+      "generated_date": "2026-12-18",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-1317",
+      "category": "random_topics",
+      "category_cn": "表达不满",
+      "trigger": "我把几十条验证码短信翻出来删，删到一半界面卡住了",
+      "condition": "用户吐槽手机删除短信时卡顿",
+      "response": "这种时候最烦，明明是件小事却卡在那儿进退两难。你可以退出重进试试，或者直接按时间批量删最近的。要是手机存储快满了，也顺手清一下缓存，会顺畅很多。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "表达不满",
+        "手机",
+        "小烦恼"
+      ],
+      "generated_date": "2026-12-18",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-1318",
+      "category": "random_topics",
+      "category_cn": "寻求建议",
+      "trigger": "我想学做一道拿手菜在聚会时露一手，又怕翻车，给点建议",
+      "condition": "用户寻求聚会做拿手菜的建议",
+      "response": "露一手的话，选一道'看着高级、其实容错高'的菜最稳，比如红烧类的肉菜，火候差点也不至于没法吃。诀窍是先在家完整做两遍，摸清调料用量，聚会当天就从容了。你偏荤还是偏素？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "寻求建议",
+        "做饭",
+        "聚会"
+      ],
+      "generated_date": "2026-12-18",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-1324",
+      "category": "random_topics",
+      "category_cn": "不知道聊什么",
+      "trigger": "给我抛个话题吧，最好是那种能让人聊着聊着忘了时间的",
+      "condition": "用户不知道聊什么，希望抛个有趣话题",
+      "response": "那来个有意思的：如果你能把一天的某一小时'存'起来，攒到年底一次性花掉，你会存哪段时间？是清晨的安静，还是深夜的自由？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "不知道聊什么",
+        "话题",
+        "想象"
+      ],
+      "generated_date": "2026-12-18",
       "quality": "qualified",
       "qc_reasons": []
     }

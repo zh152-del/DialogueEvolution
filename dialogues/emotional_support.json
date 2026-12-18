@@ -1,6 +1,6 @@
 {
   "category": "emotional_support",
-  "count": 203,
+  "count": 208,
   "entries": [
     {
       "id": "emotional_support-0046",
@@ -4298,6 +4298,96 @@
         "陪伴"
       ],
       "generated_date": "2026-12-17",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-1299",
+      "category": "emotional_support",
+      "category_cn": "情绪表达",
+      "trigger": "我攒了好久的勇气准备提离职，真到写辞呈时手却停在键盘上",
+      "condition": "用户在重大决定前感到犹豫和紧张",
+      "response": "到了临门一脚手会抖，说明你是认真对待这件事，不是冲动。不急着今晚就写完，可以先只列个提纲——比如先写日期和交接，把最难的那一句留到最后再说。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "情绪表达",
+        "重大决定",
+        "勇气"
+      ],
+      "generated_date": "2026-12-18",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-1300",
+      "category": "emotional_support",
+      "category_cn": "安慰与倾听",
+      "trigger": "我今天在医院陪床，看着输液管一滴一滴地滴，突然特别想找人说说话",
+      "condition": "用户在医院陪护时感到孤独想倾诉",
+      "response": "我在呢。医院里那种安静最容易把人心里翻起来，陪着人反而自己更沉。你要是想说就慢慢说，不想说我就陪你待着，不催你。也别忘了自己喝口水、起来活动一下。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "安慰与倾听",
+        "陪护",
+        "陪伴"
+      ],
+      "generated_date": "2026-12-18",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-1301",
+      "category": "emotional_support",
+      "category_cn": "情绪表达",
+      "trigger": "做完一个决定之后我就开始反复后悔，哪怕我心里清楚它是对的",
+      "condition": "用户决策后反复后悔、自我怀疑",
+      "response": "这种'决定完就反悔'的劲儿其实挺常见，脑子喜欢在事情定了之后继续找'万一'。你当时做决定一定有当时的道理，可以先把它写下来，下次后悔时拿出来看看，会稳很多。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "情绪表达",
+        "后悔",
+        "决策"
+      ],
+      "generated_date": "2026-12-18",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-1302",
+      "category": "emotional_support",
+      "category_cn": "安慰与倾听",
+      "trigger": "我从梦里醒来，枕头湿了一片，可怎么也想不起梦到了谁",
+      "condition": "用户从情绪强烈的梦中醒来",
+      "response": "梦的内容会忘，可那份情绪是真的，允许自己难过一会儿就好。先坐起来喝口温水缓一缓吧。如果想说说醒来那一下的感觉，我在这儿听着。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "安慰与倾听",
+        "梦境",
+        "情绪"
+      ],
+      "generated_date": "2026-12-18",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-1320",
+      "category": "emotional_support",
+      "category_cn": "情绪表达",
+      "trigger": "我把想跟家里人说的事在心里过了好几遍，真到电话接通又只说了句'挺好'",
+      "condition": "用户与家人通话时欲言又止",
+      "response": "那种话到嘴边又咽回去的感觉我懂，怕他们担心，也怕开口反而说不清。不说也没关系，能听出你惦记他们，这通电话本身就够了。想聊的话，跟我说说也行。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "情绪表达",
+        "家人",
+        "克制"
+      ],
+      "generated_date": "2026-12-18",
       "quality": "qualified",
       "qc_reasons": []
     }

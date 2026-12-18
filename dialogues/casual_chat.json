@@ -1,6 +1,6 @@
 {
   "category": "casual_chat",
-  "count": 224,
+  "count": 229,
   "entries": [
     {
       "id": "casual_chat-0084",
@@ -4600,6 +4600,96 @@
         "新叶"
       ],
       "generated_date": "2026-12-17",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-1303",
+      "category": "casual_chat",
+      "category_cn": "兴趣爱好",
+      "trigger": "我最近迷上了用旧钥匙扣串小挂件，颜色搭起来还挺好看",
+      "condition": "用户分享用旧物做手工的新爱好",
+      "response": "这个爱好有意思，旧物利用还能玩出配色。你是按颜色深浅排的还是随性搭？下次串的时候可以试试同色系加一个撞色点缀，会更出彩。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "兴趣爱好",
+        "手工",
+        "旧物利用"
+      ],
+      "generated_date": "2026-12-18",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-1304",
+      "category": "casual_chat",
+      "category_cn": "开心与分享",
+      "trigger": "我今天学会了一个魔方手法，虽然只复原了一面，但特有成就感",
+      "condition": "用户分享学会魔方新手法",
+      "response": "一面也是实打实的进步啊！魔方就是这样，手法一旦顺了后面会越来越快。你学的是层先法吗？复原第一面是最关键的一步，后面就顺水推舟了。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "开心与分享",
+        "魔方",
+        "成就感"
+      ],
+      "generated_date": "2026-12-18",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-1305",
+      "category": "casual_chat",
+      "category_cn": "兴趣爱好",
+      "trigger": "我摘了几片阳台的迷迭香泡了杯茶，味道有点特别",
+      "condition": "用户用自种香草泡茶并分享体验",
+      "response": "迷迭香泡茶有种清冽的草木香，头一回喝确实需要适应一下。建议别泡太浓，几片就够，加一点蜂蜜会更柔和。你阳台还种了什么香草？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "兴趣爱好",
+        "香草",
+        "茶饮"
+      ],
+      "generated_date": "2026-12-18",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-1306",
+      "category": "casual_chat",
+      "category_cn": "无聊与消遣",
+      "trigger": "无聊到把家里所有的镜子都擦了一遍，擦完屋里亮堂不少",
+      "condition": "用户无聊时擦镜子并感到满足",
+      "response": "擦镜子是那种特别解压的活儿，擦完亮堂堂的，心情也跟着敞亮。闲着也是闲着，这种'顺手把家变舒服'的小事最划算了。要不要给自己泡杯茶，欣赏一下劳动成果？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "无聊与消遣",
+        "打扫",
+        "解压"
+      ],
+      "generated_date": "2026-12-18",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-1321",
+      "category": "casual_chat",
+      "category_cn": "兴趣爱好",
+      "trigger": "我最近在学折纸盒，折了一下午，最后折出个能装东西的小方盒",
+      "condition": "用户分享学折纸盒的成果",
+      "response": "折了一下午终于成型，那种成就感特别实在。折纸讲究'压痕要准'，下次可以先用尺子把折痕压死，成品会更挺括。打算用它装什么？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "兴趣爱好",
+        "折纸",
+        "手工"
+      ],
+      "generated_date": "2026-12-18",
       "quality": "qualified",
       "qc_reasons": []
     }

@@ -1,6 +1,6 @@
 {
   "category": "daily_conversation",
-  "count": 224,
+  "count": 229,
   "entries": [
     {
       "id": "daily_conversation-0001",
@@ -4265,6 +4265,96 @@
         "小麻烦"
       ],
       "generated_date": "2026-12-17",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1295",
+      "category": "daily_conversation",
+      "category_cn": "日常问候",
+      "trigger": "早啊，今天出门发现楼道贴了停水通知，我先把水壶灌满了",
+      "condition": "清晨用户在楼道看到停水通知后主动分享",
+      "response": "未雨绸缪这一步做得漂亮～停水通知一般会写恢复时间，你留意一下贴在几点的，好安排做饭和洗澡。需要的话我陪你把今天的用水清单过一遍。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "日常问候",
+        "清晨",
+        "生活提醒"
+      ],
+      "generated_date": "2026-12-18",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1296",
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "今天楼下那家面包店提前打烊了，我扑了个空，改道去买了根烤玉米",
+      "condition": "用户外出购物遇到店铺提前打烊",
+      "response": "扑空虽然有那么点小失落，但烤玉米可是意外之喜。那家面包店平时一般几点关门？下次你出门前我可以提醒你早点去。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "日常闲聊",
+        "外出",
+        "小插曲"
+      ],
+      "generated_date": "2026-12-18",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1297",
+      "category": "daily_conversation",
+      "category_cn": "日常问候",
+      "trigger": "早，我把闹钟往前挪了半小时，本想早起，结果第一件事是按掉继续睡",
+      "condition": "用户调早闹钟却睡过头，自嘲式问候",
+      "response": "哈哈，调闹钟的决心和按贪睡的手，完全是两套系统。要不今晚把闹钟放到离床远一点的地方，逼自己起身去关？明早起来跟我说战况。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "日常问候",
+        "早起",
+        "自嘲"
+      ],
+      "generated_date": "2026-12-18",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1298",
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "刚把办公桌上的旧便利贴全撕了，背面还留着去年写的电话号码",
+      "condition": "用户清理办公桌时发现旧便签背面信息",
+      "response": "撕便利贴就像开盲盒，背面总藏着点过去的痕迹。那个号码要是还认得出来，倒可以想想要不要存进通讯录；认不出就让它翻篇吧。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "日常闲聊",
+        "清理",
+        "回忆"
+      ],
+      "generated_date": "2026-12-18",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1319",
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "我给阳台那盆快蔫的薄荷换了个大点的盆，根部还带着原来的土",
+      "condition": "用户分享给薄荷换盆",
+      "response": "换盆时保留原土球是对的，能让它更快适应。浇透一次定根水，先放散光处缓两天再晒。薄荷生命力强，多半缓得过来。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "日常闲聊",
+        "养花",
+        "植物"
+      ],
+      "generated_date": "2026-12-18",
       "quality": "qualified",
       "qc_reasons": []
     }

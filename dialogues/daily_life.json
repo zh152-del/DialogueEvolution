@@ -1,6 +1,6 @@
 {
   "category": "daily_life",
-  "count": 221,
+  "count": 226,
   "entries": [
     {
       "id": "daily_life-0132",
@@ -4559,6 +4559,96 @@
         "厨房"
       ],
       "generated_date": "2026-12-17",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-1307",
+      "category": "daily_life",
+      "category_cn": "生活琐事",
+      "trigger": "我今天洗碗时发现洗碗机专用盐快用完了，得记着买",
+      "condition": "用户发现洗碗机耗材将用尽",
+      "response": "这个消耗品最好一次多囤一袋，省得用到一半断顿。你可以在手机备忘里记一笔，或者下次买洗涤块时顺手带上。要我帮你列个小采购清单吗？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "生活琐事",
+        "采购",
+        "家务"
+      ],
+      "generated_date": "2026-12-18",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-1308",
+      "category": "daily_life",
+      "category_cn": "身体不舒服",
+      "trigger": "我这两天一到晚上小腿就发沉，走了一天路有点酸胀",
+      "condition": "用户傍晚小腿酸胀发沉，询问日常应对",
+      "response": "走了一天路发沉酸胀，多数是累的，晚上可以把腿垫高一会儿，再用温热的水泡泡脚，帮着松一松。不过要是持续好几天不缓解，或者出现明显肿痛，建议尽早让医生看一下，别自己硬扛。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "身体不舒服",
+        "腿酸",
+        "关怀提醒"
+      ],
+      "generated_date": "2026-12-18",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-1309",
+      "category": "daily_life",
+      "category_cn": "生活琐事",
+      "trigger": "家里的指甲刀钝了，剪指甲总剪出毛边",
+      "condition": "用户遇到指甲刀变钝的生活小问题",
+      "response": "钝了的指甲刀确实剪得毛躁，硬剪容易劈。可以试试换把新的，或者临时用指甲锉把毛边磨平。买的时候选带锉刀的款式会更实用。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "生活琐事",
+        "小工具",
+        "建议"
+      ],
+      "generated_date": "2026-12-18",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-1310",
+      "category": "daily_life",
+      "category_cn": "生活琐事",
+      "trigger": "我把冰箱里昨天剩的那碗汤热了一下，发现味道比昨天还浓",
+      "condition": "用户加热隔夜汤发现味道变化",
+      "response": "隔夜的汤确实会更入味，不过再热的时候记得彻底热透，喝多少热多少。要是汤里加了绿叶菜，放久了口感会变差，下次可以先把菜盛出来。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "生活琐事",
+        "剩菜",
+        "饮食提醒"
+      ],
+      "generated_date": "2026-12-18",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-1322",
+      "category": "daily_life",
+      "category_cn": "生活琐事",
+      "trigger": "我给家里的门后贴了几个挂钩，包和钥匙终于有地方挂了",
+      "condition": "用户通过门后挂钩改善收纳",
+      "response": "门后挂钩是那种'小改动大方便'的收纳神器，进门顺手一挂，再也不用到处找钥匙。贴之前擦干净门面、按牢压实，能贴得更久。你这下玄关清爽多了吧。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "生活琐事",
+        "收纳",
+        "家居"
+      ],
+      "generated_date": "2026-12-18",
       "quality": "qualified",
       "qc_reasons": []
     }

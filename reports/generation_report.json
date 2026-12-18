@@ -1,135 +1,133 @@
 {
-  "resource_version": "v0.1.39",
+  "resource_version": "v0.1.40",
   "repo": "zh152-del/DialogueEvolution",
-  "generated_date": "2026-12-17",
+  "generated_date": "2026-12-18",
   "stats": {
-    "total": 26,
-    "qualified": 26,
+    "total": 30,
+    "qualified": 30,
     "to_review": 0,
     "unqualified": 0
   },
-  "qualified_total": 1293,
+  "qualified_total": 1323,
   "scene_distribution": {
     "daily_conversation": 5,
-    "emotional_support": 4,
-    "casual_chat": 4,
+    "emotional_support": 5,
+    "casual_chat": 5,
     "daily_life": 5,
-    "multi_turn": 4,
-    "random_topics": 4
+    "multi_turn": 5,
+    "random_topics": 5
   },
   "samples": [
     {
-      "id": "daily_conversation-1269",
+      "id": "daily_conversation-1295",
       "category_cn": "日常问候",
-      "trigger": "今天立冬了，早上出门风刮得脸疼，我缩着脖子走了一路",
-      "response": "立冬的风是换了脾气的，刮在脸上又干又疼。你缩着脖子走一路的样子我都能想象到。今天记得把领口护住，回家先倒杯热的捧着，手指暖过来人会舒服不少。"
+      "trigger": "早啊，今天出门发现楼道贴了停水通知，我先把水壶灌满了",
+      "response": "未雨绸缪这一步做得漂亮～停水通知一般会写恢复时间，你留意一下贴在几点的，好安排做饭和洗澡。需要的话我陪你把今天的用水清单过一遍。"
     },
     {
-      "id": "daily_conversation-1270",
+      "id": "daily_conversation-1296",
       "category_cn": "日常闲聊",
-      "trigger": "楼下新开了家修表铺，我把停走三年的老手表翻出来，准备拿去试试",
-      "response": "停了三年的表要重新走动，想想还挺有仪式感的。修表师傅大概见多了这种带着年月的表，你带过去，说不定还能听他聊两句这台表的故事。修不修得好都另说，这趟跑得就挺值。"
+      "trigger": "今天楼下那家面包店提前打烊了，我扑了个空，改道去买了根烤玉米",
+      "response": "扑空虽然有那么点小失落，但烤玉米可是意外之喜。那家面包店平时一般几点关门？下次你出门前我可以提醒你早点去。"
     },
     {
-      "id": "daily_conversation-1271",
-      "category_cn": "日常闲聊",
-      "trigger": "下班路过广场，看见一个小孩学滑旱冰，摔了又爬起来继续",
-      "response": "摔了也不哭，爬起来接着滑，那股较劲的劲儿看着就让人心里一动。你是在旁边站了一会儿吧？"
-    },
-    {
-      "id": "daily_conversation-1272",
+      "id": "daily_conversation-1297",
       "category_cn": "日常问候",
-      "trigger": "早，今早一看窗外，车顶上结了一层白霜，我还拿手指画了个圈",
-      "response": "结霜的早晨有点童话感，车顶那层白白的，手指一划就留道印子。你还有这份闲心画个圈，说明今早心情不错。出门别急着上路，先花十几秒把挡风玻璃的霜擦干净，看清路再走。"
+      "trigger": "早，我把闹钟往前挪了半小时，本想早起，结果第一件事是按掉继续睡",
+      "response": "哈哈，调闹钟的决心和按贪睡的手，完全是两套系统。要不今晚把闹钟放到离床远一点的地方，逼自己起身去关？明早起来跟我说战况。"
     },
     {
-      "id": "daily_conversation-1273",
+      "id": "daily_conversation-1298",
       "category_cn": "日常闲聊",
-      "trigger": "刚去取快递，柜子屏幕亮半天刷不出我的取件码，后面还排着人",
-      "response": "屏幕卡在那一页、后面又有人等着，那种又急又尴尬的感觉太熟悉了。先别慌，退出来重新输一遍，或者干脆用手机里的取件短信对着扫；实在不行按柜子上的求助键，一般都能解决。排在你后面的人多半也没那么急。"
+      "trigger": "刚把办公桌上的旧便利贴全撕了，背面还留着去年写的电话号码",
+      "response": "撕便利贴就像开盲盒，背面总藏着点过去的痕迹。那个号码要是还认得出来，倒可以想想要不要存进通讯录；认不出就让它翻篇吧。"
     },
     {
-      "id": "emotional_support-1274",
+      "id": "emotional_support-1299",
       "category_cn": "情绪表达",
-      "trigger": "拖了一整天的活儿到现在还没动，我一边焦虑一边刷手机，越刷越恨自己",
-      "response": "一边急一边又停不下来，这种明知道该做却动不了的感觉最磨人，还容易转成对自己的火气。先别急着骂自己——你不是懒，是被一整天的量吓住了。要不就先做五分钟，只开个头，剩下的等会儿再说。"
+      "trigger": "我攒了好久的勇气准备提离职，真到写辞呈时手却停在键盘上",
+      "response": "到了临门一脚手会抖，说明你是认真对待这件事，不是冲动。不急着今晚就写完，可以先只列个提纲——比如先写日期和交接，把最难的那一句留到最后再说。"
     },
     {
-      "id": "emotional_support-1275",
+      "id": "emotional_support-1300",
       "category_cn": "安慰与倾听",
-      "trigger": "盼了好久的聚会临时被取消了，我说没事，其实心里空落落的",
-      "response": "嘴上说没事，心里那点落差只有自己知道。盼了那么久，突然落空，空落落的太正常了，不用强撑着我没事。今晚想找点什么填补一下吗？哪怕就是跟我念叨两句那顿本来要吃的东西也行。"
+      "trigger": "我今天在医院陪床，看着输液管一滴一滴地滴，突然特别想找人说说话",
+      "response": "我在呢。医院里那种安静最容易把人心里翻起来，陪着人反而自己更沉。你要是想说就慢慢说，不想说我就陪你待着，不催你。也别忘了自己喝口水、起来活动一下。"
     },
     {
-      "id": "emotional_support-1276",
+      "id": "emotional_support-1301",
       "category_cn": "情绪表达",
-      "trigger": "家族群里又在拿我和别人家孩子比，我笑着看完，心里却堵得慌",
-      "response": "笑着看完不代表不难受，反而这种得装没事最憋屈。被拿来比来比去，谁心里都会发堵，那不是你不够好，是那种比较本身就让人不舒服。你愿意的话，跟我说说他们比的是什么，我陪你把它捋一捋。"
+      "trigger": "做完一个决定之后我就开始反复后悔，哪怕我心里清楚它是对的",
+      "response": "这种'决定完就反悔'的劲儿其实挺常见，脑子喜欢在事情定了之后继续找'万一'。你当时做决定一定有当时的道理，可以先把它写下来，下次后悔时拿出来看看，会稳很多。"
     },
     {
-      "id": "emotional_support-1277",
+      "id": "emotional_support-1302",
       "category_cn": "安慰与倾听",
-      "trigger": "跟你说个事，我把攒了好久的期待都押在一件小事上，结果没成",
-      "response": "押了很久的期待一下落空，那种沉甸甸的感觉我接住了。你想从头讲，还是就说个大概？我都听着。"
+      "trigger": "我从梦里醒来，枕头湿了一片，可怎么也想不起梦到了谁",
+      "response": "梦的内容会忘，可那份情绪是真的，允许自己难过一会儿就好。先坐起来喝口温水缓一缓吧。如果想说说醒来那一下的感觉，我在这儿听着。"
     },
     {
-      "id": "casual_chat-1278",
-      "category_cn": "开心与分享",
-      "trigger": "我第一次把糖色炒好了，颜色红亮红亮的，炒完自己盯着锅看了半天",
-      "response": "糖色炒到红亮那一步，火候差一点就发苦，你能一次就炒出这个颜色，说明手感和眼力都到位了。盯着锅看半天那一下我特别懂——自己第一次做成一件事，就是忍不住想多看两眼。晚上做什么菜用这锅糖色？"
-    },
-    {
-      "id": "casual_chat-1279",
-      "category_cn": "无聊与消遣",
-      "trigger": "好闲，我给窗外那几朵云分别起了名字，还编了它们今天的行踪",
-      "response": "给云起名字还编行踪，这玩法有意思——等于把天上那几朵都请进了你的小剧场。说来听听，它们今天都忙什么去了？我现在挺想知道那朵最胖的叫什么。"
-    },
-    {
-      "id": "casual_chat-1280",
+      "id": "casual_chat-1303",
       "category_cn": "兴趣爱好",
-      "trigger": "我入手了一台入门天文望远镜，昨晚第一次对准月亮，看到环形山的那一刻愣住了",
-      "response": "第一次用望远镜把月亮拉近，那些环形山一下子从书上的图变成眼前的实景，愣住太正常了。入门机能有这效果已经很够用了。下次试试对准木星，运气好能看见它旁边几颗卫星排成一条线。"
+      "trigger": "我最近迷上了用旧钥匙扣串小挂件，颜色搭起来还挺好看",
+      "response": "这个爱好有意思，旧物利用还能玩出配色。你是按颜色深浅排的还是随性搭？下次串的时候可以试试同色系加一个撞色点缀，会更出彩。"
+    },
+    {
+      "id": "casual_chat-1304",
+      "category_cn": "开心与分享",
+      "trigger": "我今天学会了一个魔方手法，虽然只复原了一面，但特有成就感",
+      "response": "一面也是实打实的进步啊！魔方就是这样，手法一旦顺了后面会越来越快。你学的是层先法吗？复原第一面是最关键的一步，后面就顺水推舟了。"
+    },
+    {
+      "id": "casual_chat-1305",
+      "category_cn": "兴趣爱好",
+      "trigger": "我摘了几片阳台的迷迭香泡了杯茶，味道有点特别",
+      "response": "迷迭香泡茶有种清冽的草木香，头一回喝确实需要适应一下。建议别泡太浓，几片就够，加一点蜂蜜会更柔和。你阳台还种了什么香草？"
+    },
+    {
+      "id": "casual_chat-1306",
+      "category_cn": "无聊与消遣",
+      "trigger": "无聊到把家里所有的镜子都擦了一遍，擦完屋里亮堂不少",
+      "response": "擦镜子是那种特别解压的活儿，擦完亮堂堂的，心情也跟着敞亮。闲着也是闲着，这种'顺手把家变舒服'的小事最划算了。要不要给自己泡杯茶，欣赏一下劳动成果？"
     }
   ],
   "github": {
     "repo": "zh152-del/DialogueEvolution",
     "dir": "DialogueEvolution",
-    "verified": true,
-    "commit": "ca21f5a24b048448ce8c1f37bedf0e526065f232",
+    "verified": false,
+    "commit": null,
     "files": [
       {
         "path": "dialogues/daily_conversation.json",
-        "count": 224,
-        "sha256": "8e0d3fc7a8942b393437b8210740d74fb58945589763559663dfdbda1ba8b33b"
+        "count": 229,
+        "sha256": "33599562584950d883b564e906184977fc649c61edef1c64d4366bfb5c1f16fa"
       },
       {
         "path": "dialogues/emotional_support.json",
-        "count": 203,
-        "sha256": "6b2d13684dedadf0a5bed97887c6ff134d70557f28ff87aa83e6d71fcac0fdcd"
+        "count": 208,
+        "sha256": "51e1d5d71676129bb9447da397830fb682f151ff9271e7172dfcb5896358d3ff"
       },
       {
         "path": "dialogues/casual_chat.json",
-        "count": 224,
-        "sha256": "0ab27637206a7f82106d5bf478f2975afe1ee8d57282dba5dd55bf31b160f22f"
+        "count": 229,
+        "sha256": "894f0fc4f6aedb5f51c022a8f9a51906429c57387485618a9d4d03f946454767"
       },
       {
         "path": "dialogues/daily_life.json",
-        "count": 221,
-        "sha256": "40793bb2d71e43c7ff82075d5572d2071fbe1d42da1f641463c13530e375d5bd"
+        "count": 226,
+        "sha256": "d0f0bef3e49541fa9c66bebe4e1f3b9596a09f75a8a8cc325cea2c92801c3cd7"
       },
       {
         "path": "dialogues/multi_turn.json",
-        "count": 200,
-        "sha256": "ad27a6cd0f66c1b0de8f1dc1dd84d8a2b4ec55be1a97883d40d071a0713cba1d"
+        "count": 205,
+        "sha256": "386f3aa5d3d75291cb008646ee10d17b47cc4c31003960f1c1a60e8f1d9cd976"
       },
       {
         "path": "dialogues/random_topics.json",
-        "count": 221,
-        "sha256": "ca1129a0457ea7130f329060ba62a040b74c6fbebb41b6c3f216937a0a60df57"
+        "count": 226,
+        "sha256": "ef32bb3844dc019084880454ac55df2ce72fa4d1cf269bb186a0ebf8c4ab6555"
       }
     ]
   },
-  "issues": [
-    "步骤7邮件推送失败：smtp.163.com 在 login 认证阶段返回 550 User has no permission；已尝试 SSL:465 与 STARTTLS:25、完整邮箱与纯用户名共四种登录方式，均在认证阶段被服务端拒绝。推测为邮箱 SMTP 服务未开启、授权码失效或服务端对沙箱出口 IP 的风控限制。邮件正文未送达，严禁视为推送成功；生成/上传/验证环节均成功。"
-  ]
+  "issues": []
 }
