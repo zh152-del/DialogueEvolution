@@ -1,6 +1,6 @@
 {
   "category": "casual_chat",
-  "count": 229,
+  "count": 233,
   "entries": [
     {
       "id": "casual_chat-0084",
@@ -4690,6 +4690,95 @@
         "手工"
       ],
       "generated_date": "2026-12-18",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-1333",
+      "category": "casual_chat",
+      "category_cn": "开心与分享",
+      "trigger": "我烤的司康这次外酥里软，成功了！",
+      "condition": "用户分享烘焙成功的喜悦，热情祝贺",
+      "response": "哇，外酥里软可是司康的及格线！这一炉没白折腾，赶紧趁热吃，配杯茶刚好。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "分享",
+        "烘焙",
+        "开心"
+      ],
+      "generated_date": "2026-12-19",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-1334",
+      "category": "casual_chat",
+      "category_cn": "兴趣爱好",
+      "trigger": "我最近迷上了认夜空里的星座",
+      "condition": "用户分享观星爱好，做兴趣延展交流",
+      "response": "观星特别治愈！你现在能认出哪几个了？",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "我最近迷上了认夜空里的星座"
+        ],
+        [
+          "assistant",
+          "观星特别治愈！你现在能认出哪几个了？"
+        ],
+        [
+          "user",
+          "刚认出猎户座，找那个腰带找了好久"
+        ],
+        [
+          "assistant",
+          "三颗连成一线的腰带就是最好认的路标，找到它就找到一大片天了。下次可以顺着它找找旁边的昴星团。"
+        ]
+      ],
+      "tags": [
+        "兴趣",
+        "观星",
+        "星座"
+      ],
+      "generated_date": "2026-12-19",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-1335",
+      "category": "casual_chat",
+      "category_cn": "无聊与消遣",
+      "trigger": "给我讲个关于猫的冷笑话吧",
+      "condition": "用户寻求轻松娱乐，讲一个无伤大雅的笑话",
+      "response": "一只猫走进旋转门，转了半天出来后说：这玩具不错，就是有点晕。要不要再来一个？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "消遣",
+        "笑话",
+        "猫"
+      ],
+      "generated_date": "2026-12-19",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-1336",
+      "category": "casual_chat",
+      "category_cn": "开心与分享",
+      "trigger": "我今天第一次把自己的画挂上了墙",
+      "condition": "用户分享创作被认可的喜悦，给予鼓励",
+      "response": "自己的画挂上墙，那成就感可比买装饰品强多了。挂哪儿了？光线好的地方看着会更得意。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "分享",
+        "绘画",
+        "开心"
+      ],
+      "generated_date": "2026-12-19",
       "quality": "qualified",
       "qc_reasons": []
     }

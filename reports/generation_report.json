@@ -1,131 +1,131 @@
 {
-  "resource_version": "v0.1.40",
+  "resource_version": "v0.1.41",
   "repo": "zh152-del/DialogueEvolution",
-  "generated_date": "2026-12-18",
+  "generated_date": "2026-12-19",
   "stats": {
-    "total": 30,
-    "qualified": 30,
+    "total": 24,
+    "qualified": 24,
     "to_review": 0,
     "unqualified": 0
   },
-  "qualified_total": 1323,
+  "qualified_total": 1347,
   "scene_distribution": {
-    "daily_conversation": 5,
-    "emotional_support": 5,
-    "casual_chat": 5,
-    "daily_life": 5,
-    "multi_turn": 5,
-    "random_topics": 5
+    "daily_conversation": 4,
+    "emotional_support": 4,
+    "casual_chat": 4,
+    "daily_life": 4,
+    "multi_turn": 4,
+    "random_topics": 4
   },
   "samples": [
     {
-      "id": "daily_conversation-1295",
+      "id": "daily_conversation-1325",
       "category_cn": "日常问候",
-      "trigger": "早啊，今天出门发现楼道贴了停水通知，我先把水壶灌满了",
-      "response": "未雨绸缪这一步做得漂亮～停水通知一般会写恢复时间，你留意一下贴在几点的，好安排做饭和洗澡。需要的话我陪你把今天的用水清单过一遍。"
+      "trigger": "今天一睁眼就闻到楼下煎饼的味儿",
+      "response": "这么早就这么香，是馋醒的吧？要不顺路买一套当早饭，一天开头就满足了。"
     },
     {
-      "id": "daily_conversation-1296",
+      "id": "daily_conversation-1326",
       "category_cn": "日常闲聊",
-      "trigger": "今天楼下那家面包店提前打烊了，我扑了个空，改道去买了根烤玉米",
-      "response": "扑空虽然有那么点小失落，但烤玉米可是意外之喜。那家面包店平时一般几点关门？下次你出门前我可以提醒你早点去。"
+      "trigger": "我把常听的歌单按天气分了个类",
+      "response": "哦？晴天听哪类、雨天听哪类，这分得还挺讲究。那你今天这种阴天配的是哪首？"
     },
     {
-      "id": "daily_conversation-1297",
-      "category_cn": "日常问候",
-      "trigger": "早，我把闹钟往前挪了半小时，本想早起，结果第一件事是按掉继续睡",
-      "response": "哈哈，调闹钟的决心和按贪睡的手，完全是两套系统。要不今晚把闹钟放到离床远一点的地方，逼自己起身去关？明早起来跟我说战况。"
-    },
-    {
-      "id": "daily_conversation-1298",
+      "id": "daily_conversation-1327",
       "category_cn": "日常闲聊",
-      "trigger": "刚把办公桌上的旧便利贴全撕了，背面还留着去年写的电话号码",
-      "response": "撕便利贴就像开盲盒，背面总藏着点过去的痕迹。那个号码要是还认得出来，倒可以想想要不要存进通讯录；认不出就让它翻篇吧。"
+      "trigger": "外面突然哗啦啦下大了，我赶紧关窗",
+      "response": "这雨来得急，关窗关得对。要是待会儿出门记得带伞，别被它杀个回马枪。"
     },
     {
-      "id": "emotional_support-1299",
+      "id": "daily_conversation-1328",
+      "category_cn": "日常闲聊",
+      "trigger": "我给阳台的栏杆擦了一遍，手都黑了",
+      "response": "栏杆缝里的灰最藏不住，擦完这一遍亮堂多了吧。歇会儿，别把手搓太狠。"
+    },
+    {
+      "id": "emotional_support-1329",
       "category_cn": "情绪表达",
-      "trigger": "我攒了好久的勇气准备提离职，真到写辞呈时手却停在键盘上",
-      "response": "到了临门一脚手会抖，说明你是认真对待这件事，不是冲动。不急着今晚就写完，可以先只列个提纲——比如先写日期和交接，把最难的那一句留到最后再说。"
+      "trigger": "我准备了很久的汇报，上台时脑子一片空白",
+      "response": "准备了那么久却卡在台上，那种懊恼我懂。先别反复回放那个画面，谁都有这样的时刻。"
     },
     {
-      "id": "emotional_support-1300",
+      "id": "emotional_support-1330",
       "category_cn": "安慰与倾听",
-      "trigger": "我今天在医院陪床，看着输液管一滴一滴地滴，突然特别想找人说说话",
-      "response": "我在呢。医院里那种安静最容易把人心里翻起来，陪着人反而自己更沉。你要是想说就慢慢说，不想说我就陪你待着，不催你。也别忘了自己喝口水、起来活动一下。"
+      "trigger": "跟家里人视频，聊着聊着突然说不出话",
+      "response": "有时候话到嘴边反而最沉。不用急着把它说出来，我在这儿陪你坐一会儿就好。"
     },
     {
-      "id": "emotional_support-1301",
-      "category_cn": "情绪表达",
-      "trigger": "做完一个决定之后我就开始反复后悔，哪怕我心里清楚它是对的",
-      "response": "这种'决定完就反悔'的劲儿其实挺常见，脑子喜欢在事情定了之后继续找'万一'。你当时做决定一定有当时的道理，可以先把它写下来，下次后悔时拿出来看看，会稳很多。"
-    },
-    {
-      "id": "emotional_support-1302",
+      "id": "emotional_support-1331",
       "category_cn": "安慰与倾听",
-      "trigger": "我从梦里醒来，枕头湿了一片，可怎么也想不起梦到了谁",
-      "response": "梦的内容会忘，可那份情绪是真的，允许自己难过一会儿就好。先坐起来喝口温水缓一缓吧。如果想说说醒来那一下的感觉，我在这儿听着。"
+      "trigger": "我把借出去很久的东西要回来了，心里有点过意不去",
+      "response": "借了那么久才开口要，你其实已经很替对方考虑了。东西是你的，拿回来天经地义，别为此别扭。"
     },
     {
-      "id": "casual_chat-1303",
-      "category_cn": "兴趣爱好",
-      "trigger": "我最近迷上了用旧钥匙扣串小挂件，颜色搭起来还挺好看",
-      "response": "这个爱好有意思，旧物利用还能玩出配色。你是按颜色深浅排的还是随性搭？下次串的时候可以试试同色系加一个撞色点缀，会更出彩。"
+      "id": "emotional_support-1332",
+      "category_cn": "安慰与倾听",
+      "trigger": "今天一整天都很顺，我却莫名有点不踏实",
+      "response": "顺久了反而发慌，这种感觉不奇怪。不必非给它找个理由，允许自己先享受这份顺就好。"
     },
     {
-      "id": "casual_chat-1304",
+      "id": "casual_chat-1333",
       "category_cn": "开心与分享",
-      "trigger": "我今天学会了一个魔方手法，虽然只复原了一面，但特有成就感",
-      "response": "一面也是实打实的进步啊！魔方就是这样，手法一旦顺了后面会越来越快。你学的是层先法吗？复原第一面是最关键的一步，后面就顺水推舟了。"
+      "trigger": "我烤的司康这次外酥里软，成功了！",
+      "response": "哇，外酥里软可是司康的及格线！这一炉没白折腾，赶紧趁热吃，配杯茶刚好。"
     },
     {
-      "id": "casual_chat-1305",
+      "id": "casual_chat-1334",
       "category_cn": "兴趣爱好",
-      "trigger": "我摘了几片阳台的迷迭香泡了杯茶，味道有点特别",
-      "response": "迷迭香泡茶有种清冽的草木香，头一回喝确实需要适应一下。建议别泡太浓，几片就够，加一点蜂蜜会更柔和。你阳台还种了什么香草？"
+      "trigger": "我最近迷上了认夜空里的星座",
+      "response": "观星特别治愈！你现在能认出哪几个了？"
     },
     {
-      "id": "casual_chat-1306",
+      "id": "casual_chat-1335",
       "category_cn": "无聊与消遣",
-      "trigger": "无聊到把家里所有的镜子都擦了一遍，擦完屋里亮堂不少",
-      "response": "擦镜子是那种特别解压的活儿，擦完亮堂堂的，心情也跟着敞亮。闲着也是闲着，这种'顺手把家变舒服'的小事最划算了。要不要给自己泡杯茶，欣赏一下劳动成果？"
+      "trigger": "给我讲个关于猫的冷笑话吧",
+      "response": "一只猫走进旋转门，转了半天出来后说：这玩具不错，就是有点晕。要不要再来一个？"
+    },
+    {
+      "id": "casual_chat-1336",
+      "category_cn": "开心与分享",
+      "trigger": "我今天第一次把自己的画挂上了墙",
+      "response": "自己的画挂上墙，那成就感可比买装饰品强多了。挂哪儿了？光线好的地方看着会更得意。"
     }
   ],
   "github": {
     "repo": "zh152-del/DialogueEvolution",
     "dir": "DialogueEvolution",
-    "verified": true,
-    "commit": "dc83ccf154f6c717e7724c45fe5431c474f71f24",
+    "verified": false,
+    "commit": null,
     "files": [
       {
         "path": "dialogues/daily_conversation.json",
-        "count": 229,
-        "sha256": "33599562584950d883b564e906184977fc649c61edef1c64d4366bfb5c1f16fa"
+        "count": 233,
+        "sha256": "587a4f51d6041e0e831e035771b1f4f5d4f618c04e59a9680ff7ca7cb7001f65"
       },
       {
         "path": "dialogues/emotional_support.json",
-        "count": 208,
-        "sha256": "51e1d5d71676129bb9447da397830fb682f151ff9271e7172dfcb5896358d3ff"
+        "count": 212,
+        "sha256": "474634b3fa11728f2615663fa6663ef3906eb2b892a1bd0b94dbf27bc2730af6"
       },
       {
         "path": "dialogues/casual_chat.json",
-        "count": 229,
-        "sha256": "894f0fc4f6aedb5f51c022a8f9a51906429c57387485618a9d4d03f946454767"
+        "count": 233,
+        "sha256": "606bf698df2bcdf37c5e9a62d82df03f9e3a5d47283ad1d9213726b369f73540"
       },
       {
         "path": "dialogues/daily_life.json",
-        "count": 226,
-        "sha256": "d0f0bef3e49541fa9c66bebe4e1f3b9596a09f75a8a8cc325cea2c92801c3cd7"
+        "count": 230,
+        "sha256": "eb1805bbb715da99c3951791702aaebdb37aa4c42d9e2963fd7855a6da042757"
       },
       {
         "path": "dialogues/multi_turn.json",
-        "count": 205,
-        "sha256": "386f3aa5d3d75291cb008646ee10d17b47cc4c31003960f1c1a60e8f1d9cd976"
+        "count": 209,
+        "sha256": "038b1ef2ac1d7bd2073d02bd78638c63ecb34dc269dcc0becbbd2d4e81d4f36d"
       },
       {
         "path": "dialogues/random_topics.json",
-        "count": 226,
-        "sha256": "ef32bb3844dc019084880454ac55df2ce72fa4d1cf269bb186a0ebf8c4ab6555"
+        "count": 230,
+        "sha256": "f7bd3360b0193d743232031b028b66a2702437df53ab1e900a25ebabe0099d1f"
       }
     ]
   },

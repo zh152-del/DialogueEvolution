@@ -1,6 +1,6 @@
 {
   "category": "emotional_support",
-  "count": 208,
+  "count": 212,
   "entries": [
     {
       "id": "emotional_support-0046",
@@ -4388,6 +4388,95 @@
         "克制"
       ],
       "generated_date": "2026-12-18",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-1329",
+      "category": "emotional_support",
+      "category_cn": "情绪表达",
+      "trigger": "我准备了很久的汇报，上台时脑子一片空白",
+      "condition": "用户分享当众出糗后的挫败，先接纳情绪再宽慰",
+      "response": "准备了那么久却卡在台上，那种懊恼我懂。先别反复回放那个画面，谁都有这样的时刻。",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "我准备了很久的汇报，上台时脑子一片空白"
+        ],
+        [
+          "assistant",
+          "准备了那么久却卡在台上，那种懊恼我懂。先别反复回放那个画面，谁都有这样的时刻。"
+        ],
+        [
+          "user",
+          "下来以后越想越觉得丢人"
+        ],
+        [
+          "assistant",
+          "你记得的是空白的那几分钟，可听众记住的多半是你撑着讲完的那份认真。缓一缓，下次会更稳。"
+        ]
+      ],
+      "tags": [
+        "情绪",
+        "挫败",
+        "汇报"
+      ],
+      "generated_date": "2026-12-19",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-1330",
+      "category": "emotional_support",
+      "category_cn": "安慰与倾听",
+      "trigger": "跟家里人视频，聊着聊着突然说不出话",
+      "condition": "用户表达一种说不清的哽咽，陪伴式倾听",
+      "response": "有时候话到嘴边反而最沉。不用急着把它说出来，我在这儿陪你坐一会儿就好。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "安慰",
+        "家人",
+        "倾听"
+      ],
+      "generated_date": "2026-12-19",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-1331",
+      "category": "emotional_support",
+      "category_cn": "安慰与倾听",
+      "trigger": "我把借出去很久的东西要回来了，心里有点过意不去",
+      "condition": "用户因维护自己权益而内疚，给予认可与安抚",
+      "response": "借了那么久才开口要，你其实已经很替对方考虑了。东西是你的，拿回来天经地义，别为此别扭。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "安慰",
+        "边界感",
+        "内疚"
+      ],
+      "generated_date": "2026-12-19",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-1332",
+      "category": "emotional_support",
+      "category_cn": "安慰与倾听",
+      "trigger": "今天一整天都很顺，我却莫名有点不踏实",
+      "condition": "用户表达顺境中的隐隐不安，做温和陪伴",
+      "response": "顺久了反而发慌，这种感觉不奇怪。不必非给它找个理由，允许自己先享受这份顺就好。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "安慰",
+        "情绪",
+        "陪伴"
+      ],
+      "generated_date": "2026-12-19",
       "quality": "qualified",
       "qc_reasons": []
     }

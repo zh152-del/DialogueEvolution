@@ -1,6 +1,6 @@
 {
   "category": "daily_life",
-  "count": 226,
+  "count": 230,
   "entries": [
     {
       "id": "daily_life-0132",
@@ -4649,6 +4649,95 @@
         "家居"
       ],
       "generated_date": "2026-12-18",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-1337",
+      "category": "daily_life",
+      "category_cn": "生活琐事",
+      "trigger": "我刚拖完地，回头一看全是脚印",
+      "condition": "用户抱怨刚打扫完就被弄脏，做轻松安慰",
+      "response": "这地板也是记性不好，专挑你刚拖完踩。别急，等脚干一干再补一遍就干净了。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "琐事",
+        "打扫",
+        "日常"
+      ],
+      "generated_date": "2026-12-19",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-1338",
+      "category": "daily_life",
+      "category_cn": "生活琐事",
+      "trigger": "我想把冰箱里的东西重新归置一下",
+      "condition": "用户打算整理冰箱，给实用小建议",
+      "response": "正好，先断电腾空，按生熟和即食分层放最省事。",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "我想把冰箱里的东西重新归置一下"
+        ],
+        [
+          "assistant",
+          "正好，先断电腾空，按生熟和即食分层放最省事。"
+        ],
+        [
+          "user",
+          "上层放熟食下层放生的，这样对吧"
+        ],
+        [
+          "assistant",
+          "对，熟的在上生的在下，避免串味滴漏。再给每层贴个小标签，以后找东西一眼就看到。"
+        ]
+      ],
+      "tags": [
+        "琐事",
+        "冰箱",
+        "整理"
+      ],
+      "generated_date": "2026-12-19",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-1339",
+      "category": "daily_life",
+      "category_cn": "身体不舒服",
+      "trigger": "我这两天嗓子有点哑，说话费劲",
+      "condition": "用户描述轻微嗓子不适，只关怀提醒不给诊断用药",
+      "response": "嗓子哑了就少说话、多喝温水，让声带歇一歇。要是持续一周还不好，或者疼得厉害，建议去医院看看。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "身体",
+        "嗓子",
+        "关怀"
+      ],
+      "generated_date": "2026-12-19",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-1340",
+      "category": "daily_life",
+      "category_cn": "身体不舒服",
+      "trigger": "我昨晚没睡好，今天头有点沉",
+      "condition": "用户描述睡眠不足后的头部不适，做关怀与休息提醒",
+      "response": "没睡好头就发沉，今天别硬撑坏脑子。抽空眯一会儿、喝点水，要是休息后还一直不舒服就去看看。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "身体",
+        "睡眠",
+        "关怀"
+      ],
+      "generated_date": "2026-12-19",
       "quality": "qualified",
       "qc_reasons": []
     }

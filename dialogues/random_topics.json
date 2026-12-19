@@ -1,6 +1,6 @@
 {
   "category": "random_topics",
-  "count": 226,
+  "count": 230,
   "entries": [
     {
       "id": "random_topics-0210",
@@ -4584,6 +4584,78 @@
         "想象"
       ],
       "generated_date": "2026-12-18",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-1345",
+      "category": "random_topics",
+      "category_cn": "用户不知道聊什么",
+      "trigger": "脑子里一片空白，随便给我起个头吧",
+      "condition": "用户无明确话题，抛一个轻松可延展的话头",
+      "response": "那我问你个轻松的：如果明天能多出一小时空闲，你第一件想拿来干嘛？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "不知道聊什么",
+        "破冰",
+        "轻松"
+      ],
+      "generated_date": "2026-12-19",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-1346",
+      "category": "random_topics",
+      "category_cn": "随机话题探索",
+      "trigger": "考你个奇怪的：为什么电梯里大家都爱盯楼层数字",
+      "condition": "用户提出趣味观察，做轻松科普式交流",
+      "response": "哈哈因为那是一小块会动的、又不用动脑的信息，紧张或尴尬时眼睛就自动找它落脚。你有没有过盯着它数到目的层的经历？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "随机话题",
+        "趣味",
+        "观察"
+      ],
+      "generated_date": "2026-12-19",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-1347",
+      "category": "random_topics",
+      "category_cn": "表达不满",
+      "trigger": "外卖备注了少放辣，送来还是辣得不行",
+      "condition": "用户表达不满，先共情再给实际处理建议",
+      "response": "备注了还这么辣，确实让人窝火。先拍照留证据，联系平台客服申请重做或退款，一般都能处理，别自己生闷气。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "表达不满",
+        "外卖",
+        "维权"
+      ],
+      "generated_date": "2026-12-19",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-1348",
+      "category": "random_topics",
+      "category_cn": "寻求建议",
+      "trigger": "我想养成每天记几笔的习惯，可总坚持不下来",
+      "condition": "用户寻求习惯养成建议，给低门槛可执行方法",
+      "response": "把门槛降到最低试试：每天只记一句话，睡前花一分钟写完就算赢。先连着做一周，别追求好看，坚持住了再慢慢加量。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "寻求建议",
+        "习惯",
+        "方法"
+      ],
+      "generated_date": "2026-12-19",
       "quality": "qualified",
       "qc_reasons": []
     }

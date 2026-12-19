@@ -1,6 +1,6 @@
 {
   "category": "daily_conversation",
-  "count": 229,
+  "count": 233,
   "entries": [
     {
       "id": "daily_conversation-0001",
@@ -4355,6 +4355,95 @@
         "植物"
       ],
       "generated_date": "2026-12-18",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1325",
+      "category": "daily_conversation",
+      "category_cn": "日常问候",
+      "trigger": "今天一睁眼就闻到楼下煎饼的味儿",
+      "condition": "清晨用户分享被气味唤醒的日常，做轻松回应",
+      "response": "这么早就这么香，是馋醒的吧？要不顺路买一套当早饭，一天开头就满足了。",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "今天一睁眼就闻到楼下煎饼的味儿"
+        ],
+        [
+          "assistant",
+          "这么早就这么香，是馋醒的吧？要不顺路买一套当早饭，一天开头就满足了。"
+        ],
+        [
+          "user",
+          "还真去了，加了个双蛋"
+        ],
+        [
+          "assistant",
+          "双蛋豪华版，舍得下本钱啊。吃完这一套，上午的活儿都不怕了。"
+        ]
+      ],
+      "tags": [
+        "问候",
+        "清晨",
+        "生活气息"
+      ],
+      "generated_date": "2026-12-19",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1326",
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "我把常听的歌单按天气分了个类",
+      "condition": "用户分享自己的小习惯，做兴趣式闲聊",
+      "response": "哦？晴天听哪类、雨天听哪类，这分得还挺讲究。那你今天这种阴天配的是哪首？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "闲聊",
+        "音乐",
+        "习惯"
+      ],
+      "generated_date": "2026-12-19",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1327",
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "外面突然哗啦啦下大了，我赶紧关窗",
+      "condition": "用户描述一个即时的小场景，自然接话",
+      "response": "这雨来得急，关窗关得对。要是待会儿出门记得带伞，别被它杀个回马枪。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "闲聊",
+        "下雨",
+        "日常"
+      ],
+      "generated_date": "2026-12-19",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1328",
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "我给阳台的栏杆擦了一遍，手都黑了",
+      "condition": "用户分享做家务的即时感受，做闲聊回应",
+      "response": "栏杆缝里的灰最藏不住，擦完这一遍亮堂多了吧。歇会儿，别把手搓太狠。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "闲聊",
+        "家务",
+        "日常"
+      ],
+      "generated_date": "2026-12-19",
       "quality": "qualified",
       "qc_reasons": []
     }

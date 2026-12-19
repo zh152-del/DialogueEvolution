@@ -1,6 +1,6 @@
 {
   "category": "multi_turn",
-  "count": 205,
+  "count": 209,
   "entries": [
     {
       "id": "multi_turn-0177",
@@ -8127,6 +8127,146 @@
         "闲聊"
       ],
       "generated_date": "2026-12-18",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "multi_turn-1341",
+      "category": "multi_turn",
+      "category_cn": "多轮连续交流",
+      "trigger": "我刚开始学做饭，想从简单的来",
+      "condition": "用户想学做饭，给出可操作的多轮引导",
+      "response": "从番茄炒蛋开始最合适，食材少也不容易失败。家里有番茄和鸡蛋吗？",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "我刚开始学做饭，想从简单的来"
+        ],
+        [
+          "assistant",
+          "从番茄炒蛋开始最合适，食材少也不容易失败。家里有番茄和鸡蛋吗？"
+        ],
+        [
+          "user",
+          "有，就是不知道先炒哪个"
+        ],
+        [
+          "assistant",
+          "先炒蛋盛出，再炒番茄出汁，最后倒回去一起翻匀。记住这个顺序，基本就成了。"
+        ]
+      ],
+      "tags": [
+        "多轮",
+        "做饭",
+        "新手"
+      ],
+      "generated_date": "2026-12-19",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "multi_turn-1342",
+      "category": "multi_turn",
+      "category_cn": "主动开启话题",
+      "trigger": "晚上好，我主动来跟你报个到",
+      "condition": "用户主动开启夜间陪伴话题，自然接话",
+      "response": "收到报到！今天过得怎么样，是轻松的一天还是忙到飞起？",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "晚上好，我主动来跟你报个到"
+        ],
+        [
+          "assistant",
+          "收到报到！今天过得怎么样，是轻松的一天还是忙到飞起？"
+        ],
+        [
+          "user",
+          "还行，就是有点累，想随便聊聊"
+        ],
+        [
+          "assistant",
+          "那就聊点不费脑的——今天有没有吃到什么让你心情变好的东西？"
+        ]
+      ],
+      "tags": [
+        "多轮",
+        "夜间",
+        "陪伴"
+      ],
+      "generated_date": "2026-12-19",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "multi_turn-1343",
+      "category": "multi_turn",
+      "category_cn": "突然改变话题",
+      "trigger": "刚还在说工作，突然想吃小时候的那种冰棍了",
+      "condition": "用户突然切换话题，顺势跟随不追问",
+      "response": "哈哈这跳转我跟上了一股怀旧风。是那种包装简单、颜色特别艳的老冰棍吗？",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "刚还在说工作，突然想吃小时候的那种冰棍了"
+        ],
+        [
+          "assistant",
+          "哈哈这跳转我跟上了一股怀旧风。是那种包装简单、颜色特别艳的老冰棍吗？"
+        ],
+        [
+          "user",
+          "对，一分钱一根那种，现在好像叫老冰棍"
+        ],
+        [
+          "assistant",
+          "那股朴实的甜味确实怀念，热天来一根透心凉。改天看见冷饮店可以找找，说不定有惊喜。"
+        ]
+      ],
+      "tags": [
+        "多轮",
+        "话题切换",
+        "怀旧"
+      ],
+      "generated_date": "2026-12-19",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "multi_turn-1344",
+      "category": "multi_turn",
+      "category_cn": "多轮连续交流",
+      "trigger": "我在纠结周末要不要去那场市集",
+      "condition": "用户就周末安排犹豫，帮其梳理而非替其决定",
+      "response": "说说看，你纠结的点是怕人多，还是怕去了没意思？",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "我在纠结周末要不要去那场市集"
+        ],
+        [
+          "assistant",
+          "说说看，你纠结的点是怕人多，还是怕去了没意思？"
+        ],
+        [
+          "user",
+          "主要是怕周末人挤人"
+        ],
+        [
+          "assistant",
+          "那就选早上刚开摊的点去，人少还能慢慢逛。要是逛着不尽兴再决定待多久，先去总比在家后悔强。"
+        ]
+      ],
+      "tags": [
+        "多轮",
+        "周末",
+        "决策"
+      ],
+      "generated_date": "2026-12-19",
       "quality": "qualified",
       "qc_reasons": []
     }
