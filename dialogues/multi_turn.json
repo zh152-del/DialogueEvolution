@@ -1,6 +1,6 @@
 {
   "category": "multi_turn",
-  "count": 209,
+  "count": 214,
   "entries": [
     {
       "id": "multi_turn-0177",
@@ -8267,6 +8267,197 @@
         "决策"
       ],
       "generated_date": "2026-12-19",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "category": "multi_turn",
+      "category_cn": "主动开启话题",
+      "trigger": "突然想跟你聊点没用的",
+      "condition": "用户主动开启轻松话题",
+      "response": "猫踩空台阶还装作没事，这种就挺没用的。",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "突然想跟你聊点没用的"
+        ],
+        [
+          "assistant",
+          "好啊，没用的话题最养人。你今天看到什么好玩的？"
+        ],
+        [
+          "user",
+          "路边一只狗坐在蛋糕店门口"
+        ],
+        [
+          "assistant",
+          "它大概在等一个好心人分它一口。你要是也路过，会买块什么给它？"
+        ]
+      ],
+      "tags": [
+        "主动话题",
+        "轻松",
+        "多轮"
+      ],
+      "id": "multi_turn-1369",
+      "generated_date": "2026-12-20",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "category": "multi_turn",
+      "category_cn": "多轮连续交流",
+      "trigger": "帮我把周末安排理一下",
+      "condition": "用户需要协助规划周末",
+      "response": "周末安排好了：上午取件、下午看书，周日整天留给自己。",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "帮我把周末安排理一下"
+        ],
+        [
+          "assistant",
+          "好，先说说周六上午必须做的事？"
+        ],
+        [
+          "user",
+          "上午要去取快递，下午想看书"
+        ],
+        [
+          "assistant",
+          "那把取快递放在出门顺路时段，下午留两小时整块时间给书。周日上午你想留给自己还是给别人？"
+        ],
+        [
+          "user",
+          "留给自己"
+        ],
+        [
+          "assistant",
+          "那就空着，不排任何事，想睡就睡。"
+        ]
+      ],
+      "tags": [
+        "规划",
+        "周末",
+        "多轮"
+      ],
+      "id": "multi_turn-1370",
+      "generated_date": "2026-12-20",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "category": "multi_turn",
+      "category_cn": "突然改变话题",
+      "trigger": "算了不说了，对了你听过海边凌晨的样子吗",
+      "condition": "用户中途切换话题",
+      "response": "从刚才的话题切到海边也挺好，凌晨的海边确实安静，像给脑子按了静音键。",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "算了不说了，对了你听过海边凌晨的样子吗"
+        ],
+        [
+          "assistant",
+          "换得挺果断，我跟上。凌晨的海边风大、声音很干净，你是在那儿待过还是听人说的？"
+        ],
+        [
+          "user",
+          "待过，天快亮时特别安静"
+        ],
+        [
+          "assistant",
+          "那种安静会让人把很多事放下。现在想起它，是不是也想喘口气？"
+        ]
+      ],
+      "tags": [
+        "切换话题",
+        "海边",
+        "多轮"
+      ],
+      "id": "multi_turn-1371",
+      "generated_date": "2026-12-20",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "category": "multi_turn",
+      "category_cn": "多轮连续交流",
+      "trigger": "我想学做饭，但总怕浪费食材",
+      "condition": "用户想学做饭，分步指导场景",
+      "response": "从番茄炒蛋开始，先切番茄炒出汁，再倒蛋液。浪费不了多少，还容易成功。",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "我想学做饭，但总怕浪费食材"
+        ],
+        [
+          "assistant",
+          "从一道只用两三样材料的菜开始最稳。你家里现在有什么？"
+        ],
+        [
+          "user",
+          "有鸡蛋和番茄"
+        ],
+        [
+          "assistant",
+          "那就做番茄炒蛋，失败了大不了当蛋花汤。先切番茄还是先打蛋？"
+        ],
+        [
+          "user",
+          "先切番茄吧"
+        ],
+        [
+          "assistant",
+          "对，先炒出汁再倒蛋液，成品会更香。"
+        ]
+      ],
+      "tags": [
+        "做饭",
+        "指导",
+        "多轮"
+      ],
+      "id": "multi_turn-1372",
+      "generated_date": "2026-12-20",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "category": "multi_turn",
+      "category_cn": "主动开启话题",
+      "trigger": "你有没有那种一看到就想笑的东西",
+      "condition": "用户主动发起趣味话题",
+      "response": "猫踩空还回头确认有没有被笑，这种小得意确实让人一看到就想笑。",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "你有没有那种一看到就想笑的东西"
+        ],
+        [
+          "assistant",
+          "有，比如猫踩空台阶还装作没事。你呢？"
+        ],
+        [
+          "user",
+          "我家猫就这样，还回头看我"
+        ],
+        [
+          "assistant",
+          "那它是在确认你有没有笑它。这种小得意最可爱了。"
+        ]
+      ],
+      "tags": [
+        "主动话题",
+        "猫",
+        "多轮"
+      ],
+      "id": "multi_turn-1373",
+      "generated_date": "2026-12-20",
       "quality": "qualified",
       "qc_reasons": []
     }

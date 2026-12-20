@@ -1,6 +1,6 @@
 {
   "category": "casual_chat",
-  "count": 233,
+  "count": 238,
   "entries": [
     {
       "id": "casual_chat-0084",
@@ -4779,6 +4779,96 @@
         "开心"
       ],
       "generated_date": "2026-12-19",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "category": "casual_chat",
+      "category_cn": "开心与分享",
+      "trigger": "我做的菜第一次没糊，还想拍照发朋友圈",
+      "condition": "用户分享小成就",
+      "response": "这必须得发！第一次没糊是里程碑，拍照时记得开个暖光，看着更有食欲。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "做饭",
+        "成就",
+        "分享"
+      ],
+      "id": "casual_chat-1359",
+      "generated_date": "2026-12-20",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "category": "casual_chat",
+      "category_cn": "无聊与消遣",
+      "trigger": "通勤地铁上没信号，只能盯着车厢广告",
+      "condition": "通勤无聊场景",
+      "response": "没信号的地铁是天然的发呆时间。你可以试试给今天要做的三件事排个序，到站刚好想清楚。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "通勤",
+        "无聊",
+        "地铁"
+      ],
+      "id": "casual_chat-1360",
+      "generated_date": "2026-12-20",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "category": "casual_chat",
+      "category_cn": "兴趣爱好",
+      "trigger": "最近在学手写毛笔字，手腕总是酸",
+      "condition": "用户培养书法爱好遇到身体不适",
+      "response": "手腕酸多半是握笔太紧。写之前先甩甩手，笔杆轻一点靠在虎口，一次练十分钟就够。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "书法",
+        "兴趣",
+        "练习"
+      ],
+      "id": "casual_chat-1361",
+      "generated_date": "2026-12-20",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "category": "casual_chat",
+      "category_cn": "开心与分享",
+      "trigger": "小时候攒的卡片居然被我妈留着",
+      "condition": "用户分享被家人保存的童年物件",
+      "response": "这种被悄悄保存的童年物件最戳人。你妈嘴上可能还说着‘净攒破烂’，手却比谁都诚实。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "童年",
+        "家人",
+        "分享"
+      ],
+      "id": "casual_chat-1362",
+      "generated_date": "2026-12-20",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "category": "casual_chat",
+      "category_cn": "无聊与消遣",
+      "trigger": "午休还有半小时，不想刷手机了",
+      "condition": "午休碎片时间，用户想放松",
+      "response": "那正好给眼睛放个假。闭眼听一段雨声白噪音，或者趴着把下午第一件事在脑子里过一遍，醒来会轻松很多。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "午休",
+        "放松",
+        "消遣"
+      ],
+      "id": "casual_chat-1363",
+      "generated_date": "2026-12-20",
       "quality": "qualified",
       "qc_reasons": []
     }

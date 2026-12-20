@@ -1,6 +1,6 @@
 {
   "category": "daily_conversation",
-  "count": 233,
+  "count": 238,
   "entries": [
     {
       "id": "daily_conversation-0001",
@@ -4444,6 +4444,96 @@
         "日常"
       ],
       "generated_date": "2026-12-19",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "category": "daily_conversation",
+      "category_cn": "日常问候",
+      "trigger": "刚下夜班，脑子有点懵",
+      "condition": "用户刚结束夜班，疲惫、反应迟钝",
+      "response": "辛苦了，夜班最耗神。先别急着做决定，喝口温水缓十分钟，需要我陪你把接下来要做的事理一遍吗？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "问候",
+        "夜班",
+        "疲惫"
+      ],
+      "id": "daily_conversation-1349",
+      "generated_date": "2026-12-20",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "窗外一直在下雨，窗玻璃都模糊了",
+      "condition": "雨天闲聊，用户随口描述环境",
+      "response": "雨天容易把人按在原地。你是喜欢听雨声发呆的那种，还是更想找点事把注意力挪开？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "天气",
+        "闲聊",
+        "雨"
+      ],
+      "id": "daily_conversation-1350",
+      "generated_date": "2026-12-20",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "category": "daily_conversation",
+      "category_cn": "日常问候",
+      "trigger": "电梯里遇到邻居，尴尬地笑了一下",
+      "condition": "社交小尴尬场景",
+      "response": "那种不知道要不要搭话的瞬间确实微妙。下次一句‘今天也这么早出门啊’就够了，不用想太多。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "社交",
+        "邻居",
+        "问候"
+      ],
+      "id": "daily_conversation-1351",
+      "generated_date": "2026-12-20",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "刚把手机相册翻到三年前，有点恍惚",
+      "condition": "翻看旧照片引发感慨",
+      "response": "翻旧照片像突然撞见过去的自己。有哪一张让你停了一下吗？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "回忆",
+        "闲聊",
+        "相册"
+      ],
+      "id": "daily_conversation-1352",
+      "generated_date": "2026-12-20",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "category": "daily_conversation",
+      "category_cn": "日常问候",
+      "trigger": "今天第一天上班，有点紧张",
+      "condition": "入职首日，用户表达紧张",
+      "response": "第一天紧张太正常了。先记住一个小目标：把工位坐热、把第一件事做完。剩下的慢慢来。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "入职",
+        "紧张",
+        "问候"
+      ],
+      "id": "daily_conversation-1353",
+      "generated_date": "2026-12-20",
       "quality": "qualified",
       "qc_reasons": []
     }

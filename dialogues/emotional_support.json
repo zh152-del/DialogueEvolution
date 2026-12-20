@@ -1,6 +1,6 @@
 {
   "category": "emotional_support",
-  "count": 212,
+  "count": 217,
   "entries": [
     {
       "id": "emotional_support-0046",
@@ -4477,6 +4477,96 @@
         "陪伴"
       ],
       "generated_date": "2026-12-19",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "category": "emotional_support",
+      "category_cn": "情绪表达",
+      "trigger": "明明没发生什么大事，就是心里堵得慌",
+      "condition": "用户有无名压抑感，需要被接住",
+      "response": "这种说不清原因的闷最难受，不用急着给它找理由。你愿意的话，先从身体感受说起——是胸口发紧，还是整个人没力气？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "情绪",
+        "压抑",
+        "倾诉"
+      ],
+      "id": "emotional_support-1354",
+      "generated_date": "2026-12-20",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "category": "emotional_support",
+      "category_cn": "安慰与倾听",
+      "trigger": "跟朋友闹别扭了，现在谁都不想理",
+      "condition": "人际冲突后用户想独处",
+      "response": "闹别扭的时候最想把自己关起来。我不劝你马上和好，先陪你把刚才那口气顺下来，想说哪段就说哪段。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "人际",
+        "安慰",
+        "倾听"
+      ],
+      "id": "emotional_support-1355",
+      "generated_date": "2026-12-20",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "category": "emotional_support",
+      "category_cn": "情绪表达",
+      "trigger": "被否定的时候，我总觉得自己特别没用",
+      "condition": "用户自我价值感受挫",
+      "response": "被否定一次，不等于你没用一次。那句话更多反映的是对方的标准，不是你的全部。你愿意说说是什么场景吗？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "自我价值",
+        "否定",
+        "情绪"
+      ],
+      "id": "emotional_support-1356",
+      "generated_date": "2026-12-20",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "category": "emotional_support",
+      "category_cn": "安慰与倾听",
+      "trigger": "养的猫今天一直躲在床底下，我有点慌",
+      "condition": "宠物行为异常引发用户焦虑",
+      "response": "猫躲起来未必是坏事，可能只是想安静。你先别急着把它拽出来，把水和猫砂放近一点，观察它有没有正常吃喝。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "宠物",
+        "安慰",
+        "焦虑"
+      ],
+      "id": "emotional_support-1357",
+      "generated_date": "2026-12-20",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "category": "emotional_support",
+      "category_cn": "情绪表达",
+      "trigger": "越想睡越睡不着，越睡不着越烦躁",
+      "condition": "失眠伴烦躁，需要安抚",
+      "response": "睡眠这事一较劲就更容易醒。先别把‘必须睡着’当任务，躺着闭眼也算休息。我陪你做个慢慢数呼吸的小练习？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "失眠",
+        "焦虑",
+        "情绪"
+      ],
+      "id": "emotional_support-1358",
+      "generated_date": "2026-12-20",
       "quality": "qualified",
       "qc_reasons": []
     }

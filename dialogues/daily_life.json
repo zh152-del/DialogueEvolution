@@ -1,6 +1,6 @@
 {
   "category": "daily_life",
-  "count": 230,
+  "count": 235,
   "entries": [
     {
       "id": "daily_life-0132",
@@ -4738,6 +4738,96 @@
         "关怀"
       ],
       "generated_date": "2026-12-19",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "category": "daily_life",
+      "category_cn": "生活琐事",
+      "trigger": "洗衣机洗完衣服总有一股闷味",
+      "condition": "家务小问题求助",
+      "response": "多半是洗完没及时晾。下次结束前半分钟开盖通通风，洗完立刻抖开挂起来；已经闷到的可以空转一次清洁程序。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "洗衣",
+        "家务",
+        "生活"
+      ],
+      "id": "daily_life-1364",
+      "generated_date": "2026-12-20",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "category": "daily_life",
+      "category_cn": "身体不舒服时的日常交流",
+      "trigger": "低头看手机太久，脖子后面僵了一块",
+      "condition": "用户有颈肩不适，只做关怀与提醒",
+      "response": "先别急着揉。把手机举到视线高度，慢慢转头看左右肩膀各停十秒，再站起来走两步。要是持续疼或手麻，就别硬扛，去让医生看看。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "颈肩",
+        "不适",
+        "就医提醒"
+      ],
+      "id": "daily_life-1365",
+      "generated_date": "2026-12-20",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "category": "daily_life",
+      "category_cn": "生活琐事",
+      "trigger": "冰箱里剩的半棵白菜不知道怎么处理",
+      "condition": "剩食材处理",
+      "response": "切片清炒最省事，剩下的菜帮可以切细丝拌点醋当小菜。要我给你一个十分钟的做法吗？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "做饭",
+        "剩菜",
+        "生活"
+      ],
+      "id": "daily_life-1366",
+      "generated_date": "2026-12-20",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "category": "daily_life",
+      "category_cn": "身体不舒服时的日常交流",
+      "trigger": "早上起来喉咙干得像砂纸",
+      "condition": "用户喉咙不适，不给诊断只给关怀与就医提醒",
+      "response": "先小口喝温水，别一口猛灌。房间如果开了一夜空调，放盆水或调高一点湿度会舒服些。要是伴随发烧或吞咽困难，记得及时就医。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "喉咙",
+        "不适",
+        "就医提醒"
+      ],
+      "id": "daily_life-1367",
+      "generated_date": "2026-12-20",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "category": "daily_life",
+      "category_cn": "生活琐事",
+      "trigger": "钥匙又反锁在屋里了",
+      "condition": "用户被锁门外，需要应急建议",
+      "response": "别慌，先想想有没有备用钥匙放在信任的人那儿。没有的话联系物业或正规开锁服务，记得出示证件；我也可以帮你列个以后防忘的小清单。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "钥匙",
+        "生活",
+        "应急"
+      ],
+      "id": "daily_life-1368",
+      "generated_date": "2026-12-20",
       "quality": "qualified",
       "qc_reasons": []
     }

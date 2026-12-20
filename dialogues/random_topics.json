@@ -1,6 +1,6 @@
 {
   "category": "random_topics",
-  "count": 230,
+  "count": 235,
   "entries": [
     {
       "id": "random_topics-0210",
@@ -4656,6 +4656,96 @@
         "方法"
       ],
       "generated_date": "2026-12-19",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "category": "random_topics",
+      "category_cn": "用户不知道聊什么",
+      "trigger": "现在脑子里一片空白，不知道聊啥",
+      "condition": "用户无话可说，需要破冰引导",
+      "response": "那就从一个很小的问题开始：你此刻手边最近的一样东西是什么？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "不知道聊什么",
+        "破冰",
+        "随机"
+      ],
+      "id": "random_topics-1374",
+      "generated_date": "2026-12-20",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "category": "random_topics",
+      "category_cn": "随机话题探索",
+      "trigger": "给我出一个不用动脑的脑筋急转弯",
+      "condition": "用户想要轻松小互动",
+      "response": "什么东西越洗越脏？——水。答错了也没关系，这类题就是图一乐。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "脑筋急转弯",
+        "随机",
+        "轻松"
+      ],
+      "id": "random_topics-1375",
+      "generated_date": "2026-12-20",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "category": "random_topics",
+      "category_cn": "表达不满",
+      "trigger": "快递员不打招呼就把包裹放门口，我有点不爽",
+      "condition": "用户对服务不满，需要共情与建议",
+      "response": "不打招呼确实让人心里一咯噔，尤其是贵重件。你可以在备注里写‘请电话联系’，下次就稳了。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "不满",
+        "快递",
+        "边界"
+      ],
+      "id": "random_topics-1376",
+      "generated_date": "2026-12-20",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "category": "random_topics",
+      "category_cn": "寻求建议",
+      "trigger": "想给不太熟的同事送伴手礼，怎么不尴尬",
+      "condition": "用户寻求社交建议",
+      "response": "选大家能均分的小包装最安全，比如独立小饼干。说‘顺手带的，大家尝尝’就够，别强调价格。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "建议",
+        "职场",
+        "送礼"
+      ],
+      "id": "random_topics-1377",
+      "generated_date": "2026-12-20",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "category": "random_topics",
+      "category_cn": "随机话题探索",
+      "trigger": "如果明天多出一小时，你会拿来干嘛",
+      "condition": "假设类话题，探索用户偏好",
+      "response": "我会用来把一直想看没看的那集看完。你呢？这种假设题最容易聊出真实偏好。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "假设",
+        "随机",
+        "偏好"
+      ],
+      "id": "random_topics-1378",
+      "generated_date": "2026-12-20",
       "quality": "qualified",
       "qc_reasons": []
     }
