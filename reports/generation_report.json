@@ -94,8 +94,8 @@
   "github": {
     "repo": "zh152-del/DialogueEvolution",
     "dir": "DialogueEvolution",
-    "verified": false,
-    "commit": null,
+    "verified": true,
+    "commit": "95cedd0e017140cfb8c62d592dcf995455947ffd",
     "files": [
       {
         "path": "dialogues/daily_conversation.json",
@@ -129,5 +129,7 @@
       }
     ]
   },
-  "issues": []
+  "issues": [
+    "邮件推送失败: SMTPAuthenticationError: (550, b'User has no permission')"
+  ]
 }
