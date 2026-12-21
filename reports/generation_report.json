@@ -94,8 +94,8 @@
   "github": {
     "repo": "zh152-del/DialogueEvolution",
     "dir": "DialogueEvolution",
-    "verified": false,
-    "commit": null,
+    "verified": true,
+    "commit": "2f711e8d7babdd0bf7b3c4419c5849d07330fcaa",
     "files": [
       {
         "path": "dialogues/daily_conversation.json",
@@ -129,5 +129,7 @@
       }
     ]
   },
-  "issues": []
+  "issues": [
+    "邮件推送未完成：使用给定授权码登录 smtp.163.com:465 被拒（550 User has no permission）；同一授权码登录 imap.163.com:993 亦报 Login error or password error。判断为授权码无效/过期或邮箱 SMTP 服务未开启，属账号侧问题，非代码可绕过。除发信外，其余步骤（去重生成、质检、合并打包、上传、读回验证）全部完成。"
+  ]
 }
