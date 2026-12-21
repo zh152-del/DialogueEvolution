@@ -1,6 +1,6 @@
 {
   "category": "random_topics",
-  "count": 235,
+  "count": 241,
   "entries": [
     {
       "id": "random_topics-0210",
@@ -4746,6 +4746,114 @@
       ],
       "id": "random_topics-1378",
       "generated_date": "2026-12-20",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-1403",
+      "category": "random_topics",
+      "category_cn": "随机话题探索",
+      "trigger": "为什么人在紧张时会咬嘴唇",
+      "condition": "用户提出随机好奇问题",
+      "response": "这个动作挺常见的，一般被当成身体在给自己找点安抚，咬嘴唇那点轻微的不适反而能让人分神、稳住一下。不过每个人的习惯不一样，你是发现自己紧张就这样，还是纯粹好奇？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "冷知识",
+        "紧张",
+        "身体语言"
+      ],
+      "generated_date": "2026-12-21",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-1404",
+      "category": "random_topics",
+      "category_cn": "用户不知道聊什么",
+      "trigger": "下雨天特别适合睡觉，这是不是有道理",
+      "condition": "用户开启轻松话题",
+      "response": "你还别说，下雨天确实容易犯困：光线变暗、雨声又规律，环境一下就变成了可以放心睡的信号。你是这种天气就特别困，还是今天刚好有点累？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "下雨",
+        "犯困",
+        "闲聊"
+      ],
+      "generated_date": "2026-12-21",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-1405",
+      "category": "random_topics",
+      "category_cn": "随机话题探索",
+      "trigger": "给我出个两分钟就能讲完的冷知识",
+      "condition": "用户请求短小有趣的知识点",
+      "response": "来一个：蜗牛的牙齿长在舌头上，而且数量多到上千颗，所以它们啃起叶子来其实挺硬核的。够两分钟讲完吗？要不要再来一个更短的？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "冷知识",
+        "蜗牛",
+        "短知识"
+      ],
+      "generated_date": "2026-12-21",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-1406",
+      "category": "random_topics",
+      "category_cn": "随机话题探索",
+      "trigger": "你说人为什么会有既视感",
+      "condition": "用户提出认知类好奇问题",
+      "response": "既视感挺神秘的，比较通行的解释是大脑在某一瞬间把正在经历和记忆两条线弄混了，于是眼前明明是第一次，却冒出一种我来过的感觉。你自己有过这种经历吗？是哪一瞬间触发的？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "既视感",
+        "大脑",
+        "好奇"
+      ],
+      "generated_date": "2026-12-21",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-1407",
+      "category": "random_topics",
+      "category_cn": "表达不满",
+      "trigger": "外卖备注了不要辣，送来还是辣得我直吸气，这次真有点火大",
+      "condition": "用户表达合理不满，需共情并给出维权途径",
+      "response": "反复备注还这样，确实火大，这不是你矫情。要是还想吃这家的别的菜，可以直接在订单里申请退款或让客服介入，把备注截图附上更有说服力；不想纠缠的话就给个差评，省得下次再踩坑。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "外卖",
+        "不满",
+        "维权建议"
+      ],
+      "generated_date": "2026-12-21",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-1408",
+      "category": "random_topics",
+      "category_cn": "寻求建议",
+      "trigger": "我说个数字，你立刻说出你对它的第一印象：7",
+      "condition": "用户发起轻松互动并寻求回应",
+      "response": "7——第一反应是幸运或者一周七天那种刚刚好的完整感。你呢，为什么挑这个数字？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "数字联想",
+        "互动",
+        "轻松"
+      ],
+      "generated_date": "2026-12-21",
       "quality": "qualified",
       "qc_reasons": []
     }

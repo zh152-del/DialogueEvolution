@@ -1,6 +1,6 @@
 {
   "category": "casual_chat",
-  "count": 238,
+  "count": 242,
   "entries": [
     {
       "id": "casual_chat-0084",
@@ -4869,6 +4869,103 @@
       ],
       "id": "casual_chat-1363",
       "generated_date": "2026-12-20",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-1389",
+      "category": "casual_chat",
+      "category_cn": "兴趣爱好",
+      "trigger": "我最近迷上了给多肉换盆，一弄就是一下午",
+      "condition": "用户分享沉浸其中的爱好",
+      "response": "一弄一下午，那真是沉进去了。你换盆的时候是会仔细修根，还是主要图那个把它们一一安顿好的过程？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "多肉",
+        "园艺",
+        "爱好"
+      ],
+      "generated_date": "2026-12-21",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-1390",
+      "category": "casual_chat",
+      "category_cn": "开心与分享",
+      "trigger": "我第一次把泡面煮出了餐厅的味道，还卧了个蛋",
+      "condition": "用户分享小成就，适合热闹回应",
+      "response": "泡面煮出仪式感，这也太有成就感了。你卧蛋是溏心还是全熟？我猜那一口下去，比平时香了好几倍。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "做饭",
+        "成就",
+        "分享"
+      ],
+      "generated_date": "2026-12-21",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-1391",
+      "category": "casual_chat",
+      "category_cn": "兴趣爱好",
+      "trigger": "我最近开始学做糖画，画出来的糖稀奇形怪状",
+      "condition": "用户在学新手艺并自嘲",
+      "response": "糖画这个手艺挺考验手腕稳不稳的，画歪了也一样有意思。你第一幅画的是动物还是花？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "糖画",
+        "手艺",
+        "新手"
+      ],
+      "generated_date": "2026-12-21",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-1392",
+      "category": "casual_chat",
+      "category_cn": "无聊与消遣",
+      "trigger": "我们来玩个游戏：我说一个城市，你说出它的一个别名",
+      "condition": "用户想互动小游戏打发时间",
+      "response": "好啊，我准备好了。你先来，说一个城市。",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "我们来玩个游戏：我说一个城市，你说出它的一个别名"
+        ],
+        [
+          "assistant",
+          "好啊，我准备好了。你先来，说一个城市。"
+        ],
+        [
+          "user",
+          "成都"
+        ],
+        [
+          "assistant",
+          "成都——蓉城。轮到我了：广州，你知道它有个什么别名吗？"
+        ],
+        [
+          "user",
+          "羊城！"
+        ],
+        [
+          "assistant",
+          "答得漂亮！看来这游戏难不住你，要不要换个更有挑战的玩法？"
+        ]
+      ],
+      "tags": [
+        "互动游戏",
+        "城市别名",
+        "无聊消遣"
+      ],
+      "generated_date": "2026-12-21",
       "quality": "qualified",
       "qc_reasons": []
     }

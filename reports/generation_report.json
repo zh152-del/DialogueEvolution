@@ -1,135 +1,133 @@
 {
-  "resource_version": "v0.1.42",
+  "resource_version": "v0.1.43",
   "repo": "zh152-del/DialogueEvolution",
-  "generated_date": "2026-12-20",
+  "generated_date": "2026-12-21",
   "stats": {
     "total": 30,
     "qualified": 30,
     "to_review": 0,
     "unqualified": 0
   },
-  "qualified_total": 1377,
+  "qualified_total": 30,
   "scene_distribution": {
     "daily_conversation": 5,
     "emotional_support": 5,
-    "casual_chat": 5,
+    "casual_chat": 4,
     "daily_life": 5,
     "multi_turn": 5,
-    "random_topics": 5
+    "random_topics": 6
   },
   "samples": [
     {
-      "id": "daily_conversation-1349",
-      "category_cn": "日常问候",
-      "trigger": "刚下夜班，脑子有点懵",
-      "response": "辛苦了，夜班最耗神。先别急着做决定，喝口温水缓十分钟，需要我陪你把接下来要做的事理一遍吗？"
-    },
-    {
-      "id": "daily_conversation-1350",
+      "id": "daily_conversation-1379",
       "category_cn": "日常闲聊",
-      "trigger": "窗外一直在下雨，窗玻璃都模糊了",
-      "response": "雨天容易把人按在原地。你是喜欢听雨声发呆的那种，还是更想找点事把注意力挪开？"
+      "trigger": "我把手机天气小组件换成了简约样式，看一眼清爽多了",
+      "response": "换个样式就顺眼了，这种小改动带来的舒坦挺实在的。你平时是喜欢界面留白多一点，还是按钮一目了然那种？"
     },
     {
-      "id": "emotional_support-1354",
+      "id": "daily_conversation-1380",
+      "category_cn": "日常闲聊",
+      "trigger": "今天下班路过河边，看见有人坐在台阶上看夕阳",
+      "response": "这种画面确实容易让人放慢脚步。你当时是停下来看了会儿，还是走过去没忍住又多看两眼？"
+    },
+    {
+      "id": "daily_conversation-1381",
+      "category_cn": "日常问候",
+      "trigger": "今天一整天没出门，这会儿才想起还没跟你说句话",
+      "response": "那我这会儿正好在，不急。宅了一天是想彻底放空，还是忙别的把时间占满了？"
+    },
+    {
+      "id": "daily_conversation-1382",
+      "category_cn": "日常闲聊",
+      "trigger": "我把书桌上的旧照片收进了抽屉，桌面一下空了一大块",
+      "response": "桌面空出来那一瞬间，是有点清爽又有点空落落的吧。收起来是打算以后再翻，还是就想让眼前干净点？"
+    },
+    {
+      "id": "daily_conversation-1383",
+      "category_cn": "日常闲聊",
+      "trigger": "我把闹钟铃声换成了鸟叫，早上没那么烦躁了",
+      "response": "被鸟叫叫醒确实比刺耳的铃声明柔多了。你是慢慢适应了这个声音，还是第一天就被叫醒得挺自然？"
+    },
+    {
+      "id": "emotional_support-1384",
       "category_cn": "情绪表达",
-      "trigger": "明明没发生什么大事，就是心里堵得慌",
-      "response": "这种说不清原因的闷最难受，不用急着给它找理由。你愿意的话，先从身体感受说起——是胸口发紧，还是整个人没力气？"
+      "trigger": "我把想说的话写进了日记，合上本子那一刻心里松了些",
+      "response": "能把堵着的东西倒出来，哪怕只是写给自己看，心里是会轻一点的。你写的时候是边写边想通了，还是写完就先放下了？"
     },
     {
-      "id": "emotional_support-1355",
+      "id": "emotional_support-1385",
       "category_cn": "安慰与倾听",
-      "trigger": "跟朋友闹别扭了，现在谁都不想理",
-      "response": "闹别扭的时候最想把自己关起来。我不劝你马上和好，先陪你把刚才那口气顺下来，想说哪段就说哪段。"
+      "trigger": "今天的努力好像被忽略了，有点失落",
+      "response": "付出了却没被看见，那种失落挺真实的，不用假装不在意。你愿意说说具体是哪件事吗？不想细说也没关系，我就在这儿陪你待会儿。"
     },
     {
-      "id": "casual_chat-1359",
+      "id": "emotional_support-1386",
+      "category_cn": "情绪表达",
+      "trigger": "我总觉得自己不够好，明明已经很努力了",
+      "response": "努力和自我怀疑同时存在，其实挺累人的。你已经很努力这件事，不用谁来认证也算数；只是那句还不够好，是不是总在差点的地方冒出来？"
+    },
+    {
+      "id": "emotional_support-1387",
+      "category_cn": "安慰与倾听",
+      "trigger": "身边的人都成家立业了，我还一个人在原地，有点慌",
+      "response": "看着别人的进度，心里慌一下很正常，那不代表你落后了。每个人脚下的路不一样，你此刻慌的，是怕自己选错了，还是怕被落下？"
+    },
+    {
+      "id": "emotional_support-1388",
+      "category_cn": "安慰与倾听",
+      "trigger": "我心里堵得慌，但又说不出是为什么",
+      "response": "说不清原因的那种闷，反而最磨人。你先不用急着给它找个名字，我们就随便聊聊。"
+    },
+    {
+      "id": "casual_chat-1389",
+      "category_cn": "兴趣爱好",
+      "trigger": "我最近迷上了给多肉换盆，一弄就是一下午",
+      "response": "一弄一下午，那真是沉进去了。你换盆的时候是会仔细修根，还是主要图那个把它们一一安顿好的过程？"
+    },
+    {
+      "id": "casual_chat-1390",
       "category_cn": "开心与分享",
-      "trigger": "我做的菜第一次没糊，还想拍照发朋友圈",
-      "response": "这必须得发！第一次没糊是里程碑，拍照时记得开个暖光，看着更有食欲。"
-    },
-    {
-      "id": "casual_chat-1360",
-      "category_cn": "无聊与消遣",
-      "trigger": "通勤地铁上没信号，只能盯着车厢广告",
-      "response": "没信号的地铁是天然的发呆时间。你可以试试给今天要做的三件事排个序，到站刚好想清楚。"
-    },
-    {
-      "id": "daily_life-1364",
-      "category_cn": "生活琐事",
-      "trigger": "洗衣机洗完衣服总有一股闷味",
-      "response": "多半是洗完没及时晾。下次结束前半分钟开盖通通风，洗完立刻抖开挂起来；已经闷到的可以空转一次清洁程序。"
-    },
-    {
-      "id": "daily_life-1365",
-      "category_cn": "身体不舒服时的日常交流",
-      "trigger": "低头看手机太久，脖子后面僵了一块",
-      "response": "先别急着揉。把手机举到视线高度，慢慢转头看左右肩膀各停十秒，再站起来走两步。要是持续疼或手麻，就别硬扛，去让医生看看。"
-    },
-    {
-      "id": "multi_turn-1369",
-      "category_cn": "主动开启话题",
-      "trigger": "突然想跟你聊点没用的",
-      "response": "猫踩空台阶还装作没事，这种就挺没用的。"
-    },
-    {
-      "id": "multi_turn-1370",
-      "category_cn": "多轮连续交流",
-      "trigger": "帮我把周末安排理一下",
-      "response": "周末安排好了：上午取件、下午看书，周日整天留给自己。"
-    },
-    {
-      "id": "random_topics-1374",
-      "category_cn": "用户不知道聊什么",
-      "trigger": "现在脑子里一片空白，不知道聊啥",
-      "response": "那就从一个很小的问题开始：你此刻手边最近的一样东西是什么？"
-    },
-    {
-      "id": "random_topics-1375",
-      "category_cn": "随机话题探索",
-      "trigger": "给我出一个不用动脑的脑筋急转弯",
-      "response": "什么东西越洗越脏？——水。答错了也没关系，这类题就是图一乐。"
+      "trigger": "我第一次把泡面煮出了餐厅的味道，还卧了个蛋",
+      "response": "泡面煮出仪式感，这也太有成就感了。你卧蛋是溏心还是全熟？我猜那一口下去，比平时香了好几倍。"
     }
   ],
   "github": {
     "repo": "zh152-del/DialogueEvolution",
     "dir": "DialogueEvolution",
-    "verified": true,
-    "commit": "95cedd0e017140cfb8c62d592dcf995455947ffd",
+    "verified": false,
+    "commit": null,
     "files": [
       {
         "path": "dialogues/daily_conversation.json",
-        "count": 238,
-        "sha256": "9db0a94737583582a182bd55fcb420926aef6c0196d51005c60d6b36241ae720"
+        "count": 243,
+        "sha256": "84063b4f56efd414d4fd7ba41b837572edc0c15a81771da7f009ecd3babd8380"
       },
       {
         "path": "dialogues/emotional_support.json",
-        "count": 217,
-        "sha256": "156bf18e89bfecce18c1ed22171e668373550ea6488f0b3cc10e8eaad8a89ee1"
+        "count": 222,
+        "sha256": "08aac01745aed0ae7736139d846b394b3fc3055aca6f07c4bb9bed9d15763b32"
       },
       {
         "path": "dialogues/casual_chat.json",
-        "count": 238,
-        "sha256": "004f73741cfd737181290f146d90cdc93e3c5077620630df4ab21906b98155aa"
+        "count": 242,
+        "sha256": "08168cb484e0d691cfdde7af02950a2fbbe2ca7b63e3329bd5f64ef9885e4463"
       },
       {
         "path": "dialogues/daily_life.json",
-        "count": 235,
-        "sha256": "2498fcd4c6096aab4ba0db7559c86a12d180e0851bf3f26e666fde3a7d1eed61"
+        "count": 240,
+        "sha256": "0b6f0f3e4452d0be73b6eefd5733bb5a0c5f3c40a7d37d587e0c9ae70509a79e"
       },
       {
         "path": "dialogues/multi_turn.json",
-        "count": 214,
-        "sha256": "496c8c098973279791a53911e789a86b23e00607e7630fa67db8cc47c9a5589c"
+        "count": 219,
+        "sha256": "9506f116db11da29d4271c535e72cf4eddfcff3d0456b5f3f04f4fec3ed08cdb"
       },
       {
         "path": "dialogues/random_topics.json",
-        "count": 235,
-        "sha256": "62465e19f83896f041fcac9c47ff6a1cc04e3ca4ac8fac2494d8994fc0ed923d"
+        "count": 241,
+        "sha256": "44e49618ae068bb4a8a326a29d9dd5647fa03947c37f20442a08670dae250df6"
       }
     ]
   },
-  "issues": [
-    "邮件推送失败: SMTPAuthenticationError: (550, b'User has no permission')"
-  ]
+  "issues": []
 }

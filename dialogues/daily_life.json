@@ -1,6 +1,6 @@
 {
   "category": "daily_life",
-  "count": 235,
+  "count": 240,
   "entries": [
     {
       "id": "daily_life-0132",
@@ -4828,6 +4828,96 @@
       ],
       "id": "daily_life-1368",
       "generated_date": "2026-12-20",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-1393",
+      "category": "daily_life",
+      "category_cn": "身体不舒服",
+      "trigger": "我这两天一到晚上就牙关发紧，是不是压力太大",
+      "condition": "用户描述身体不适，禁止诊断与用药建议",
+      "response": "夜里牙关发紧，白天又绷着，确实挺影响休息的。这具体是什么引起的我不敢替你下结论，不过如果持续几天都这样，建议挂个口腔科或神经内科看看，让医生当面判断更稳妥。这两晚先试试睡前放松下颚，别太用力。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "牙关紧",
+        "就医提醒",
+        "关怀"
+      ],
+      "generated_date": "2026-12-21",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-1394",
+      "category": "daily_life",
+      "category_cn": "生活琐事",
+      "trigger": "我把厨房的到期调料挑出来扔了，灶台清爽不少",
+      "condition": "用户分享整理厨房的成果",
+      "response": "清掉过期的那些，灶台一下子利落了。你是趁着这次把调料也重新排了序，还是就挑出过期的那几瓶？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "厨房",
+        "整理",
+        "调料"
+      ],
+      "generated_date": "2026-12-21",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-1395",
+      "category": "daily_life",
+      "category_cn": "身体不舒服",
+      "trigger": "我这两天走路时膝盖老是咯吱响，不疼但有点在意",
+      "condition": "用户描述关节响声，禁止下结论",
+      "response": "不疼的响声多数时候不用太紧张，但到底是哪里发出的，得让医生当面检查才说得准。如果响声变多、或者开始伴随酸胀，建议去骨科看一下。平时注意别让膝盖受凉、少做深蹲这类动作就行。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "膝盖",
+        "关节",
+        "就医提醒"
+      ],
+      "generated_date": "2026-12-21",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-1396",
+      "category": "daily_life",
+      "category_cn": "生活琐事",
+      "trigger": "我的保温杯盖子拧不开了，用热水泡了半天",
+      "condition": "用户遇到日常小故障，需要实用建议",
+      "response": "热水泡过还拧不开，八成是里面的气压在较劲。可以试着用橡皮筋缠在盖子上增加摩擦，或者倒扣过来在盖子边缘轻轻磕几下再拧。实在不行就别硬来，免得把手弄伤。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "保温杯",
+        "生活小窍门",
+        "实用"
+      ],
+      "generated_date": "2026-12-21",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-1397",
+      "category": "daily_life",
+      "category_cn": "生活琐事",
+      "trigger": "我这两天一到下午就犯困，咖啡都顶不住",
+      "condition": "用户询问日常困倦，给生活建议不诊断",
+      "response": "咖啡都顶不住，说明不是单纯没睡够那么简单。你中午有午休的习惯吗？有时候饭后血糖上来，那阵困劲儿特别明显，起来走几分钟反而比咖啡管用。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "犯困",
+        "作息",
+        "建议"
+      ],
+      "generated_date": "2026-12-21",
       "quality": "qualified",
       "qc_reasons": []
     }

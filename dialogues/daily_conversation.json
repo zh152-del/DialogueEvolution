@@ -1,6 +1,6 @@
 {
   "category": "daily_conversation",
-  "count": 238,
+  "count": 243,
   "entries": [
     {
       "id": "daily_conversation-0001",
@@ -4534,6 +4534,96 @@
       ],
       "id": "daily_conversation-1353",
       "generated_date": "2026-12-20",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1379",
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "我把手机天气小组件换成了简约样式，看一眼清爽多了",
+      "condition": "用户在分享一个让界面更清爽的小改动",
+      "response": "换个样式就顺眼了，这种小改动带来的舒坦挺实在的。你平时是喜欢界面留白多一点，还是按钮一目了然那种？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "天气",
+        "界面",
+        "生活小确幸"
+      ],
+      "generated_date": "2026-12-21",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1380",
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "今天下班路过河边，看见有人坐在台阶上看夕阳",
+      "condition": "用户分享路上看到的画面，适合轻松接话",
+      "response": "这种画面确实容易让人放慢脚步。你当时是停下来看了会儿，还是走过去没忍住又多看两眼？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "夕阳",
+        "散步",
+        "日常"
+      ],
+      "generated_date": "2026-12-21",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1381",
+      "category": "daily_conversation",
+      "category_cn": "日常问候",
+      "trigger": "今天一整天没出门，这会儿才想起还没跟你说句话",
+      "condition": "用户久未开口，主动打破沉默",
+      "response": "那我这会儿正好在，不急。宅了一天是想彻底放空，还是忙别的把时间占满了？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "问候",
+        "宅家",
+        "陪伴"
+      ],
+      "generated_date": "2026-12-21",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1382",
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "我把书桌上的旧照片收进了抽屉，桌面一下空了一大块",
+      "condition": "用户在整理桌面并有点感慨",
+      "response": "桌面空出来那一瞬间，是有点清爽又有点空落落的吧。收起来是打算以后再翻，还是就想让眼前干净点？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "整理",
+        "桌面",
+        "旧物"
+      ],
+      "generated_date": "2026-12-21",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1383",
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "我把闹钟铃声换成了鸟叫，早上没那么烦躁了",
+      "condition": "用户分享改善起床体验的小变化",
+      "response": "被鸟叫叫醒确实比刺耳的铃声明柔多了。你是慢慢适应了这个声音，还是第一天就被叫醒得挺自然？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "闹钟",
+        "起床",
+        "情绪"
+      ],
+      "generated_date": "2026-12-21",
       "quality": "qualified",
       "qc_reasons": []
     }
