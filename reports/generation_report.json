@@ -129,5 +129,7 @@
       }
     ]
   },
-  "issues": []
+  "issues": [
+    "邮件推送失败：SMTPAuthenticationError(550, b'User has no permission')，SMTP_SSL smtp.163.com:465 及 25/587 STARTTLS、多种 local_hostname 与用户名格式均被拒，判定为163账号侧授权码无效或未开通SMTP服务权限；本轮报告未送达，需在163网页端确认客户端授权码与SMTP服务状态后重试发送。"
+  ]
 }
