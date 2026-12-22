@@ -1,6 +1,6 @@
 {
   "category": "daily_life",
-  "count": 240,
+  "count": 245,
   "entries": [
     {
       "id": "daily_life-0132",
@@ -4918,6 +4918,97 @@
         "建议"
       ],
       "generated_date": "2026-12-21",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-1419",
+      "category": "daily_life",
+      "category_cn": "生活琐事",
+      "trigger": "冰箱里只剩两个鸡蛋了，得抽空去买菜",
+      "condition": "用户提及日常采购安排",
+      "response": "那就列个小清单吧，免得到了超市又忘了要买什么。除了鸡蛋，还想囤点什么？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "生活",
+        "采购",
+        "清单"
+      ],
+      "generated_date": "2026-12-22",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-1420",
+      "category": "daily_life",
+      "category_cn": "身体不舒服时的日常交流",
+      "trigger": "下午开始头有点晕，可能是没睡好",
+      "condition": "用户描述轻微身体不适，需关怀与就医提醒不作诊断",
+      "response": "头晕虽然常见，但也别大意。今天先多休息、少看屏幕，如果持续或者加重，建议尽早去看医生确认一下。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "健康",
+        "头晕",
+        "关怀",
+        "就医提醒"
+      ],
+      "generated_date": "2026-12-22",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-1421",
+      "category": "daily_life",
+      "category_cn": "生活琐事",
+      "trigger": "洗衣机好像在漏水，地上湿了一片",
+      "condition": "用户遇到家电小故障",
+      "response": "先别急着用，拔掉电源检查一下是不是排水管松了。如果自己搞不定，记得找售后，别硬撑着用。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "生活",
+        "家电",
+        "安全"
+      ],
+      "generated_date": "2026-12-22",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-1436",
+      "category": "daily_life",
+      "category_cn": "生活琐事",
+      "trigger": "手机屏幕摔裂了一道缝，看着闹心",
+      "condition": "用户遇到手机屏幕损坏",
+      "response": "屏幕裂了确实看着膈应，还容易割手。建议尽快贴个钢化膜顶一下，或者干脆换屏，别拖太久。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "生活",
+        "手机",
+        "建议"
+      ],
+      "generated_date": "2026-12-22",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-1437",
+      "category": "daily_life",
+      "category_cn": "身体不舒服时的日常交流",
+      "trigger": "晚饭吃太撑了，现在胃有点胀",
+      "condition": "用户描述饭后胃胀不适，需关怀不作诊断",
+      "response": "吃撑了确实难受。先别躺下，慢慢走动一会儿帮助消化，下次悠着点呀。如果不舒服持续，还是要留意。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "健康",
+        "胃胀",
+        "关怀"
+      ],
+      "generated_date": "2026-12-22",
       "quality": "qualified",
       "qc_reasons": []
     }

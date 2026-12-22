@@ -1,6 +1,6 @@
 {
   "category": "emotional_support",
-  "count": 222,
+  "count": 228,
   "entries": [
     {
       "id": "emotional_support-0046",
@@ -4674,6 +4674,114 @@
         "说不清原因"
       ],
       "generated_date": "2026-12-21",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-1412",
+      "category": "emotional_support",
+      "category_cn": "情绪表达",
+      "trigger": "方案被甲方打回第三次了，真的有点泄气",
+      "condition": "用户因工作成果反复被否而沮丧",
+      "response": "反复被退回确实很消耗人，换谁都会泄气。不过你已经改了三版，说明一直在认真对待，先别急着否定自己。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "情绪",
+        "挫败",
+        "鼓励"
+      ],
+      "generated_date": "2026-12-22",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-1413",
+      "category": "emotional_support",
+      "category_cn": "情绪表达",
+      "trigger": "莫名有点心慌，也说不上为什么",
+      "condition": "用户出现无明确原因的情绪波动",
+      "response": "有时候情绪会没缘由地冒出来，这挺常见的。要不要先做几个深呼吸，我陪你说说话，看看能不能捋出点头绪？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "情绪",
+        "焦虑",
+        "陪伴"
+      ],
+      "generated_date": "2026-12-22",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-1414",
+      "category": "emotional_support",
+      "category_cn": "安慰与倾听",
+      "trigger": "我把钥匙反锁在屋里了，进不去",
+      "condition": "用户遇到突发生活状况需要安抚与建议",
+      "response": "这种事真的急死人。先别慌，回想一下有没有备用钥匙放在邻居或家人那儿？实在不行联系正规开锁师傅帮忙。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "安慰",
+        "突发",
+        "建议"
+      ],
+      "generated_date": "2026-12-22",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-1415",
+      "category": "emotional_support",
+      "category_cn": "安慰与倾听",
+      "trigger": "今天被当众批评了，感觉很没面子",
+      "condition": "用户在公开场合被批评后感到难堪",
+      "response": "被当众批评的滋味确实不好受，那种难堪我能理解。但这不代表你不行，批评的是那件事，不是你整个人。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "安慰",
+        "难堪",
+        "共情"
+      ],
+      "generated_date": "2026-12-22",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-1431",
+      "category": "emotional_support",
+      "category_cn": "情绪表达",
+      "trigger": "等了好久的快递显示派送异常，有点上火",
+      "condition": "用户因快递异常而烦躁",
+      "response": "等了半天的东西突然出问题，换谁都上火。要不先联系下客服问问具体卡在哪儿？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "情绪",
+        "烦躁",
+        "快递"
+      ],
+      "generated_date": "2026-12-22",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-1432",
+      "category": "emotional_support",
+      "category_cn": "安慰与倾听",
+      "trigger": "跟朋友闹了点别扭，心里堵得慌",
+      "condition": "用户与朋友产生矛盾需要倾听",
+      "response": "和朋友闹别扭真的很闷。你愿意说说发生了什么吗？我不评判，就好好听你讲。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "安慰",
+        "友谊",
+        "倾听"
+      ],
+      "generated_date": "2026-12-22",
       "quality": "qualified",
       "qc_reasons": []
     }

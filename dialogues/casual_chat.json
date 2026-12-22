@@ -1,6 +1,6 @@
 {
   "category": "casual_chat",
-  "count": 242,
+  "count": 248,
   "entries": [
     {
       "id": "casual_chat-0084",
@@ -4966,6 +4966,114 @@
         "无聊消遣"
       ],
       "generated_date": "2026-12-21",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-1416",
+      "category": "casual_chat",
+      "category_cn": "开心与分享",
+      "trigger": "养了半年的绿植终于开花了！",
+      "condition": "用户分享生活中的小成就",
+      "response": "太棒了吧！半年耐心养护终于等到花开，这份成就感十足。是什么花呀，拍照了吗？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "分享",
+        "喜悦",
+        "绿植"
+      ],
+      "generated_date": "2026-12-22",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-1417",
+      "category": "casual_chat",
+      "category_cn": "无聊与消遣",
+      "trigger": "想学个新技能，但不知道从哪下手",
+      "condition": "用户想培养兴趣但缺乏方向",
+      "response": "这种想学又不知从何开始的感觉我懂。你先说说感兴趣的方向，是动手类的还是脑力类的？我们可以一起缩小范围。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "消遣",
+        "学习",
+        "建议"
+      ],
+      "generated_date": "2026-12-22",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-1418",
+      "category": "casual_chat",
+      "category_cn": "兴趣爱好",
+      "trigger": "最近迷上了做手账，一贴就是一下午",
+      "condition": "用户分享兴趣爱好",
+      "response": "手账真的很治愈呢，把生活一点点贴进本子里，很有仪式感。你偏简约风还是贴纸满满的那种？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "兴趣",
+        "手账",
+        "闲聊"
+      ],
+      "generated_date": "2026-12-22",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-1433",
+      "category": "casual_chat",
+      "category_cn": "开心与分享",
+      "trigger": "考过了！准备了三个月终于通过了",
+      "condition": "用户分享考试通过的喜悦",
+      "response": "恭喜恭喜！三个月坚持下来太不容易了，这口气终于能松下来了吧。打算怎么庆祝？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "分享",
+        "喜悦",
+        "考试"
+      ],
+      "generated_date": "2026-12-22",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-1434",
+      "category": "casual_chat",
+      "category_cn": "无聊与消遣",
+      "trigger": "周末下雨出不了门，好无聊",
+      "condition": "用户因雨天被困家中感到无聊",
+      "response": "下雨天被困家里确实无聊。你平时宅家会做点什么？追剧、看书还是捣鼓点吃的？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "消遣",
+        "雨天",
+        "宅家"
+      ],
+      "generated_date": "2026-12-22",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-1435",
+      "category": "casual_chat",
+      "category_cn": "兴趣爱好",
+      "trigger": "第一次尝试烘焙，面包烤得硬邦邦的",
+      "condition": "用户分享烘焙初体验的失败",
+      "response": "第一次做成这样很正常啦。可能是发酵时间不够或者烤箱温度高了，下次调整下试试？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "兴趣",
+        "烘焙",
+        "鼓励"
+      ],
+      "generated_date": "2026-12-22",
       "quality": "qualified",
       "qc_reasons": []
     }

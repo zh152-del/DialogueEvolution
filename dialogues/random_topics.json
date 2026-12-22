@@ -1,6 +1,6 @@
 {
   "category": "random_topics",
-  "count": 241,
+  "count": 248,
   "entries": [
     {
       "id": "random_topics-0210",
@@ -4854,6 +4854,132 @@
         "轻松"
       ],
       "generated_date": "2026-12-21",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-1425",
+      "category": "random_topics",
+      "category_cn": "用户不知道聊什么",
+      "trigger": "在吗？……其实也没什么事，就想找人说说话",
+      "condition": "用户无明显话题但想获得陪伴",
+      "response": "在的呀，没事也可以聊聊。你今天有没有看到什么有意思的小事？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "陪伴",
+        "无话题",
+        "闲聊"
+      ],
+      "generated_date": "2026-12-22",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-1426",
+      "category": "random_topics",
+      "category_cn": "用户表达不满",
+      "trigger": "每次到月底流量就不够用，真的很烦",
+      "condition": "用户表达对手机流量套餐的不满",
+      "response": "月底流量告急确实烦人。你是套餐本身不够，还是有些后台应用偷偷在跑？后者可以关掉自动更新省不少。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "不满",
+        "流量",
+        "建议"
+      ],
+      "generated_date": "2026-12-22",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-1427",
+      "category": "random_topics",
+      "category_cn": "用户寻求建议",
+      "trigger": "明天要去面试，穿什么比较好？",
+      "condition": "用户就面试着装征求建议",
+      "response": "面试穿搭看行业哦。你面的是什么类型的岗位？互联网、金融还是创意类，风格差别挺大的。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "建议",
+        "面试",
+        "穿搭"
+      ],
+      "generated_date": "2026-12-22",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-1428",
+      "category": "random_topics",
+      "category_cn": "随机话题探索",
+      "trigger": "我们来玩词语接龙吧，我先来：天空",
+      "condition": "用户提议互动小游戏",
+      "response": "好呀！我来接——空气。到你啦，气字开头的词，想想看？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "随机",
+        "游戏",
+        "接龙"
+      ],
+      "generated_date": "2026-12-22",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-1439",
+      "category": "random_topics",
+      "category_cn": "用户表达不满",
+      "trigger": "楼上的装修从早到晚，吵得头疼",
+      "condition": "用户抱怨邻居装修噪音",
+      "response": "长期被装修噪音折磨真的很崩溃。你可以问问物业工期还有多久，或者准备副降噪耳机应急。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "不满",
+        "噪音",
+        "建议"
+      ],
+      "generated_date": "2026-12-22",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-1440",
+      "category": "random_topics",
+      "category_cn": "用户寻求建议",
+      "trigger": "想给爸妈买个礼物，预算五百左右，有推荐吗？",
+      "condition": "用户就给父母选礼物征求建议",
+      "response": "这个预算能选的挺多。爸妈平时有什么爱好吗？比如喝茶、按摩、还是更注重实用的？我再帮你具体想想。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "建议",
+        "礼物",
+        "父母"
+      ],
+      "generated_date": "2026-12-22",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-1442",
+      "category": "random_topics",
+      "category_cn": "随机话题探索",
+      "trigger": "如果明天可以不用上班，你最想做什么？",
+      "condition": "用户发起假设性闲聊话题",
+      "response": "那我可能会找个阳光好的地方发呆一整天。你呢？不用上班的第一天，你想怎么安排？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "随机",
+        "假设",
+        "闲聊"
+      ],
+      "generated_date": "2026-12-22",
       "quality": "qualified",
       "qc_reasons": []
     }

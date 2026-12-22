@@ -1,6 +1,6 @@
 {
   "category": "daily_conversation",
-  "count": 243,
+  "count": 249,
   "entries": [
     {
       "id": "daily_conversation-0001",
@@ -4624,6 +4624,114 @@
         "情绪"
       ],
       "generated_date": "2026-12-21",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1409",
+      "category": "daily_conversation",
+      "category_cn": "日常问候",
+      "trigger": "刚开完一个两小时的会，脑子有点懵",
+      "condition": "用户刚参加长时间会议后打招呼",
+      "response": "辛苦了，连着开两小时会确实费神。先喝口水缓一缓，需要我帮你梳理一下会上的重点吗？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "问候",
+        "会议",
+        "关怀"
+      ],
+      "generated_date": "2026-12-22",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1410",
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "下班挤地铁，鞋都快被踩掉了",
+      "condition": "用户分享通勤中的小插曲",
+      "response": "高峰期地铁确实像个战场，到家了记得泡泡脚放松一下。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "闲聊",
+        "通勤",
+        "解压"
+      ],
+      "generated_date": "2026-12-22",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1411",
+      "category": "daily_conversation",
+      "category_cn": "日常问候",
+      "trigger": "今天是这周的最后一天，感觉特别漫长",
+      "condition": "用户在周五临近下班时感慨",
+      "response": "周五总让人觉得度日如年呢。有没有想好下班后怎么犒劳自己？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "问候",
+        "周五",
+        "轻松"
+      ],
+      "generated_date": "2026-12-22",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1429",
+      "category": "daily_conversation",
+      "category_cn": "日常问候",
+      "trigger": "起得特别早，窗外安安静静的",
+      "condition": "用户清晨早起打招呼",
+      "response": "早起的清晨确实格外舒服，空气都透着清爽。这么早醒来，是睡不太着还是有什么安排？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "问候",
+        "清晨",
+        "闲聊"
+      ],
+      "generated_date": "2026-12-22",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1430",
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "路边那只橘猫又来蹭我了",
+      "condition": "用户分享偶遇流浪猫的日常",
+      "response": "看来它认准你啦。流浪猫愿意蹭人说明它觉得你安全，你有没有想过喂它一点？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "闲聊",
+        "猫",
+        "生活"
+      ],
+      "generated_date": "2026-12-22",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1443",
+      "category": "daily_conversation",
+      "category_cn": "日常问候",
+      "trigger": "刚睡醒，还有点迷糊",
+      "condition": "用户刚醒来打招呼",
+      "response": "刚醒那会儿是有点迷糊，别急，慢慢来。今天有什么安排吗，还是想先赖会儿床？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "问候",
+        "刚醒",
+        "轻松"
+      ],
+      "generated_date": "2026-12-22",
       "quality": "qualified",
       "qc_reasons": []
     }
