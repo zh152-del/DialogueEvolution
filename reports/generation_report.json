@@ -153,5 +153,7 @@
       }
     ]
   },
-  "issues": []
+  "issues": [
+    "邮件推送失败：smtp.163.com:465 登录被拒 SMTPAuthenticationError(550, b'User has no permission')；imap.163.com:993 同样拒绝该客户端授权码，属邮箱端授权/服务权限问题，报告正文未能送达。"
+  ]
 }
