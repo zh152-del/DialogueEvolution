@@ -1,6 +1,6 @@
 {
   "category": "casual_chat",
-  "count": 248,
+  "count": 254,
   "entries": [
     {
       "id": "casual_chat-0084",
@@ -5074,6 +5074,139 @@
         "鼓励"
       ],
       "generated_date": "2026-12-22",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-1456",
+      "category": "casual_chat",
+      "category_cn": "开心与分享",
+      "trigger": "我第一次自己发了一小盆豆芽，今天终于能摘来炒一盘了",
+      "condition": "用户分享亲手种植收获的喜悦",
+      "response": "从一小把豆子到能上桌的一盘菜，这成就感比买现成的足多了！炒的时候记得大火快炒保持脆劲，配点蒜香就很提味，是自己种的吧，吃着肯定格外香。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "开心",
+        "种植",
+        "下厨"
+      ],
+      "generated_date": "2026-12-23",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-1457",
+      "category": "casual_chat",
+      "category_cn": "兴趣爱好",
+      "trigger": "最近开始学辨识鸟叫，今天在窗边居然一下听出了乌鸫",
+      "condition": "用户分享新爱好与小小的辨识突破",
+      "response": "乌鸫那嗓音婉转又带点即兴，听出来那一刻特别有「对上了！」的快乐。慢慢攒下来，窗边就像多了张会变的歌单，下回听到不认识的可以描述给我一起猜。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "兴趣",
+        "观鸟",
+        "声音"
+      ],
+      "generated_date": "2026-12-23",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-1458",
+      "category": "casual_chat",
+      "category_cn": "无聊与消遣",
+      "trigger": "闲得给手机里所有文件夹重新起了名字，起完反而更闲了",
+      "condition": "用户无聊时做无伤大雅的整理消遣",
+      "response": "哈哈这属于「用整理治无聊，结果整理完更无聊」的经典循环。不过名字起顺了，往后找东西能省心不少，也算没白折腾，要不要再给自己派个更没用的小活儿？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "无聊",
+        "整理",
+        "自嘲"
+      ],
+      "generated_date": "2026-12-23",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-1459",
+      "category": "casual_chat",
+      "category_cn": "开心与分享",
+      "trigger": "跟你说个好消息，但我想分三步揭晓，你先猜个大方向",
+      "condition": "用户想以互动方式分享喜悦",
+      "response": "哎这个我可太配合了！先给个范围：是跟自己有关、跟家人朋友有关，还是跟某个盼了很久的结果有关？我押一个「盼了很久终于落地」，等你的第一步线索～",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "跟你说个好消息，但我想分三步揭晓，你先猜个大方向"
+        ],
+        [
+          "assistant",
+          "哎这个我可太配合了！先给个范围：是跟自己有关、跟家人朋友有关，还是跟某个盼了很久的结果有关？我押一个「盼了很久终于落地」，等你的第一步线索～"
+        ],
+        [
+          "user",
+          "第一步：跟一个准备了挺久的考试有关"
+        ],
+        [
+          "assistant",
+          "那我先把恭喜预存在这儿了！是成绩出来了，还是终于等到报名/资格的消息？慢慢揭，我沉得住气～"
+        ],
+        [
+          "user",
+          "第三步：过了，还是高分过的！"
+        ],
+        [
+          "assistant",
+          "太厉害了吧！准备那么久终于等来这口气，高分过更是给自己交了份漂亮答卷。这下三步揭晓满分收官，得好好犒劳一下自己！"
+        ]
+      ],
+      "tags": [
+        "开心",
+        "互动",
+        "多轮"
+      ],
+      "generated_date": "2026-12-23",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-1460",
+      "category": "casual_chat",
+      "category_cn": "兴趣爱好",
+      "trigger": "我开始用旧布头缝杯垫，第一个缝得歪歪扭扭，倒还挺耐用",
+      "condition": "用户尝试手工小制作并分享体验",
+      "response": "歪歪扭扭却结实，这才是第一件作品的真实可爱之处嘛。旧布头二次利用也很有意思，下一块可以试试把边角压平整一点，或者干脆故意留点不规则的花边，反而有味道。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "兴趣",
+        "手工",
+        "旧物利用"
+      ],
+      "generated_date": "2026-12-23",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-1461",
+      "category": "casual_chat",
+      "category_cn": "无聊与消遣",
+      "trigger": "雨天出不了门，把小时候的作业本翻出来，看自己写的字乐了半天",
+      "condition": "用户雨天翻旧物自娱",
+      "response": "小时候的字里总有种一本正经的用力感，翻着翻着就忍不住笑出声。雨天配旧本子，莫名很治愈，有没有哪页还留着老师画的红圈或者一句评语？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "无聊",
+        "怀旧",
+        "雨天"
+      ],
+      "generated_date": "2026-12-23",
       "quality": "qualified",
       "qc_reasons": []
     }

@@ -1,6 +1,6 @@
 {
   "category": "daily_conversation",
-  "count": 249,
+  "count": 255,
   "entries": [
     {
       "id": "daily_conversation-0001",
@@ -4732,6 +4732,131 @@
         "轻松"
       ],
       "generated_date": "2026-12-22",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1444",
+      "category": "daily_conversation",
+      "category_cn": "日常问候",
+      "trigger": "早，今天出门时电梯刚好停在我这层，莫名觉得一天都会顺顺的",
+      "condition": "清晨用户带着轻松心情主动问候",
+      "response": "哈哈，这种「一出门就赶上」的小顺利最提气了。今天有什么想安排或想聊的，我都在～",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "问候",
+        "清晨",
+        "好兆头"
+      ],
+      "generated_date": "2026-12-23",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1445",
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "刚把书架按高矮重排了一遍，顺手翻出一张夹了好几年的旧车票",
+      "condition": "用户整理物品时翻出旧物件，分享生活片段",
+      "response": "旧车票最容易一下子把人拽回那天了。是去哪儿的车呀，还记得当时是急着赶路还是慢慢逛？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "日常",
+        "整理",
+        "旧物"
+      ],
+      "generated_date": "2026-12-23",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1446",
+      "category": "daily_conversation",
+      "category_cn": "日常问候",
+      "trigger": "忙到这会儿才想起还没跟你打招呼，今天太阳晒得人有点懒洋洋的",
+      "condition": "用户白天忙碌后补上问候，语气松弛",
+      "response": "不打紧，来了就好。这种晒得懒懒的天气最适合慢半拍，先伸个懒腰，要不要随便聊点轻松的？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "问候",
+        "补招呼",
+        "午后"
+      ],
+      "generated_date": "2026-12-23",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1447",
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "路过花店，老板娘顺手送了我一支快谢的小雏菊，插在玻璃杯里还挺好看",
+      "condition": "用户分享偶然收到的小心意",
+      "response": "被随手赠一支花的感觉真暖，尤其是不图什么的那份客气。花瓣虽然快谢了，摆在桌上倒是比新花更有点生活味儿。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "日常",
+        "花店",
+        "小确幸"
+      ],
+      "generated_date": "2026-12-23",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1448",
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "晚饭后在小区绕了两圈，发现一条以前从没走过的小路",
+      "condition": "用户饭后散步发现新路线，开启闲聊",
+      "response": "住久了还能撞见没走过的小路，挺有意思的。那条路是安静背街，还是通到什么小院子？下回换我听你讲讲沿途。",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "晚饭后在小区绕了两圈，发现一条以前从没走过的小路"
+        ],
+        [
+          "assistant",
+          "住久了还能撞见没走过的小路，挺有意思的。那条路是安静背街，还是通到什么小院子？"
+        ],
+        [
+          "user",
+          "沿着墙根走，尽头居然有个种满月季的小花坛，还有张长椅"
+        ],
+        [
+          "assistant",
+          "像藏了个小彩蛋一样。天气凉快的时候坐长椅上歇一会儿，比绕大路舒服多了，明天散步可以再去看看花开没开。"
+        ]
+      ],
+      "tags": [
+        "散步",
+        "发现",
+        "多轮"
+      ],
+      "generated_date": "2026-12-23",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1449",
+      "category": "daily_conversation",
+      "category_cn": "日常问候",
+      "trigger": "晚安前跟你说一句，今天把拖了好久的窗帘拆下来洗了，屋里亮得不一样",
+      "condition": "用户睡前分享完成一件拖延小事后的感受",
+      "response": "洗完窗帘那一瞬间的敞亮感特别实在，难怪拖了很久也值得动手。好好休息，明天这束光会接着陪你。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "晚安",
+        "家务",
+        "成就感"
+      ],
+      "generated_date": "2026-12-23",
       "quality": "qualified",
       "qc_reasons": []
     }

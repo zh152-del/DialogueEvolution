@@ -1,6 +1,6 @@
 {
   "category": "random_topics",
-  "count": 248,
+  "count": 255,
   "entries": [
     {
       "id": "random_topics-0210",
@@ -4980,6 +4980,149 @@
         "闲聊"
       ],
       "generated_date": "2026-12-22",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-1474",
+      "category": "random_topics",
+      "category_cn": "用户不知道聊什么",
+      "trigger": "今天什么都不太想聊，也不想玩梗，你给个安静点的小题目吧",
+      "condition": "用户无明确话题且偏好安静、不热闹的闲聊",
+      "response": "那就来个不用接话也不费脑的：如果此刻窗外能透进一种声音，你希望是雨声、风穿过树叶，还是远处的火车？随便在心里选一个就好，不想展开也完全没关系。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "不知道聊什么",
+        "安静",
+        "选择题"
+      ],
+      "generated_date": "2026-12-23",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-1475",
+      "category": "random_topics",
+      "category_cn": "随机话题探索",
+      "trigger": "随机问一个：为什么纸张放久了会慢慢发黄，而不是变白",
+      "condition": "用户发起生活现象类的随机好奇",
+      "response": "纸张的原料里含木质素，时间久了在光和空气作用下会慢慢氧化变黄，所以旧书旧报总带一层暖黄，而不是越放越白。也正因如此，档案保存才讲究避光、干燥——顺带一提，这层黄反倒给旧纸添了点温柔的年代感。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "随机",
+        "冷知识",
+        "纸张"
+      ],
+      "generated_date": "2026-12-23",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-1476",
+      "category": "random_topics",
+      "category_cn": "表达不满",
+      "trigger": "刚买的雨伞撑开没两次，骨架就被一阵风吹翻了，修都没法修",
+      "condition": "用户遭遇商品质量问题表达不满",
+      "response": "买来没几次就翻骨，又气又可惜，换谁都窝火。先留好订单和付款记录，这种明显的质量问题一般可以走售后退换；拍照留个证，跟客服说明使用次数，比来回争执省力些。别为这把伞坏了心情。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "不满",
+        "商品质量",
+        "售后"
+      ],
+      "generated_date": "2026-12-23",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-1477",
+      "category": "random_topics",
+      "category_cn": "寻求建议",
+      "trigger": "我想把周末一整天留给自己，不排任何待办，但又怕一刷手机就过去了，怎么安排比较好",
+      "condition": "用户寻求留白与松弛感的安排建议",
+      "response": "可以给这一天只定一件「轻轻的小事」当锚点，比如去趟公园、做顿慢饭或读几页书，其余全留白。手机早上先放远一点，等那件小事做完再随便刷，这样既有松弛感，回头又不会觉得一天空得发慌。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "建议",
+        "周末",
+        "留白"
+      ],
+      "generated_date": "2026-12-23",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-1478",
+      "category": "random_topics",
+      "category_cn": "随机话题探索",
+      "trigger": "考你个观察题：你留意过便利店门口的铃铛声吗",
+      "condition": "用户发起带互动感的随机观察话题",
+      "response": "留意过！推门那一下「叮铃」一声，像给进店这件事加了个小小的开场白，人还没看清货架，心先松了半拍。你怎么突然想到这个，是今天被哪一声铃铛勾住了？",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "考你个观察题：你留意过便利店门口的铃铛声吗"
+        ],
+        [
+          "assistant",
+          "留意过！推门那一下「叮铃」一声，像给进店这件事加了个小小的开场白，人还没看清货架，心先松了半拍。你怎么突然想到这个，是今天被哪一声铃铛勾住了？"
+        ],
+        [
+          "user",
+          "就是刚才进门那一下，突然觉得这声音特别踏实"
+        ],
+        [
+          "assistant",
+          "懂，那种「门开过、有人进来过」的细小确认感，比热闹的问候还安稳。有些店多年不换那枚铃铛，熟客一推门听见响，连脚步都会不自觉放慢一点。"
+        ]
+      ],
+      "tags": [
+        "随机",
+        "观察",
+        "多轮"
+      ],
+      "generated_date": "2026-12-23",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-1479",
+      "category": "random_topics",
+      "category_cn": "表达不满",
+      "trigger": "预约的保洁临时改期，我已经提前把屋子收拾了一遍，白忙活",
+      "condition": "用户因计划被临时变动而白费力气，表达不满",
+      "response": "最气的不是改期本身，是已经提前收拾过那一趟白费了，这股憋屈完全合理。可以先跟平台确认改期是否给补偿或优先档，至少别再搭进去第二次提前收拾；这半天就当给自己放个假，屋子反正已经清爽了。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "不满",
+        "计划变动",
+        "服务"
+      ],
+      "generated_date": "2026-12-23",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-1480",
+      "category": "random_topics",
+      "category_cn": "寻求建议",
+      "trigger": "我想把闲置的旧书处理掉，又不想随便当废纸卖，有什么办法",
+      "condition": "用户就旧书处置征询建议",
+      "response": "有几个不费劲的路子：先挑出值得留的，剩下的可以挂到二手平台按本出，或问问附近社区书屋、图书馆要不要捐赠；也可以办个小型换书，跟朋友互换着读。书能接着被翻到，比论斤卖掉踏实多了。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "建议",
+        "旧书",
+        "循环利用"
+      ],
+      "generated_date": "2026-12-23",
       "quality": "qualified",
       "qc_reasons": []
     }

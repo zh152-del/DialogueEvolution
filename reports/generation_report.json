@@ -1,135 +1,157 @@
 {
-  "resource_version": "v0.1.44",
+  "resource_version": "v0.1.45",
   "repo": "zh152-del/DialogueEvolution",
-  "generated_date": "2026-12-22",
+  "generated_date": "2026-12-23",
   "stats": {
-    "total": 35,
-    "qualified": 35,
+    "total": 37,
+    "qualified": 37,
     "to_review": 0,
     "unqualified": 0
   },
-  "qualified_total": 1442,
+  "qualified_total": 1479,
   "scene_distribution": {
     "daily_conversation": 6,
     "emotional_support": 6,
     "casual_chat": 6,
-    "daily_life": 5,
-    "multi_turn": 5,
+    "daily_life": 6,
+    "multi_turn": 6,
     "random_topics": 7
   },
   "samples": [
     {
-      "id": "daily_conversation-1409",
+      "id": "daily_conversation-1444",
       "category_cn": "日常问候",
-      "trigger": "刚开完一个两小时的会，脑子有点懵",
-      "response": "辛苦了，连着开两小时会确实费神。先喝口水缓一缓，需要我帮你梳理一下会上的重点吗？"
+      "trigger": "早，今天出门时电梯刚好停在我这层，莫名觉得一天都会顺顺的",
+      "response": "哈哈，这种「一出门就赶上」的小顺利最提气了。今天有什么想安排或想聊的，我都在～"
     },
     {
-      "id": "daily_conversation-1410",
+      "id": "daily_conversation-1445",
       "category_cn": "日常闲聊",
-      "trigger": "下班挤地铁，鞋都快被踩掉了",
-      "response": "高峰期地铁确实像个战场，到家了记得泡泡脚放松一下。"
+      "trigger": "刚把书架按高矮重排了一遍，顺手翻出一张夹了好几年的旧车票",
+      "response": "旧车票最容易一下子把人拽回那天了。是去哪儿的车呀，还记得当时是急着赶路还是慢慢逛？"
     },
     {
-      "id": "daily_conversation-1411",
+      "id": "daily_conversation-1446",
       "category_cn": "日常问候",
-      "trigger": "今天是这周的最后一天，感觉特别漫长",
-      "response": "周五总让人觉得度日如年呢。有没有想好下班后怎么犒劳自己？"
+      "trigger": "忙到这会儿才想起还没跟你打招呼，今天太阳晒得人有点懒洋洋的",
+      "response": "不打紧，来了就好。这种晒得懒懒的天气最适合慢半拍，先伸个懒腰，要不要随便聊点轻松的？"
     },
     {
-      "id": "emotional_support-1412",
+      "id": "daily_conversation-1447",
+      "category_cn": "日常闲聊",
+      "trigger": "路过花店，老板娘顺手送了我一支快谢的小雏菊，插在玻璃杯里还挺好看",
+      "response": "被随手赠一支花的感觉真暖，尤其是不图什么的那份客气。花瓣虽然快谢了，摆在桌上倒是比新花更有点生活味儿。"
+    },
+    {
+      "id": "daily_conversation-1448",
+      "category_cn": "日常闲聊",
+      "trigger": "晚饭后在小区绕了两圈，发现一条以前从没走过的小路",
+      "response": "住久了还能撞见没走过的小路，挺有意思的。那条路是安静背街，还是通到什么小院子？下回换我听你讲讲沿途。"
+    },
+    {
+      "id": "daily_conversation-1449",
+      "category_cn": "日常问候",
+      "trigger": "晚安前跟你说一句，今天把拖了好久的窗帘拆下来洗了，屋里亮得不一样",
+      "response": "洗完窗帘那一瞬间的敞亮感特别实在，难怪拖了很久也值得动手。好好休息，明天这束光会接着陪你。"
+    },
+    {
+      "id": "emotional_support-1450",
       "category_cn": "情绪表达",
-      "trigger": "方案被甲方打回第三次了，真的有点泄气",
-      "response": "反复被退回确实很消耗人，换谁都会泄气。不过你已经改了三版，说明一直在认真对待，先别急着否定自己。"
+      "trigger": "我明明没帮上什么忙，却被特意道了谢，反倒有点手足无措",
+      "response": "被认真道谢时局促，往往是因为你心里对自己要求高，怕担不起这份心意。其实对方谢的未必是结果，可能就是你在场的那份踏实，收下就好。"
     },
     {
-      "id": "emotional_support-1413",
+      "id": "emotional_support-1451",
+      "category_cn": "安慰与倾听",
+      "trigger": "家里老人住院，我白天上班晚上跑医院，今天在停车场车里坐了很久不想上楼",
+      "response": "在车里多坐一会儿，不是逃避，是身体和心在替你按一下暂停。白天顾工作、晚上顾家人，连着扛这些本来就极耗人。不用急着上楼振作，缓够了再进去，你已经做得够多了。"
+    },
+    {
+      "id": "emotional_support-1452",
       "category_cn": "情绪表达",
-      "trigger": "莫名有点心慌，也说不上为什么",
-      "response": "有时候情绪会没缘由地冒出来，这挺常见的。要不要先做几个深呼吸，我陪你说说话，看看能不能捋出点头绪？"
+      "trigger": "给朋友回消息时打了一大段，又一个字一个字删到只剩「好的」",
+      "response": "打了一长串又慢慢删掉，那种把话咽回去的感觉挺闷的。可能是怕说多了添负担，也可能是怕说不准。要不要先跟我说说原本想写的那几句？不用发出去，讲出来也算没白憋着。"
     },
     {
-      "id": "emotional_support-1414",
+      "id": "emotional_support-1453",
       "category_cn": "安慰与倾听",
-      "trigger": "我把钥匙反锁在屋里了，进不去",
-      "response": "这种事真的急死人。先别慌，回想一下有没有备用钥匙放在邻居或家人那儿？实在不行联系正规开锁师傅帮忙。"
+      "trigger": "有件事压了我一整周，今天想慢慢说给你听，你别急着给主意",
+      "response": "好，我先把建议收起来，只管听你说。想到哪句说哪句，中间卡住、绕回去都不要紧，这一周你一个人扛着已经不容易了。"
     },
     {
-      "id": "emotional_support-1415",
+      "id": "emotional_support-1454",
+      "category_cn": "情绪表达",
+      "trigger": "看到别人轻轻松松就做到了我费了好大劲才做成的事，心里有点酸",
+      "response": "费了大力气才做成，那份沉甸甸的踏实其实别人未必有；看着别人轻巧，容易只看见结果、看不见他走过的路。心里发酸很正常，不用因此怪自己小气，你的每一步都算数。"
+    },
+    {
+      "id": "emotional_support-1455",
       "category_cn": "安慰与倾听",
-      "trigger": "今天被当众批评了，感觉很没面子",
-      "response": "被当众批评的滋味确实不好受，那种难堪我能理解。但这不代表你不行，批评的是那件事，不是你整个人。"
+      "trigger": "明明知道该放手，可收拾旧东西时还是一件件舍不得扔",
+      "response": "舍不得的不是东西本身，是那段还带着温度的日子吧。不用逼自己今天一次清空，留几件真正想留的，其余慢慢来就好，回忆不会因为少了几件旧物就变淡。"
     },
     {
-      "id": "casual_chat-1416",
+      "id": "casual_chat-1456",
       "category_cn": "开心与分享",
-      "trigger": "养了半年的绿植终于开花了！",
-      "response": "太棒了吧！半年耐心养护终于等到花开，这份成就感十足。是什么花呀，拍照了吗？"
+      "trigger": "我第一次自己发了一小盆豆芽，今天终于能摘来炒一盘了",
+      "response": "从一小把豆子到能上桌的一盘菜，这成就感比买现成的足多了！炒的时候记得大火快炒保持脆劲，配点蒜香就很提味，是自己种的吧，吃着肯定格外香。"
     },
     {
-      "id": "casual_chat-1417",
-      "category_cn": "无聊与消遣",
-      "trigger": "想学个新技能，但不知道从哪下手",
-      "response": "这种想学又不知从何开始的感觉我懂。你先说说感兴趣的方向，是动手类的还是脑力类的？我们可以一起缩小范围。"
-    },
-    {
-      "id": "casual_chat-1418",
+      "id": "casual_chat-1457",
       "category_cn": "兴趣爱好",
-      "trigger": "最近迷上了做手账，一贴就是一下午",
-      "response": "手账真的很治愈呢，把生活一点点贴进本子里，很有仪式感。你偏简约风还是贴纸满满的那种？"
+      "trigger": "最近开始学辨识鸟叫，今天在窗边居然一下听出了乌鸫",
+      "response": "乌鸫那嗓音婉转又带点即兴，听出来那一刻特别有「对上了！」的快乐。慢慢攒下来，窗边就像多了张会变的歌单，下回听到不认识的可以描述给我一起猜。"
     },
     {
-      "id": "daily_life-1419",
-      "category_cn": "生活琐事",
-      "trigger": "冰箱里只剩两个鸡蛋了，得抽空去买菜",
-      "response": "那就列个小清单吧，免得到了超市又忘了要买什么。除了鸡蛋，还想囤点什么？"
+      "id": "casual_chat-1458",
+      "category_cn": "无聊与消遣",
+      "trigger": "闲得给手机里所有文件夹重新起了名字，起完反而更闲了",
+      "response": "哈哈这属于「用整理治无聊，结果整理完更无聊」的经典循环。不过名字起顺了，往后找东西能省心不少，也算没白折腾，要不要再给自己派个更没用的小活儿？"
     },
     {
-      "id": "daily_life-1420",
-      "category_cn": "身体不舒服时的日常交流",
-      "trigger": "下午开始头有点晕，可能是没睡好",
-      "response": "头晕虽然常见，但也别大意。今天先多休息、少看屏幕，如果持续或者加重，建议尽早去看医生确认一下。"
+      "id": "casual_chat-1459",
+      "category_cn": "开心与分享",
+      "trigger": "跟你说个好消息，但我想分三步揭晓，你先猜个大方向",
+      "response": "哎这个我可太配合了！先给个范围：是跟自己有关、跟家人朋友有关，还是跟某个盼了很久的结果有关？我押一个「盼了很久终于落地」，等你的第一步线索～"
     }
   ],
   "github": {
     "repo": "zh152-del/DialogueEvolution",
     "dir": "DialogueEvolution",
-    "verified": true,
-    "commit": "dfc6e156c202b47c54c3d7d52bde27b5786a8510",
+    "verified": false,
+    "commit": null,
     "files": [
       {
         "path": "dialogues/daily_conversation.json",
-        "count": 249,
-        "sha256": "8494e902374ac64ffdcf5a9b56aff0f154c88d385061919c530802887f9b7bea"
+        "count": 255,
+        "sha256": "c2032e5dfef256971a12edcdf00cf6d19d28589f3a4575c46adb5c7a0212b1af"
       },
       {
         "path": "dialogues/emotional_support.json",
-        "count": 228,
-        "sha256": "a0856bc9e07294bc3433cf61f890ce7b05921b6384107f6fb96e0c7afb4d7a91"
+        "count": 234,
+        "sha256": "b89a8ee4d4c1baf50ed189c06ea379da61a3471a5a53ab555923d914910f49ee"
       },
       {
         "path": "dialogues/casual_chat.json",
-        "count": 248,
-        "sha256": "ecd9b3512701b17c9a9730d7f706c51d140c7a47eff2ad8be205b37752682230"
+        "count": 254,
+        "sha256": "82306978ba698e8ad46469c6ef5494b0f80a6e36a2527ccd1d0a4994c7d3f097"
       },
       {
         "path": "dialogues/daily_life.json",
-        "count": 245,
-        "sha256": "30032f4a607eb5db3bbcb0cf2728c2830dbbab0f9e381804350a5e50e050e056"
+        "count": 251,
+        "sha256": "b941ecfb84f4d56be2d027e28f5de5aad2184f9d7f876e33654744e7732bee5a"
       },
       {
         "path": "dialogues/multi_turn.json",
-        "count": 224,
-        "sha256": "39b6559755b819cca4a6342e7f768606a6f524814da6f46b5e30c677feb78353"
+        "count": 230,
+        "sha256": "8c02b9bdd6745cf2c5a2eba8d7ada5ce61085dc742fe846164bd1a2032530fb6"
       },
       {
         "path": "dialogues/random_topics.json",
-        "count": 248,
-        "sha256": "644bb5ae3db5e4d77b6303d88da2073c85c9976f4502c3554a84d55f5cabef97"
+        "count": 255,
+        "sha256": "43ac5761953c30bdcd68c95f5f0f61621166b9e7ecc1fb878c5b2ed5efad9479"
       }
     ]
   },
-  "issues": [
-    "邮件推送失败：SMTPAuthenticationError(550, b'User has no permission')，SMTP_SSL smtp.163.com:465 及 25/587 STARTTLS、多种 local_hostname 与用户名格式均被拒，判定为163账号侧授权码无效或未开通SMTP服务权限；本轮报告未送达，需在163网页端确认客户端授权码与SMTP服务状态后重试发送。"
-  ]
+  "issues": []
 }

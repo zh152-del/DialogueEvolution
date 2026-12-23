@@ -1,6 +1,6 @@
 {
   "category": "emotional_support",
-  "count": 228,
+  "count": 234,
   "entries": [
     {
       "id": "emotional_support-0046",
@@ -4782,6 +4782,131 @@
         "倾听"
       ],
       "generated_date": "2026-12-22",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-1450",
+      "category": "emotional_support",
+      "category_cn": "情绪表达",
+      "trigger": "我明明没帮上什么忙，却被特意道了谢，反倒有点手足无措",
+      "condition": "用户接受感谢时感到不自在、不好意思",
+      "response": "被认真道谢时局促，往往是因为你心里对自己要求高，怕担不起这份心意。其实对方谢的未必是结果，可能就是你在场的那份踏实，收下就好。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "情绪",
+        "不好意思",
+        "被认可"
+      ],
+      "generated_date": "2026-12-23",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-1451",
+      "category": "emotional_support",
+      "category_cn": "安慰与倾听",
+      "trigger": "家里老人住院，我白天上班晚上跑医院，今天在停车场车里坐了很久不想上楼",
+      "condition": "用户长期两头奔波、情绪透支，需要被接住而非被建议",
+      "response": "在车里多坐一会儿，不是逃避，是身体和心在替你按一下暂停。白天顾工作、晚上顾家人，连着扛这些本来就极耗人。不用急着上楼振作，缓够了再进去，你已经做得够多了。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "安慰",
+        "照顾家人",
+        "疲惫"
+      ],
+      "generated_date": "2026-12-23",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-1452",
+      "category": "emotional_support",
+      "category_cn": "情绪表达",
+      "trigger": "给朋友回消息时打了一大段，又一个字一个字删到只剩「好的」",
+      "condition": "用户表达欲与顾虑拉扯后的低落",
+      "response": "打了一长串又慢慢删掉，那种把话咽回去的感觉挺闷的。可能是怕说多了添负担，也可能是怕说不准。要不要先跟我说说原本想写的那几句？不用发出去，讲出来也算没白憋着。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "情绪",
+        "欲言又止",
+        "克制"
+      ],
+      "generated_date": "2026-12-23",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-1453",
+      "category": "emotional_support",
+      "category_cn": "安慰与倾听",
+      "trigger": "有件事压了我一整周，今天想慢慢说给你听，你别急着给主意",
+      "condition": "用户准备倾诉，明确只需要倾听",
+      "response": "好，我先把建议收起来，只管听你说。想到哪句说哪句，中间卡住、绕回去都不要紧，这一周你一个人扛着已经不容易了。",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "有件事压了我一整周，今天想慢慢说给你听，你别急着给主意"
+        ],
+        [
+          "assistant",
+          "好，我先把建议收起来，只管听你说。想到哪句说哪句，中间卡住、绕回去都不要紧，这一周你一个人扛着已经不容易了。"
+        ],
+        [
+          "user",
+          "其实也不是多大的事，就是每次想开口，都怕说出来显得自己太计较"
+        ],
+        [
+          "assistant",
+          "会怕显得计较，恰恰说明你一直在替别人留余地。这不算小事，压了一周还愿意说出来，已经很不容易了，我继续听着。"
+        ]
+      ],
+      "tags": [
+        "倾听",
+        "倾诉",
+        "多轮"
+      ],
+      "generated_date": "2026-12-23",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-1454",
+      "category": "emotional_support",
+      "category_cn": "情绪表达",
+      "trigger": "看到别人轻轻松松就做到了我费了好大劲才做成的事，心里有点酸",
+      "condition": "用户产生比较心理与落差感",
+      "response": "费了大力气才做成，那份沉甸甸的踏实其实别人未必有；看着别人轻巧，容易只看见结果、看不见他走过的路。心里发酸很正常，不用因此怪自己小气，你的每一步都算数。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "情绪",
+        "比较",
+        "落差"
+      ],
+      "generated_date": "2026-12-23",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-1455",
+      "category": "emotional_support",
+      "category_cn": "安慰与倾听",
+      "trigger": "明明知道该放手，可收拾旧东西时还是一件件舍不得扔",
+      "condition": "用户面对旧物与回忆，难以割舍",
+      "response": "舍不得的不是东西本身，是那段还带着温度的日子吧。不用逼自己今天一次清空，留几件真正想留的，其余慢慢来就好，回忆不会因为少了几件旧物就变淡。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "安慰",
+        "旧物",
+        "舍不得"
+      ],
+      "generated_date": "2026-12-23",
       "quality": "qualified",
       "qc_reasons": []
     }

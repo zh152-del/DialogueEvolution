@@ -1,6 +1,6 @@
 {
   "category": "daily_life",
-  "count": 245,
+  "count": 251,
   "entries": [
     {
       "id": "daily_life-0132",
@@ -5009,6 +5009,131 @@
         "关怀"
       ],
       "generated_date": "2026-12-22",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-1462",
+      "category": "daily_life",
+      "category_cn": "生活琐事",
+      "trigger": "衣柜里的樟脑丸味儿太冲，我把衣服全拿出来晾了一下午",
+      "condition": "用户处理衣物气味的生活琐事",
+      "response": "晾一下午确实能散掉不少，收之前记得让衣柜也透透气、擦一擦隔板，味道会去得更干净。下次可以换成气味淡些的防潮盒，放衣服的地方还是少点刺鼻味儿舒服。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "生活",
+        "衣物",
+        "收纳"
+      ],
+      "generated_date": "2026-12-23",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-1463",
+      "category": "daily_life",
+      "category_cn": "生活琐事",
+      "trigger": "给路由器重启了一下，顺手把贴在背后那张字迹模糊的纸条重新誊了一遍",
+      "condition": "用户维护家用设备并整理信息标签",
+      "response": "字迹糊了再誊一遍，这种顺手把小事理清楚的动作特别舒服。纸条别贴在最靠近散热口的位置就好，受热容易再褪色；放在抽屉里或另记一份会更稳妥。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "生活",
+        "设备",
+        "整理"
+      ],
+      "generated_date": "2026-12-23",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-1464",
+      "category": "daily_life",
+      "category_cn": "身体不舒服时的日常交流",
+      "trigger": "这两天一吹冷风就忍不住流眼泪，出门得随身带纸巾",
+      "condition": "用户描述轻微不适，只做关怀与提醒，不作病因判断",
+      "response": "冷风一吹就流泪确实挺不方便，出门带纸巾是对的，也可以试试戴副防风眼镜或围巾挡一挡。如果这种情况反复出现或伴随别的明显不适，建议抽空去眼科看一下更安心，别自己硬扛。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "身体不适",
+        "关怀",
+        "就医提醒"
+      ],
+      "generated_date": "2026-12-23",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-1465",
+      "category": "daily_life",
+      "category_cn": "生活琐事",
+      "trigger": "周末想把灶台和油烟机彻底擦一遍，先从哪下手好",
+      "condition": "用户规划大扫除步骤寻求顺序建议",
+      "response": "建议从上往下、从干到湿：先把油烟机滤网拆下来泡一泡，再擦墙面和灶台，最后收拾台面和水槽，这样脏水不会往下淌到已经擦干净的地方。趁泡滤网的时间还能歇口气，不用一口气赶完。",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "周末想把灶台和油烟机彻底擦一遍，先从哪下手好"
+        ],
+        [
+          "assistant",
+          "建议从上往下、从干到湿：先把油烟机滤网拆下来泡一泡，再擦墙面和灶台，最后收拾台面和水槽，这样脏水不会往下淌到已经擦干净的地方。趁泡滤网的时间还能歇口气，不用一口气赶完。"
+        ],
+        [
+          "user",
+          "滤网油垢有点厚，光用热水泡好像不太够"
+        ],
+        [
+          "assistant",
+          "可以在温水里加一点厨房常用的中性清洁剂，泡十几分钟再软毛刷轻轻刷，一般就松动了；别用太硬的钢丝球，容易把涂层划花。戴上手套、开窗通风，慢慢弄就好。"
+        ]
+      ],
+      "tags": [
+        "生活",
+        "清洁",
+        "多轮"
+      ],
+      "generated_date": "2026-12-23",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-1466",
+      "category": "daily_life",
+      "category_cn": "身体不舒服时的日常交流",
+      "trigger": "午饭吃得太急，这会儿打嗝一直停不下来",
+      "condition": "用户描述轻微身体不适，需关怀与温和提醒",
+      "response": "吃太急确实容易打嗝，先放下手里的活儿，慢慢喝几口温水、放松一下呼吸，别急着灌气饮料。一般过一阵会自己缓下来；要是持续很久不见好或伴有明显不舒服，就别硬撑，早点找医生看看。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "身体不适",
+        "关怀",
+        "就医提醒"
+      ],
+      "generated_date": "2026-12-23",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-1467",
+      "category": "daily_life",
+      "category_cn": "生活琐事",
+      "trigger": "给阳台晾衣杆换了个新防滑垫，夹衣服终于不往下掉了",
+      "condition": "用户分享解决生活小麻烦",
+      "response": "这点小改动最值了，之前风一吹衣服连垫带夹一起滑下去，捡都懒得捡。换好之后晾衣服顺手多了，日子就是被这些顺手的小修小补一点点磨舒服的。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "生活",
+        "阳台",
+        "小改造"
+      ],
+      "generated_date": "2026-12-23",
       "quality": "qualified",
       "qc_reasons": []
     }
