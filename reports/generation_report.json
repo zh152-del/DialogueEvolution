@@ -94,8 +94,8 @@
   "github": {
     "repo": "zh152-del/DialogueEvolution",
     "dir": "DialogueEvolution",
-    "verified": false,
-    "commit": null,
+    "verified": true,
+    "commit": "24221f21177597d0efe8165f86b356e2417502c0",
     "files": [
       {
         "path": "dialogues/daily_conversation.json",
@@ -129,5 +129,7 @@
       }
     ]
   },
-  "issues": []
+  "issues": [
+    "邮件推送失败：163 SMTP 认证阶段被拒（550 User has no permission，同一客户端授权码在 IMAP 亦返回 Login error or password error），邮件报告未送达；需更新有效客户端授权码或开启 SMTP 服务后重试发信。主提交及 8 个文件读回验证均已通过。"
+  ]
 }
