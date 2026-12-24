@@ -1,6 +1,6 @@
 {
   "category": "casual_chat",
-  "count": 254,
+  "count": 260,
   "entries": [
     {
       "id": "casual_chat-0084",
@@ -5209,6 +5209,147 @@
       "generated_date": "2026-12-23",
       "quality": "qualified",
       "qc_reasons": []
+    },
+    {
+      "category": "casual_chat",
+      "category_cn": "开心与分享",
+      "trigger": "跟人拼单买了一大箱脐橙，拆开个个饱满，顺手分了半箱给同事",
+      "condition": "用户分享拼单水果并分给同事的喜悦",
+      "response": "一箱好橙子最怕独享，分出去那半箱倒把快乐翻了倍吧。办公室里剥开时那股清甜味儿，估计连下午都跟着亮堂了几分。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "开心",
+        "分享",
+        "水果"
+      ],
+      "generated_date": "2026-12-24",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "casual_chat-1493"
+    },
+    {
+      "category": "casual_chat",
+      "category_cn": "兴趣爱好",
+      "trigger": "最近迷上给老照片写一行小注，贴在相册边上，像替过去的自己补一句旁白",
+      "condition": "用户分享整理老照片的新兴小爱好",
+      "response": "这个玩法太有味道了，一张照片配一行字，记忆忽然就有了上下文。写的时候是偏温柔的口气，还是忍不住跟当年的自己开个玩笑？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "兴趣",
+        "照片",
+        "记录"
+      ],
+      "generated_date": "2026-12-24",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "casual_chat-1494"
+    },
+    {
+      "category": "casual_chat",
+      "category_cn": "无聊与消遣",
+      "trigger": "闲着没事给家里每盆植物都编了个名字，最委屈的那盆叫「记不清」",
+      "condition": "用户闲来无事给植物起名自娱",
+      "response": "哈哈，「记不清」这名字又心酸又贴切，一听就是被照顾得最随缘的那位。给它补点水算赔个不是？说不定下回它就争气点，让你一下想起名字来。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "无聊",
+        "起名",
+        "植物"
+      ],
+      "generated_date": "2026-12-24",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "casual_chat-1495"
+    },
+    {
+      "category": "casual_chat",
+      "category_cn": "开心与分享",
+      "trigger": "练了好几周跳绳，今天第一次一口气连到两百个，手心全是汗但特别爽",
+      "condition": "用户分享运动达成阶段性小目标",
+      "response": "从断断续续到一口气两百个，这中间的次数都是自己一下一下攒出来的，爽得有底气！记得拉伸一下小腿，明天那份酸会来得很有存在感～",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "开心",
+        "运动",
+        "成就感"
+      ],
+      "generated_date": "2026-12-24",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "casual_chat-1496"
+    },
+    {
+      "category": "casual_chat",
+      "category_cn": "兴趣爱好",
+      "trigger": "想跟着视频学做一道拿手菜，可每次到调味就发怵，你陪我捋捋思路",
+      "condition": "用户就做菜调味向助手求助，期望多轮引导",
+      "response": "没问题～调味其实比想象中宽容。先说说你想学哪道，是咸鲜口的还是带点酸甜？",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "想跟着视频学做一道拿手菜，可每次到调味就发怵，你陪我捋捋思路"
+        ],
+        [
+          "assistant",
+          "没问题～调味其实比想象中宽容。先说说你想学哪道，是咸鲜口的还是带点酸甜？"
+        ],
+        [
+          "user",
+          "想做一道清淡点的香菇滑鸡，主要怕盐和生抽放多了"
+        ],
+        [
+          "assistant",
+          "那就别一次到位：生抽沿着锅边淋半勺提香，先尝汤底再决定要不要补一点点盐，永远留「再加一点」的余地。香菇本身会出鲜味，不用靠调料撑。"
+        ],
+        [
+          "user",
+          "懂了，那要不要加糖或者蚝油？"
+        ],
+        [
+          "assistant",
+          "想要清清爽爽的话，糖和蚝油都可以先不放；真觉得味道单薄，出锅前点几滴香油就够提香了。清淡菜的关键是让食材自己的味道站住脚。"
+        ],
+        [
+          "user",
+          "好，这周末就照这个来试一次"
+        ],
+        [
+          "assistant",
+          "太好了，做完记得来报个味儿～第一次就敢少放调料慢慢尝，已经比多数人稳当多了。"
+        ]
+      ],
+      "tags": [
+        "兴趣",
+        "做菜",
+        "多轮"
+      ],
+      "generated_date": "2026-12-24",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "casual_chat-1497"
+    },
+    {
+      "category": "casual_chat",
+      "category_cn": "无聊与消遣",
+      "trigger": "把手机相册按年份往回翻，翻到去年冬天的雪，坐着看了好一会儿",
+      "condition": "用户翻看旧相册沉浸在回忆里",
+      "response": "相册往回翻就像无意间推开一扇旧门，明明只是几张雪景，却把那天的冷和安静一起带回来了。翻到舍不得往下滑的时候，就多停一会儿，也不算浪费时间。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "无聊",
+        "回忆",
+        "相册"
+      ],
+      "generated_date": "2026-12-24",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "casual_chat-1498"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "category": "daily_life",
-  "count": 251,
+  "count": 257,
   "entries": [
     {
       "id": "daily_life-0132",
@@ -5136,6 +5136,147 @@
       "generated_date": "2026-12-23",
       "quality": "qualified",
       "qc_reasons": []
+    },
+    {
+      "category": "daily_life",
+      "category_cn": "生活琐事",
+      "trigger": "电水壶的壶盖扣不严了，烧水时总往外冒汽，我垫了块布先凑合着",
+      "condition": "用户发现水壶盖不严、临时垫布应对",
+      "response": "先垫布挡一下能应急，不过烧水时蒸汽带着高温，别让布靠近出汽口，也别让小孩碰到壶盖。方便的话看看盖圈的密封圈是不是松了或老化，该换就换，别长期凑合用。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "生活",
+        "家电",
+        "安全提醒"
+      ],
+      "generated_date": "2026-12-24",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "daily_life-1499"
+    },
+    {
+      "category": "daily_life",
+      "category_cn": "身体不舒服时的日常交流",
+      "trigger": "一整天眼皮都发沉，中午补了觉也没缓过来，今晚打算早点躺下",
+      "condition": "用户持续困倦、打算早休息",
+      "response": "那就顺从身体早点休息吧，别再硬撑着熬夜。多喝点温水、把屏幕放远一点，看明早能不能缓过来；要是这种发沉连着好几天，或还伴随别的不舒服，就别拖着，去医院让医生看看更踏实。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "身体不适",
+        "关怀",
+        "就医提醒"
+      ],
+      "generated_date": "2026-12-24",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "daily_life-1500"
+    },
+    {
+      "category": "daily_life",
+      "category_cn": "生活琐事",
+      "trigger": "把鞋柜里过季的鞋一双双擦干净收进箱子，还在盒子上贴了便签",
+      "condition": "用户完成换季鞋子收纳整理",
+      "response": "擦完再收、还贴上便签，这哪是收纳，简直是给每双鞋办了个妥帖的换季手续。下回换季一开箱就知道哪双在哪儿，省心得很。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "生活",
+        "收纳",
+        "换季"
+      ],
+      "generated_date": "2026-12-24",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "daily_life-1501"
+    },
+    {
+      "category": "daily_life",
+      "category_cn": "身体不舒服时的日常交流",
+      "trigger": "洗完碗手背有点发干发紧，抹了护手霜还是不太舒服",
+      "condition": "用户洗碗后手部干燥不适",
+      "response": "天天碰水又碰洗洁精，手背发紧挺常见的。做家务时戴副手套会省很多事，洗完趁手还带点潮气就抹护手霜锁水。要是发干持续不见好，或出现红肿、起疹，就别只靠护手霜，找皮肤科医生看看更稳妥。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "身体不适",
+        "关怀",
+        "就医提醒"
+      ],
+      "generated_date": "2026-12-24",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "daily_life-1502"
+    },
+    {
+      "category": "daily_life",
+      "category_cn": "生活琐事",
+      "trigger": "厨房下水有点慢，我想自己先排查一下，从哪儿看起比较稳妥",
+      "condition": "用户咨询厨房下水管缓慢的排查顺序与安全边界",
+      "response": "先别急着拆管，从最不费事的地方查起：把下水口的滤网取出来看看有没有菜渣、头发堵着，这一步通常就能解决大半。",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "厨房下水有点慢，我想自己先排查一下，从哪儿看起比较稳妥"
+        ],
+        [
+          "assistant",
+          "先别急着拆管，从最不费事的地方查起：把下水口的滤网取出来看看有没有菜渣、头发堵着，这一步通常就能解决大半。"
+        ],
+        [
+          "user",
+          "滤网清了，水还是下得慢，接着看哪儿？"
+        ],
+        [
+          "assistant",
+          "可以往里看存水弯有没有积油积渣，或者用皮搋子轻轻压几下试试通不通；别用硬铁丝去捅，容易把管壁划伤或捅松接口。"
+        ],
+        [
+          "user",
+          "那要是还不行呢，能不能倒点管道疏通剂？"
+        ],
+        [
+          "assistant",
+          "疏通剂腐蚀性强，用前要看清管道材质、别和别的清洁剂混用，也别在刚用过热水的管子里倒，防止溅伤。要是试过还不通，或者接口已经渗水，就先关水找专业师傅，比自己硬来安全。"
+        ],
+        [
+          "user",
+          "明白，我先试试皮搋子，不行就叫人"
+        ],
+        [
+          "assistant",
+          "对，量力而行最稳妥。弄完记得开会儿水冲一冲，看看接口有没有渗漏，有情况随时来聊。"
+        ]
+      ],
+      "tags": [
+        "生活",
+        "维修",
+        "多轮"
+      ],
+      "generated_date": "2026-12-24",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "daily_life-1503"
+    },
+    {
+      "category": "daily_life",
+      "category_cn": "生活琐事",
+      "trigger": "换季把被褥抱出去晒了半天，晚上钻进被窝全是太阳的味道",
+      "condition": "用户晒被褥后分享温暖感受",
+      "response": "晒过太阳的被子自带一种让人一躺下就安心的味道，像把整个下午的暖和都叠进去了。今晚肯定睡得格外沉吧。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "生活",
+        "晒被子",
+        "换季"
+      ],
+      "generated_date": "2026-12-24",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "daily_life-1504"
     }
   ]
 }

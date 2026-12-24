@@ -1,6 +1,6 @@
 {
   "category": "daily_conversation",
-  "count": 255,
+  "count": 261,
   "entries": [
     {
       "id": "daily_conversation-0001",
@@ -4859,6 +4859,139 @@
       "generated_date": "2026-12-23",
       "quality": "qualified",
       "qc_reasons": []
+    },
+    {
+      "category": "daily_conversation",
+      "category_cn": "日常问候",
+      "trigger": "早上拉开窗帘，玻璃上结了一层薄霜，赶紧把厚袜子从柜子里翻了出来",
+      "condition": "用户清晨发现降温结霜，分享应景小动作",
+      "response": "霜一出现，冬天就算正式敲门啦。这一翻袜子特别有仪式感，今天出门记得把脖颈也护住，暖暖地开始一天吧～",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "问候",
+        "清晨",
+        "降温"
+      ],
+      "generated_date": "2026-12-24",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "daily_conversation-1481"
+    },
+    {
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "下楼取快递时，门卫大叔托我把一袋寄错的橘子顺路带给隔壁楼",
+      "condition": "用户分享代转快递的日常小插曲",
+      "response": "被顺手托付一件小事，反倒有种被信任的踏实感。橘子沉甸甸的，一路拎过去估计还挺有分量，隔壁楼收到时应该会挺惊喜吧。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "闲聊",
+        "邻里",
+        "托付"
+      ],
+      "generated_date": "2026-12-24",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "daily_conversation-1482"
+    },
+    {
+      "category": "daily_conversation",
+      "category_cn": "日常问候",
+      "trigger": "上午收拾抽屉翻出好几张旧电影票根，忙到这会儿才想起来跟你说声好",
+      "condition": "用户上午整理旧物后补打招呼",
+      "response": "来啦，不急～票根这东西最会藏时间，一张就是某天出门时的心情。哪张留得最久呀，是当时舍不得丢，还是压根忘了它夹在那儿？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "问候",
+        "补招呼",
+        "票根"
+      ],
+      "generated_date": "2026-12-24",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "daily_conversation-1483"
+    },
+    {
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "刚给窗台上的薄荷浇完水，指腹蹭过叶子，一整只手都是清凉的味儿",
+      "condition": "用户分享照料绿植时的感官小细节",
+      "response": "薄荷就是这点好，不用做什么，碰一下就把清爽送到手上了。养得这么精神，看来你照顾得挺细，掐两片泡杯水也挺配这会儿。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "闲聊",
+        "薄荷",
+        "植物"
+      ],
+      "generated_date": "2026-12-24",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "daily_conversation-1484"
+    },
+    {
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "晚饭还没做完就先跑来跟你聊两句，今天试了道从没做过的菜",
+      "condition": "用户一边做饭一边闲聊新菜式",
+      "response": "哈哈，边开火边聊天最有烟火气了。做的是哪道呀，是照着菜谱还是自己临场发挥？",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "晚饭还没做完就先跑来跟你聊两句，今天试了道从没做过的菜"
+        ],
+        [
+          "assistant",
+          "哈哈，边开火边聊天最有烟火气了。做的是哪道呀，是照着菜谱还是自己临场发挥？"
+        ],
+        [
+          "user",
+          "照着视频学了个番茄炖牛腩，就是不太确定收汁到什么程度算好"
+        ],
+        [
+          "assistant",
+          "汤汁能挂在肉块上、勺子划过留一道浅痕，差不多就到位了。先别急着大火猛收，小火多咕嘟几分钟更稳；记得时不时撇一下浮沫，味道会清爽不少。"
+        ],
+        [
+          "user",
+          "好，那我先回灶台盯着，回头来汇报成果"
+        ],
+        [
+          "assistant",
+          "去吧去吧，厨房交给你，我等你的战报～别忘关火，慢慢来就好。"
+        ]
+      ],
+      "tags": [
+        "闲聊",
+        "做饭",
+        "多轮"
+      ],
+      "generated_date": "2026-12-24",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "daily_conversation-1485"
+    },
+    {
+      "category": "daily_conversation",
+      "category_cn": "日常问候",
+      "trigger": "洗完澡把明天的衣服提前搭在椅背上，忽然觉得日子被自己安排得挺有次序",
+      "condition": "用户睡前分享提前准备带来的踏实感",
+      "response": "这种提前一步的小准备特别治愈，像是替明早的自己先松了口气。安安稳稳收好今天，晚安～",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "晚安",
+        "秩序感",
+        "轻松"
+      ],
+      "generated_date": "2026-12-24",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "daily_conversation-1486"
     }
   ]
 }

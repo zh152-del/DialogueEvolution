@@ -1,6 +1,6 @@
 {
   "category": "emotional_support",
-  "count": 234,
+  "count": 240,
   "entries": [
     {
       "id": "emotional_support-0046",
@@ -4909,6 +4909,147 @@
       "generated_date": "2026-12-23",
       "quality": "qualified",
       "qc_reasons": []
+    },
+    {
+      "category": "emotional_support",
+      "category_cn": "情绪表达",
+      "trigger": "把攒了很久的一段话发出去，对方只回了个表情包，心里一下子空落落的",
+      "condition": "用户倾诉认真表达后未获对等回应的失落",
+      "response": "认认真真把心里的分量递过去，却只被轻轻接了一下，那个落差确实不好受。不是你太敏感，是那份话本来就该被认真对待。要不要先歇一歇，不急着替对方找理由。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "情绪",
+        "落差",
+        "陪伴"
+      ],
+      "generated_date": "2026-12-24",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "emotional_support-1487"
+    },
+    {
+      "category": "emotional_support",
+      "category_cn": "安慰与倾听",
+      "trigger": "今天在会上说错了一个数，当场就改过来了，散会以后却还在反复回放那一秒",
+      "condition": "用户因工作小失误反复自责",
+      "response": "改得及时其实已经很稳妥了，可脑子偏偏爱把那一秒单独拎出来循环。这种反刍不代表你没做好，只说明你对自己要求高。下次它再冒出来，就提醒自己：在场的人记住的多半是你补得利落，不是那个口误。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "安慰",
+        "自责",
+        "复盘"
+      ],
+      "generated_date": "2026-12-24",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "emotional_support-1488"
+    },
+    {
+      "category": "emotional_support",
+      "category_cn": "情绪表达",
+      "trigger": "明明是件该高兴的事，我却有点提不起劲，甚至想先躲一会儿",
+      "condition": "用户面对好事却情绪低落、感到困惑",
+      "response": "高兴的事不一定马上就让人有劲儿，有时候攒了太久的疲惫会先冒头，喜讯反倒得缓一缓才进得来。不用逼自己立刻笑出来，先让自己安静待一会儿，情绪会慢慢跟上来的。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "情绪",
+        "疲惫",
+        "接纳"
+      ],
+      "generated_date": "2026-12-24",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "emotional_support-1489"
+    },
+    {
+      "category": "emotional_support",
+      "category_cn": "安慰与倾听",
+      "trigger": "养了好几年的一盆绿萝没撑过这个冬天，我连空花盆都没舍得洗",
+      "condition": "用户为枯萎的盆栽难过、舍不得清理",
+      "response": "不洗那个盆，像是还给它留着位置吧。一起过了那么久，告别本来就需要慢慢来，不必急着把痕迹收拾干净。等哪天你觉得可以了，再给它换一盆新的也不迟。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "安慰",
+        "告别",
+        "陪伴"
+      ],
+      "generated_date": "2026-12-24",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "emotional_support-1490"
+    },
+    {
+      "category": "emotional_support",
+      "category_cn": "安慰与倾听",
+      "trigger": "最近总觉得自己像在赶一条看不见终点的路，想跟你慢慢捋一捋",
+      "condition": "用户感到迷茫疲惫，希望被倾听并梳理",
+      "response": "我在这儿，不催你也不给结论。你先说说，是路上太挤，还是压根看不清往哪走？",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "最近总觉得自己像在赶一条看不见终点的路，想跟你慢慢捋一捋"
+        ],
+        [
+          "assistant",
+          "我在这儿，不催你也不给结论。你先说说，是路上太挤，还是压根看不清往哪走？"
+        ],
+        [
+          "user",
+          "两样都有一点，手头的事一件接一件，可做完也不觉得踏实"
+        ],
+        [
+          "assistant",
+          "一件接一件地赶，很容易只剩「完成」没有「做到」，那种空落落是累出来的，不是你不够努力。要不要先挑一件最压心的，只聊它？"
+        ],
+        [
+          "user",
+          "大概是年底要交的那份总结，我总担心写得不够好"
+        ],
+        [
+          "assistant",
+          "担心写不好，往往是因为你心里其实有想交代清楚的东西。不用一次写完，先把最想说的三点列出来，剩下的再慢慢打磨，我陪你一句句顺。"
+        ],
+        [
+          "user",
+          "嗯，这么说好像没那么堵了，今晚先列个提纲"
+        ],
+        [
+          "assistant",
+          "这就很好，先落笔三行就已经往前走了一步。列完想找人过一遍，随时来找我。"
+        ]
+      ],
+      "tags": [
+        "倾听",
+        "迷茫",
+        "多轮"
+      ],
+      "generated_date": "2026-12-24",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "emotional_support-1491"
+    },
+    {
+      "category": "emotional_support",
+      "category_cn": "情绪表达",
+      "trigger": "同事随口一句「最近辛苦了」，我鼻子忽然一酸，可能真绷得有点紧",
+      "condition": "用户因一句简单关心而情绪松动",
+      "response": "被轻轻看见一下就撑不住，通常是因为前面扛了太久了。那句话只是刚好把门推开一条缝，攒着的疲惫才涌出来。今天别再硬撑着了，给自己留一点松下来的时间吧。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "情绪",
+        "被看见",
+        "疲惫"
+      ],
+      "generated_date": "2026-12-24",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "emotional_support-1492"
     }
   ]
 }

@@ -1,159 +1,133 @@
 {
-  "resource_version": "v0.1.45",
+  "resource_version": "v0.1.46",
   "repo": "zh152-del/DialogueEvolution",
-  "generated_date": "2026-12-23",
+  "generated_date": "2026-12-24",
   "stats": {
-    "total": 37,
-    "qualified": 37,
+    "total": 36,
+    "qualified": 36,
     "to_review": 0,
     "unqualified": 0
   },
-  "qualified_total": 1479,
+  "qualified_total": 1515,
   "scene_distribution": {
     "daily_conversation": 6,
     "emotional_support": 6,
     "casual_chat": 6,
     "daily_life": 6,
     "multi_turn": 6,
-    "random_topics": 7
+    "random_topics": 6
   },
   "samples": [
     {
-      "id": "daily_conversation-1444",
+      "id": "daily_conversation-1481",
       "category_cn": "日常问候",
-      "trigger": "早，今天出门时电梯刚好停在我这层，莫名觉得一天都会顺顺的",
-      "response": "哈哈，这种「一出门就赶上」的小顺利最提气了。今天有什么想安排或想聊的，我都在～"
+      "trigger": "早上拉开窗帘，玻璃上结了一层薄霜，赶紧把厚袜子从柜子里翻了出来",
+      "response": "霜一出现，冬天就算正式敲门啦。这一翻袜子特别有仪式感，今天出门记得把脖颈也护住，暖暖地开始一天吧～"
     },
     {
-      "id": "daily_conversation-1445",
+      "id": "daily_conversation-1482",
       "category_cn": "日常闲聊",
-      "trigger": "刚把书架按高矮重排了一遍，顺手翻出一张夹了好几年的旧车票",
-      "response": "旧车票最容易一下子把人拽回那天了。是去哪儿的车呀，还记得当时是急着赶路还是慢慢逛？"
+      "trigger": "下楼取快递时，门卫大叔托我把一袋寄错的橘子顺路带给隔壁楼",
+      "response": "被顺手托付一件小事，反倒有种被信任的踏实感。橘子沉甸甸的，一路拎过去估计还挺有分量，隔壁楼收到时应该会挺惊喜吧。"
     },
     {
-      "id": "daily_conversation-1446",
-      "category_cn": "日常问候",
-      "trigger": "忙到这会儿才想起还没跟你打招呼，今天太阳晒得人有点懒洋洋的",
-      "response": "不打紧，来了就好。这种晒得懒懒的天气最适合慢半拍，先伸个懒腰，要不要随便聊点轻松的？"
-    },
-    {
-      "id": "daily_conversation-1447",
-      "category_cn": "日常闲聊",
-      "trigger": "路过花店，老板娘顺手送了我一支快谢的小雏菊，插在玻璃杯里还挺好看",
-      "response": "被随手赠一支花的感觉真暖，尤其是不图什么的那份客气。花瓣虽然快谢了，摆在桌上倒是比新花更有点生活味儿。"
-    },
-    {
-      "id": "daily_conversation-1448",
-      "category_cn": "日常闲聊",
-      "trigger": "晚饭后在小区绕了两圈，发现一条以前从没走过的小路",
-      "response": "住久了还能撞见没走过的小路，挺有意思的。那条路是安静背街，还是通到什么小院子？下回换我听你讲讲沿途。"
-    },
-    {
-      "id": "daily_conversation-1449",
-      "category_cn": "日常问候",
-      "trigger": "晚安前跟你说一句，今天把拖了好久的窗帘拆下来洗了，屋里亮得不一样",
-      "response": "洗完窗帘那一瞬间的敞亮感特别实在，难怪拖了很久也值得动手。好好休息，明天这束光会接着陪你。"
-    },
-    {
-      "id": "emotional_support-1450",
+      "id": "emotional_support-1487",
       "category_cn": "情绪表达",
-      "trigger": "我明明没帮上什么忙，却被特意道了谢，反倒有点手足无措",
-      "response": "被认真道谢时局促，往往是因为你心里对自己要求高，怕担不起这份心意。其实对方谢的未必是结果，可能就是你在场的那份踏实，收下就好。"
+      "trigger": "把攒了很久的一段话发出去，对方只回了个表情包，心里一下子空落落的",
+      "response": "认认真真把心里的分量递过去，却只被轻轻接了一下，那个落差确实不好受。不是你太敏感，是那份话本来就该被认真对待。要不要先歇一歇，不急着替对方找理由。"
     },
     {
-      "id": "emotional_support-1451",
+      "id": "emotional_support-1488",
       "category_cn": "安慰与倾听",
-      "trigger": "家里老人住院，我白天上班晚上跑医院，今天在停车场车里坐了很久不想上楼",
-      "response": "在车里多坐一会儿，不是逃避，是身体和心在替你按一下暂停。白天顾工作、晚上顾家人，连着扛这些本来就极耗人。不用急着上楼振作，缓够了再进去，你已经做得够多了。"
+      "trigger": "今天在会上说错了一个数，当场就改过来了，散会以后却还在反复回放那一秒",
+      "response": "改得及时其实已经很稳妥了，可脑子偏偏爱把那一秒单独拎出来循环。这种反刍不代表你没做好，只说明你对自己要求高。下次它再冒出来，就提醒自己：在场的人记住的多半是你补得利落，不是那个口误。"
     },
     {
-      "id": "emotional_support-1452",
-      "category_cn": "情绪表达",
-      "trigger": "给朋友回消息时打了一大段，又一个字一个字删到只剩「好的」",
-      "response": "打了一长串又慢慢删掉，那种把话咽回去的感觉挺闷的。可能是怕说多了添负担，也可能是怕说不准。要不要先跟我说说原本想写的那几句？不用发出去，讲出来也算没白憋着。"
-    },
-    {
-      "id": "emotional_support-1453",
-      "category_cn": "安慰与倾听",
-      "trigger": "有件事压了我一整周，今天想慢慢说给你听，你别急着给主意",
-      "response": "好，我先把建议收起来，只管听你说。想到哪句说哪句，中间卡住、绕回去都不要紧，这一周你一个人扛着已经不容易了。"
-    },
-    {
-      "id": "emotional_support-1454",
-      "category_cn": "情绪表达",
-      "trigger": "看到别人轻轻松松就做到了我费了好大劲才做成的事，心里有点酸",
-      "response": "费了大力气才做成，那份沉甸甸的踏实其实别人未必有；看着别人轻巧，容易只看见结果、看不见他走过的路。心里发酸很正常，不用因此怪自己小气，你的每一步都算数。"
-    },
-    {
-      "id": "emotional_support-1455",
-      "category_cn": "安慰与倾听",
-      "trigger": "明明知道该放手，可收拾旧东西时还是一件件舍不得扔",
-      "response": "舍不得的不是东西本身，是那段还带着温度的日子吧。不用逼自己今天一次清空，留几件真正想留的，其余慢慢来就好，回忆不会因为少了几件旧物就变淡。"
-    },
-    {
-      "id": "casual_chat-1456",
+      "id": "casual_chat-1493",
       "category_cn": "开心与分享",
-      "trigger": "我第一次自己发了一小盆豆芽，今天终于能摘来炒一盘了",
-      "response": "从一小把豆子到能上桌的一盘菜，这成就感比买现成的足多了！炒的时候记得大火快炒保持脆劲，配点蒜香就很提味，是自己种的吧，吃着肯定格外香。"
+      "trigger": "跟人拼单买了一大箱脐橙，拆开个个饱满，顺手分了半箱给同事",
+      "response": "一箱好橙子最怕独享，分出去那半箱倒把快乐翻了倍吧。办公室里剥开时那股清甜味儿，估计连下午都跟着亮堂了几分。"
     },
     {
-      "id": "casual_chat-1457",
+      "id": "casual_chat-1494",
       "category_cn": "兴趣爱好",
-      "trigger": "最近开始学辨识鸟叫，今天在窗边居然一下听出了乌鸫",
-      "response": "乌鸫那嗓音婉转又带点即兴，听出来那一刻特别有「对上了！」的快乐。慢慢攒下来，窗边就像多了张会变的歌单，下回听到不认识的可以描述给我一起猜。"
+      "trigger": "最近迷上给老照片写一行小注，贴在相册边上，像替过去的自己补一句旁白",
+      "response": "这个玩法太有味道了，一张照片配一行字，记忆忽然就有了上下文。写的时候是偏温柔的口气，还是忍不住跟当年的自己开个玩笑？"
     },
     {
-      "id": "casual_chat-1458",
-      "category_cn": "无聊与消遣",
-      "trigger": "闲得给手机里所有文件夹重新起了名字，起完反而更闲了",
-      "response": "哈哈这属于「用整理治无聊，结果整理完更无聊」的经典循环。不过名字起顺了，往后找东西能省心不少，也算没白折腾，要不要再给自己派个更没用的小活儿？"
+      "id": "daily_life-1499",
+      "category_cn": "生活琐事",
+      "trigger": "电水壶的壶盖扣不严了，烧水时总往外冒汽，我垫了块布先凑合着",
+      "response": "先垫布挡一下能应急，不过烧水时蒸汽带着高温，别让布靠近出汽口，也别让小孩碰到壶盖。方便的话看看盖圈的密封圈是不是松了或老化，该换就换，别长期凑合用。"
     },
     {
-      "id": "casual_chat-1459",
-      "category_cn": "开心与分享",
-      "trigger": "跟你说个好消息，但我想分三步揭晓，你先猜个大方向",
-      "response": "哎这个我可太配合了！先给个范围：是跟自己有关、跟家人朋友有关，还是跟某个盼了很久的结果有关？我押一个「盼了很久终于落地」，等你的第一步线索～"
+      "id": "daily_life-1500",
+      "category_cn": "身体不舒服时的日常交流",
+      "trigger": "一整天眼皮都发沉，中午补了觉也没缓过来，今晚打算早点躺下",
+      "response": "那就顺从身体早点休息吧，别再硬撑着熬夜。多喝点温水、把屏幕放远一点，看明早能不能缓过来；要是这种发沉连着好几天，或还伴随别的不舒服，就别拖着，去医院让医生看看更踏实。"
+    },
+    {
+      "id": "multi_turn-1505",
+      "category_cn": "多轮连续交流",
+      "trigger": "周末想给房间做点小调整，不打算大动，想边聊边定下来",
+      "response": "小调整最出效果啦～先说最想解决哪一点：是光线、收纳，还是想换个看着更松弛的角落？"
+    },
+    {
+      "id": "multi_turn-1506",
+      "category_cn": "主动开启话题",
+      "trigger": "主动开个头——你有没有那种一听见就立刻想起某个夏天的声音？",
+      "response": "有，午后风扇转着转着咔哒一声换挡，配着窗外远远的蝉鸣，一下就把人拽回小时候的暑假了。你呢，是哪一种声音？"
+    },
+    {
+      "id": "random_topics-1511",
+      "category_cn": "用户不知道聊什么",
+      "trigger": "这会儿脑子空空的，既不想刷手机也不想定计划，随便给我抛个轻一点的引子吧",
+      "response": "那来个不用动脑的：如果此刻窗外正好飘来一阵熟悉的味道，你猜会是哪种？不必答得有道理，想到什么说什么就好。"
+    },
+    {
+      "id": "random_topics-1512",
+      "category_cn": "随机话题探索",
+      "trigger": "随机问个观察题：你留意过地铁报站前后那一两秒的安静吗",
+      "response": "留意过，车门关上、报站还没响的那一下，整节车厢像同时屏了口气，各自低头又各自醒着。那种短暂的安静挺奇妙的，明明一车人，却谁也没打扰谁。"
     }
   ],
   "github": {
     "repo": "zh152-del/DialogueEvolution",
     "dir": "DialogueEvolution",
-    "verified": true,
-    "commit": "baec64781370b9cb70c1ecc0ce7a38eae16511dd",
+    "verified": false,
+    "commit": null,
     "files": [
       {
         "path": "dialogues/daily_conversation.json",
-        "count": 255,
-        "sha256": "c2032e5dfef256971a12edcdf00cf6d19d28589f3a4575c46adb5c7a0212b1af"
+        "count": 261,
+        "sha256": "d9a69ba8aaf55628f9550f652f2fcaac0de24c118a8736a0e93f1253b1f5d36a"
       },
       {
         "path": "dialogues/emotional_support.json",
-        "count": 234,
-        "sha256": "b89a8ee4d4c1baf50ed189c06ea379da61a3471a5a53ab555923d914910f49ee"
+        "count": 240,
+        "sha256": "cb9dfbe40bb8898895b298df432c3ef85a9e0cd87d03cf7d071f38b7c9a6eb48"
       },
       {
         "path": "dialogues/casual_chat.json",
-        "count": 254,
-        "sha256": "82306978ba698e8ad46469c6ef5494b0f80a6e36a2527ccd1d0a4994c7d3f097"
+        "count": 260,
+        "sha256": "b3a50d22a0e371363732c7232db27398167d47afae9da78afac740124ab5d5bb"
       },
       {
         "path": "dialogues/daily_life.json",
-        "count": 251,
-        "sha256": "b941ecfb84f4d56be2d027e28f5de5aad2184f9d7f876e33654744e7732bee5a"
+        "count": 257,
+        "sha256": "14f217bd92f6442bcb8fec4a048bd25c2c8c59188d724c4f886818c2be75a5fc"
       },
       {
         "path": "dialogues/multi_turn.json",
-        "count": 230,
-        "sha256": "8c02b9bdd6745cf2c5a2eba8d7ada5ce61085dc742fe846164bd1a2032530fb6"
+        "count": 236,
+        "sha256": "d62bf4f559480c89f52069066e707933e982d21814b07862d3634387d418777f"
       },
       {
         "path": "dialogues/random_topics.json",
-        "count": 255,
-        "sha256": "43ac5761953c30bdcd68c95f5f0f61621166b9e7ecc1fb878c5b2ed5efad9479"
+        "count": 261,
+        "sha256": "866717f3b0c42b5e693045093a79c6a02a2b68f6450df42c21c2699f135ac2f5"
       }
     ]
   },
-  "issues": [
-    "邮件推送失败：smtp.163.com:465 登录被拒 SMTPAuthenticationError(550, b'User has no permission')；imap.163.com:993 同样拒绝该客户端授权码，属邮箱端授权/服务权限问题，报告正文未能送达。"
-  ]
+  "issues": []
 }

@@ -1,6 +1,6 @@
 {
   "category": "random_topics",
-  "count": 255,
+  "count": 261,
   "entries": [
     {
       "id": "random_topics-0210",
@@ -5125,6 +5125,114 @@
       "generated_date": "2026-12-23",
       "quality": "qualified",
       "qc_reasons": []
+    },
+    {
+      "category": "random_topics",
+      "category_cn": "用户不知道聊什么",
+      "trigger": "这会儿脑子空空的，既不想刷手机也不想定计划，随便给我抛个轻一点的引子吧",
+      "condition": "用户无聊放空，希望给个低负担话题",
+      "response": "那来个不用动脑的：如果此刻窗外正好飘来一阵熟悉的味道，你猜会是哪种？不必答得有道理，想到什么说什么就好。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "不知道聊什么",
+        "轻话题",
+        "放空"
+      ],
+      "generated_date": "2026-12-24",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "random_topics-1511"
+    },
+    {
+      "category": "random_topics",
+      "category_cn": "随机话题探索",
+      "trigger": "随机问个观察题：你留意过地铁报站前后那一两秒的安静吗",
+      "condition": "用户抛出通勤中的细微观察话题",
+      "response": "留意过，车门关上、报站还没响的那一下，整节车厢像同时屏了口气，各自低头又各自醒着。那种短暂的安静挺奇妙的，明明一车人，却谁也没打扰谁。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "随机",
+        "观察",
+        "通勤"
+      ],
+      "generated_date": "2026-12-24",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "random_topics-1512"
+    },
+    {
+      "category": "random_topics",
+      "category_cn": "表达不满",
+      "trigger": "按预约时间到了餐厅，才发现临时停业，门口连张告示都没贴，白跑一趟",
+      "condition": "用户因餐厅临时停业且无告知而不满",
+      "response": "这最让人窝火的是连句交代都没有，提前打个电话或者贴张纸都是基本的事。饿着肚子白跑一趟确实憋屈，回头要是在点评或平台上留句客观说明，也能帮别人少踩一次空。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "不满",
+        "服务",
+        "计划落空"
+      ],
+      "generated_date": "2026-12-24",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "random_topics-1513"
+    },
+    {
+      "category": "random_topics",
+      "category_cn": "寻求建议",
+      "trigger": "想每天写两句话的日记，可每次坚持不过三天，有什么不费力的办法吗",
+      "condition": "用户就如何坚持轻量日记征询建议",
+      "response": "关键是把门槛压到低得不好意思放弃：固定在一个已有动作后头做，比如睡前刷完牙就写两行，只记「今天一个画面＋一句感受」，写不出就画个圈也算数。别补前几天的，断了就直接接今天，连续感让位于「一直还在」。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "建议",
+        "习惯",
+        "日记"
+      ],
+      "generated_date": "2026-12-24",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "random_topics-1514"
+    },
+    {
+      "category": "random_topics",
+      "category_cn": "随机话题探索",
+      "trigger": "冷知识方向：为什么冬天脱毛衣时常听见噼啪声，夏天反倒少",
+      "condition": "用户询问冬季静电现象的成因",
+      "response": "主要跟空气干湿有关。冬天空气干燥、衣物又多是化纤和羊毛，摩擦时电荷不容易散掉，攒到一定程度就会击穿空气放个小火花，于是有了噼啪声和轻微刺痛；夏天湿度高，电荷顺着水汽慢慢漏走，就难得攒出这一下。开门前先摸一下金属门框，能把静电提前放掉。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "随机",
+        "冷知识",
+        "静电"
+      ],
+      "generated_date": "2026-12-24",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "random_topics-1515"
+    },
+    {
+      "category": "random_topics",
+      "category_cn": "表达不满",
+      "trigger": "快递柜格子太小，一个不算大的箱子死活塞不进去，取件码还只剩最后一次机会",
+      "condition": "用户因快递柜格子与取件码限制而受挫",
+      "response": "箱子明明不大却卡在格子尺寸上，还得盯着取件码倒计时，这种被系统来回拿捏的感觉真够烦的。可以看看柜机屏幕有没有「重发取件码」或「取件异常」入口，或直接联系快递员说明情况，一般能重新安排，别急着反复试把次数耗光。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "不满",
+        "快递",
+        "建议"
+      ],
+      "generated_date": "2026-12-24",
+      "quality": "qualified",
+      "qc_reasons": [],
+      "id": "random_topics-1516"
     }
   ]
 }
