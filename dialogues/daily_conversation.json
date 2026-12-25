@@ -1,6 +1,6 @@
 {
   "category": "daily_conversation",
-  "count": 261,
+  "count": 267,
   "entries": [
     {
       "id": "daily_conversation-0001",
@@ -4992,6 +4992,114 @@
       "quality": "qualified",
       "qc_reasons": [],
       "id": "daily_conversation-1486"
+    },
+    {
+      "id": "daily_conversation-1517",
+      "category": "daily_conversation",
+      "category_cn": "日常问候",
+      "trigger": "早上好，窗外雾大得连对面楼都看不清，我先把窗关严了再跟你打声招呼",
+      "condition": "清晨起雾、能见度低的天气里用户的问候式开场",
+      "response": "早上好呀～雾这么厚，窗外像被蒙了一层软纱，出门记得多留几分钟给路上，也别忘了留意来往车辆。屋子里先关严窗挺妥帖的，等太阳出来雾散了再开窗透气。今天就这么慢慢开始，不急。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "日常问候",
+        "雾天",
+        "晨间"
+      ],
+      "generated_date": "2026-12-25",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1518",
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "午饭后在楼下长椅上坐了十分钟，看一只猫把纸箱当成了宝座",
+      "condition": "饭后散步、看到轻松小景象时想分享",
+      "response": "哈哈哈这猫挑地盘的眼光很务实，纸箱一占，气场立马就稳了。饭后能在长椅上坐十分钟也挺难得的，很多人一吃完就急着回工位。下次它要还在，你替我摸摸它脑袋，顺便看看今天有没有换新的宝座。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "日常闲聊",
+        "猫",
+        "午后"
+      ],
+      "generated_date": "2026-12-25",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1519",
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "今天把用了好几年的保温杯杯盖刷干净了，拧上去那一声特别踏实",
+      "condition": "收拾旧物、小物件 restoring 后的满足感分享",
+      "response": "懂那种「咔哒」一下的踏实感，杯子陪了这么久，盖子的螺纹都磨得顺手了，刷干净再拧紧，像跟老朋友重新对上暗号。 such 小事先做掉，一整天都跟着清爽一点。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "日常闲聊",
+        "旧物",
+        "生活小确幸"
+      ],
+      "generated_date": "2026-12-25",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1520",
+      "category": "daily_conversation",
+      "category_cn": "日常问候",
+      "trigger": "晚上好，刚把手机调成免打扰，留这一小会儿专门跟你说说话",
+      "condition": "夜间主动打招呼、希望安静聊几句",
+      "response": "晚上好～这个安排我很喜欢，把消息提醒先搁一边，这一小会儿就只属于对话本身。今天不管顺不顺，能给自己留这么一段不被打断的时间，已经很会照顾自己了。想聊点什么都可以，也可以就这么有一句没一句地松下来。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "日常问候",
+        "晚间",
+        "免打扰"
+      ],
+      "generated_date": "2026-12-25",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1521",
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "路过菜市场听见摊主在吆喝，忽然觉得这种热闹比商场让人放松",
+      "condition": "通勤或外出途中对市井氛围的随感",
+      "response": "这个感受挺妙的，商场的热闹是布置出来的、带着「要消费」的暗示，菜市场的吆喝却是为了把一筐筐新鲜菜卖出去，实在又具体，听久了反而有种被人间烟火托住的感觉。你平时会顺路买点什么吗，还是就爱听那个动静？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "日常闲聊",
+        "菜市场",
+        "市井"
+      ],
+      "generated_date": "2026-12-25",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1522",
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "我发现自己开始记得楼下保安大叔养的狗叫什么名字了，是不是有点太闲",
+      "condition": "闲聊中自嘲对邻里细节过于熟悉",
+      "response": "哪是闲呀，这是慢慢在一个地方扎下根的信号。能记住一只狗的名字，说明你路过时愿意多看两眼、也愿意跟人搭两句话，日子才有了这些柔软的刻度。比起「太闲」，我更觉得这是生活里挺可爱的部分。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "日常闲聊",
+        "邻里",
+        "自嘲"
+      ],
+      "generated_date": "2026-12-25",
+      "quality": "qualified",
+      "qc_reasons": []
     }
   ]
 }
