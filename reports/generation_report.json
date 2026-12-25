@@ -130,8 +130,8 @@
   "github": {
     "repo": "zh152-del/DialogueEvolution",
     "dir": "DialogueEvolution",
-    "verified": false,
-    "commit": null,
+    "verified": true,
+    "commit": "765c9e3d11e59b74ec44dd2a8d54c38c232d87f9",
     "files": [
       {
         "path": "dialogues/daily_conversation.json",
@@ -165,5 +165,7 @@
       }
     ]
   },
-  "issues": []
+  "issues": [
+    "邮件推送失败：163 SMTP（smtp.163.com:465 SSL，同时测试 25/994 及多种 EHLO）在 AUTH 认证阶段返回 550 User has no permission；同授权码 IMAP 登录亦报 Login error or password error。判定为客户端授权码失效或未开启 SMTP 服务，属于邮箱账号侧权限问题，非生成/上传链路故障。需用户在 163 邮箱网页端重新生成客户端授权码并开启 SMTP 服务后重发报告。"
+  ]
 }
