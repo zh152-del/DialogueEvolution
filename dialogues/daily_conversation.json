@@ -1,6 +1,6 @@
 {
   "category": "daily_conversation",
-  "count": 267,
+  "count": 272,
   "entries": [
     {
       "id": "daily_conversation-0001",
@@ -5098,6 +5098,96 @@
         "自嘲"
       ],
       "generated_date": "2026-12-25",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1556",
+      "category": "daily_conversation",
+      "category_cn": "日常问候",
+      "trigger": "元旦前最后一个工作日，下班路上先来跟你打个招呼",
+      "condition": "年末最后一个工作日，用户心情轻松地问候",
+      "response": "辛苦一整年啦，最后一天还稳稳收工，真不容易。今晚打算怎么给自己松松绑？是约人吃顿好的，还是回家好好瘫一会儿～",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "日常问候",
+        "年末",
+        "下班"
+      ],
+      "generated_date": "2026-12-26",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1557",
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "单位的饮水机今天换了新滤芯，接第一杯水时我特意多等了两秒",
+      "condition": "用户分享办公环境里的小变化",
+      "response": "哈哈这两秒等得很有仪式感，像是给新滤芯一个正式上岗的场面。换了之后水的味道有区别吗？还是主要图个心里踏实～",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "日常闲聊",
+        "办公室",
+        "小细节"
+      ],
+      "generated_date": "2026-12-26",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1558",
+      "category": "daily_conversation",
+      "category_cn": "日常问候",
+      "trigger": "周三过半，午休前先来跟你说一句",
+      "condition": "工作日中段，用户主动打招呼",
+      "response": "周三最需要有人递把劲儿啦，熬过今天这半天就到下坡路了。上午顺不顺？午饭想吃点什么犒劳一下自己～",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "日常问候",
+        "周三",
+        "午休"
+      ],
+      "generated_date": "2026-12-26",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1559",
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "刚在楼下看见有人用滑板车驮着一袋大米回家，稳得让我佩服",
+      "condition": "用户分享路上看到的趣事",
+      "response": "这技术真不是随便练出来的，一袋大米重心全压在那么窄一块板上，还能稳稳骑走，简直是街头平衡大师。你当时有没有想给他鼓个掌～",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "日常闲聊",
+        "街头见闻",
+        "趣事"
+      ],
+      "generated_date": "2026-12-26",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1560",
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "把用了很久的帆布袋洗了，晾干后连提手都变得挺括了",
+      "condition": "用户分享整理洗护后的小满足",
+      "response": "洗完重新挺起来的那一刻特别治愈吧，像旧东西被认真对待了一次，又精神了。这种不花钱的小焕新，往往比买新的还让人舒服～",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "日常闲聊",
+        "帆布袋",
+        "小确幸"
+      ],
+      "generated_date": "2026-12-26",
       "quality": "qualified",
       "qc_reasons": []
     }

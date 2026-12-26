@@ -1,6 +1,6 @@
 {
   "category": "casual_chat",
-  "count": 267,
+  "count": 272,
   "entries": [
     {
       "id": "casual_chat-0084",
@@ -5499,6 +5499,96 @@
         "天空"
       ],
       "generated_date": "2026-12-25",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-1566",
+      "category": "casual_chat",
+      "category_cn": "开心与分享",
+      "trigger": "我窗台上那把香菜居然长成了小森林，今天第一次掐了一把拌豆腐",
+      "condition": "用户分享亲手种植与下厨的成就感",
+      "response": "从一小把香菜苗养到能掐着吃，这成就感可比买现成的香多了！拌豆腐配上自己种的香菜，那一口估计都带着『我种的』三个字。下次说不定还能开发个香菜自由的新菜式～",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "开心与分享",
+        "种菜",
+        "下厨"
+      ],
+      "generated_date": "2026-12-26",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-1567",
+      "category": "casual_chat",
+      "category_cn": "开心与分享",
+      "trigger": "卡了好几天的那个问题，今晚一运行居然一次就通过了",
+      "condition": "用户分享难题终于解决的畅快",
+      "response": "这种『明明没改什么却突然通了』的瞬间，简直比中彩票还让人想跳起来！憋了好几天的那口气这下总算顺了，今晚可以理直气壮地给自己放个假了，要不要顺手记一下当时到底改了哪儿，免得明天忘了自己是怎么赢的～",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "开心与分享",
+        "解题",
+        "成就感"
+      ],
+      "generated_date": "2026-12-26",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-1568",
+      "category": "casual_chat",
+      "category_cn": "兴趣爱好",
+      "trigger": "我最近在学盲文的基础点位，摸着那些凸点觉得像在读另一种语言",
+      "condition": "用户分享新近培养的冷门爱好",
+      "response": "用指尖去『读』字，这个感觉太特别了——眼睛习惯了一眼扫一整行，手指却得一个点一个点慢慢认，反而让人把注意力真正放到了每个字上。学到现在，有没有哪个点位一摸就让你一下子记住了？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "兴趣爱好",
+        "盲文",
+        "指尖阅读"
+      ],
+      "generated_date": "2026-12-26",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-1569",
+      "category": "casual_chat",
+      "category_cn": "无聊与消遣",
+      "trigger": "等理发的时候，我把等候区杂志里所有错别字都找了一遍",
+      "condition": "用户在等待间隙找乐子，无聊消遣",
+      "response": "哈哈这属于把等待硬生生玩成了寻宝游戏，还自带『找茬』的通关快感。战绩怎么样，找出几个？我猜那种一页里连着错两处的，最让人忍不住想拿笔圈出来～",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "无聊与消遣",
+        "等理发",
+        "找茬"
+      ],
+      "generated_date": "2026-12-26",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-1570",
+      "category": "casual_chat",
+      "category_cn": "兴趣爱好",
+      "trigger": "开始学着给旧瓷器做金缮，第一只碗裂得比我补得还整齐",
+      "condition": "用户分享手作新尝试与自嘲",
+      "response": "这个反差太有画面感了：碗裂得规规矩矩，修补的手却还在找节奏。不过金缮本来就不是要把裂痕藏起来，而是让那道线变成这只碗独有的记号，歪一点反而更有手作的脾气。等第二只上手，手感准会顺很多～",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "兴趣爱好",
+        "金缮",
+        "手作"
+      ],
+      "generated_date": "2026-12-26",
       "quality": "qualified",
       "qc_reasons": []
     }

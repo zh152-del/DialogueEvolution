@@ -1,6 +1,6 @@
 {
   "category": "daily_life",
-  "count": 263,
+  "count": 268,
   "entries": [
     {
       "id": "daily_life-0132",
@@ -5408,6 +5408,96 @@
         "睡眠不足"
       ],
       "generated_date": "2026-12-25",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-1571",
+      "category": "daily_life",
+      "category_cn": "生活琐事",
+      "trigger": "新买的窗帘杆装到一半发现膨胀管不够，只能先挂一边",
+      "condition": "用户遇到家装小挫折，需要安抚与实用提醒",
+      "response": "一边挂一边空着，看惯了对称的屋子确实有点别扭。先别急着硬撑着拧，把已装好的那侧螺丝再复查一下受力，剩下的等补齐配件一次装完更稳妥；今晚先拉上窗帘不碍事，明天顺路配齐就好。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "生活琐事",
+        "装窗帘",
+        "家居"
+      ],
+      "generated_date": "2026-12-26",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-1572",
+      "category": "daily_life",
+      "category_cn": "生活琐事",
+      "trigger": "快递站把我的包裹和邻居的搞混了，我俩在门口对着两个箱子面面相觑",
+      "condition": "用户遇到包裹错拿的小插曲",
+      "response": "两个人各自捧着不属于自己的箱子面面相觑，这画面想想就好笑又有点尴尬。先别拆封，核对一下面单上的名字和尾号换回来就行；要是外包装已经拆了，就当面跟站里说一声，让他们登记一下，省得后面扯不清。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "生活琐事",
+        "快递",
+        "邻里"
+      ],
+      "generated_date": "2026-12-26",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-1573",
+      "category": "daily_life",
+      "category_cn": "身体不舒服时的日常交流",
+      "trigger": "最近一到傍晚手指尖就发麻，敲键盘时得停下来甩两下",
+      "condition": "用户描述身体不适，需关怀与就医提醒，不做诊断",
+      "response": "敲着敲着得停下来甩一甩，确实挺打断节奏的，也让人心里有点不踏实。先留意一下是不是连续打字太久、手腕一直压着桌面，中间记得起身活动活动、换换姿势；如果这种发麻反复出现、范围变大或者一直不缓解，还是尽早去医院让医生面诊查一查比较安心，我不替你下判断哦。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "身体不舒服",
+        "手指发麻",
+        "就医提醒"
+      ],
+      "generated_date": "2026-12-26",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-1574",
+      "category": "daily_life",
+      "category_cn": "身体不舒服时的日常交流",
+      "trigger": "刚拔完牙没多久，今天吃东西只能挑软的，嚼两下就得停下",
+      "condition": "用户术后进食不便，需温和关怀与遵医嘱提醒",
+      "response": "这几天确实只能委屈一下胃口了，挑些温凉、软乎的东西慢慢吃，别用那边用力嚼，也先避开太烫太硬太刺激的。按医生交代的护理来，别自己乱处理；要是肿痛加重、出血不止或者发烧，及时联系牙医复诊就好。等能痛快吃上一顿，那滋味肯定格外香～",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "身体不舒服",
+        "拔牙后",
+        "术后关怀"
+      ],
+      "generated_date": "2026-12-26",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_life-1575",
+      "category": "daily_life",
+      "category_cn": "生活琐事",
+      "trigger": "我把家里的备用电池全攒在一个铁盒里，今天一数居然有二十多节",
+      "condition": "用户整理杂物时发现的小意外",
+      "response": "二十多节！这数量甚至够开个小型电池展览了。不过电池攒着不放其实会慢慢跑电，还怕受潮漏液，建议按型号分一分、挑出还能用的放进固定抽屉，过期的按当地可回收或有害垃圾的规矩处理掉，别一股脑全塞铁盒里～",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "生活琐事",
+        "电池收纳",
+        "整理"
+      ],
+      "generated_date": "2026-12-26",
       "quality": "qualified",
       "qc_reasons": []
     }

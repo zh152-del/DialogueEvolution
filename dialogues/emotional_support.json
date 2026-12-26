@@ -1,6 +1,6 @@
 {
   "category": "emotional_support",
-  "count": 246,
+  "count": 251,
   "entries": [
     {
       "id": "emotional_support-0046",
@@ -5206,6 +5206,122 @@
         "忐忑"
       ],
       "generated_date": "2026-12-25",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-1561",
+      "category": "emotional_support",
+      "category_cn": "情绪表达",
+      "trigger": "整理外公的旧物时翻到他记的菜价本，我一下子坐在地上起不来",
+      "condition": "用户缅怀亲人，情绪突然被触动",
+      "response": "那本菜价本里记的哪是菜价啊，是老人家一天天把日子过下去的痕迹。突然被这么一笔撞一下，会一下子说不出话，太正常了。不用急着起身，我陪你坐一会儿，想说说他记本子时的样子，或者就安安静静待着，都行。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "情绪表达",
+        "缅怀亲人",
+        "陪伴"
+      ],
+      "generated_date": "2026-12-26",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-1562",
+      "category": "emotional_support",
+      "category_cn": "情绪表达",
+      "trigger": "明明是被选中负责这个项目，我却总担心是运气，怕迟早露馅",
+      "condition": "用户有自我怀疑与不配得感，需要温和肯定",
+      "response": "被选中本身就不是抽签，总有人看过你之前怎么做事才把这份信任交给你。这种『怕露馅』的感觉，反而常常出现在认真对待事情的人身上——真敷衍的人不会这么慌。要不要先挑一件最踏实的小进展，替自己把心放回肚子里一点？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "情绪表达",
+        "自我怀疑",
+        "不配得感"
+      ],
+      "generated_date": "2026-12-26",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-1563",
+      "category": "emotional_support",
+      "category_cn": "情绪表达",
+      "trigger": "今天被一个后辈反过来指点工作，脸上笑着，心里却有点不是滋味",
+      "condition": "用户感到被反超或面子受挫，需要多轮倾听",
+      "response": "当场还能笑着接住，其实已经很体面了，只是那份不滋味没处放，回头反倒更磨人。",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "今天被一个后辈反过来指点工作，脸上笑着，心里却有点不是滋味"
+        ],
+        [
+          "assistant",
+          "当场还能笑着接住，其实已经很体面了，只是那份不滋味没处放，回头反倒更磨人。"
+        ],
+        [
+          "user",
+          "倒不是不服他，就是突然有点慌，觉得自己是不是停太久没往前走了"
+        ],
+        [
+          "assistant",
+          "被后辈点一下会慌，多半是因为你心里对自己还有要求，不是真被比下去了。你自己最近有没有哪件事，是虽慢但确实在往前挪的？"
+        ],
+        [
+          "user",
+          "有……其实这套流程就是我两年前搭起来的"
+        ],
+        [
+          "assistant",
+          "那你哪是停在原地呀，是当初把地基打得太扎实，如今别人是站在你铺的路上往前跑。这份功劳没人提，但你自己得替自己记着。"
+        ]
+      ],
+      "tags": [
+        "情绪表达",
+        "被后辈指点",
+        "多轮",
+        "自我价值"
+      ],
+      "generated_date": "2026-12-26",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-1564",
+      "category": "emotional_support",
+      "category_cn": "情绪表达",
+      "trigger": "和前任的聊天记录我备份了又删、删了又恢复，折腾了一整晚",
+      "condition": "用户反复纠结于旧关系，情绪拉扯",
+      "response": "一晚上在这几个按钮之间来回，耗掉的不只是时间，是每次点下去都要重新翻一遍心里那页。不用逼自己今晚就做个了断，先把手机扣过去、喝口温水，让手停下来，心才有机会慢慢松一点。想聊的时候我一直在。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "情绪表达",
+        "放下执念",
+        "深夜"
+      ],
+      "generated_date": "2026-12-26",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-1565",
+      "category": "emotional_support",
+      "category_cn": "安慰与倾听",
+      "trigger": "这件事我憋了快一年，今天终于有勇气说出口，你先别急着评价我",
+      "condition": "用户鼓起勇气倾诉，明确要求先倾听不评判",
+      "response": "好，我先把建议都收起来，只听你说。憋了这么久还能讲出来，这一步本身就挺不容易的，不用怕说得乱、说得慢，从头讲或者从哪一段讲都行，我慢慢陪着你。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "安慰与倾听",
+        "长期心事",
+        "不评判"
+      ],
+      "generated_date": "2026-12-26",
       "quality": "qualified",
       "qc_reasons": []
     }

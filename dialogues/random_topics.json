@@ -1,6 +1,6 @@
 {
   "category": "random_topics",
-  "count": 270,
+  "count": 275,
   "entries": [
     {
       "id": "random_topics-0210",
@@ -5393,6 +5393,96 @@
         "淀粉老化"
       ],
       "generated_date": "2026-12-25",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-1582",
+      "category": "random_topics",
+      "category_cn": "随机话题探索",
+      "trigger": "随机问一个：为什么老式电话号码要用汉字谐音来记，而不是直接记数字",
+      "condition": "用户抛来一个轻松的观察类冷问题",
+      "response": "因为一串数字对大脑来说太『滑』了，没钩没挂，背两遍就顺走；可一旦变成『要发要发』『山路十五』这样的谐音，它就忽然有了画面和意思，等于给记忆装了个把手。所以与其说是记数字，不如说是给冷冰冰的号码编了句顺口的小话～你有没有哪个号码是靠谐音记了好多年的？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "随机话题探索",
+        "记忆",
+        "谐音"
+      ],
+      "generated_date": "2026-12-26",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-1583",
+      "category": "random_topics",
+      "category_cn": "表达不满",
+      "trigger": "自助洗衣店烘干机转了一整小时，衣服拿出来还是潮的，机器还照常扣了费",
+      "condition": "用户对自助设备故障与扣费不满，需共情与务实建议",
+      "response": "花了钱、等了整整一小时，结果等于白烘一遍，换谁都得窝火。先拍下屏幕上的时长和扣费记录，看看店里有没有客服电话或投诉二维码，说明机器没达到烘干效果、申请退费或补烘一次；要是常去，也可以在门口留言本或点评里客观点一句，帮后面的人避坑。今天这身潮衣服先别急着穿，回家再晾一晾吧。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "表达不满",
+        "自助洗衣",
+        "维权"
+      ],
+      "generated_date": "2026-12-26",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-1584",
+      "category": "random_topics",
+      "category_cn": "寻求建议",
+      "trigger": "同事总把公共冰箱里的东西弄混，我想立个简单规矩又怕显得较真，给点思路",
+      "condition": "用户想协调公共空间又不愿伤和气，需要沟通建议",
+      "response": "想维持和气又不想一直替人收拾，这个分寸拿捏得很实在。可以先从『不点名、只方便大家』入手：在冰箱门贴一张可擦写的姓名贴或『周五清理』小纸条，配一句『怕大家拿错，顺手标一下～』，把规矩包装成便利而不是指责；真有人反复混放，再找个轻松的当面提一句就好。用物件代替说教，最不容易尴尬。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "寻求建议",
+        "公共空间",
+        "沟通"
+      ],
+      "generated_date": "2026-12-26",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-1585",
+      "category": "random_topics",
+      "category_cn": "用户不知道聊什么",
+      "trigger": "今天脑子像被清空了，连吐槽都没力气，你给个最轻的开场就好",
+      "condition": "用户放空、无话题但愿意搭话，需要极轻的开场",
+      "response": "那就来个完全不用动脑的：如果此刻窗外正好飘过一片云，你愿意让它慢慢飘着，还是顺手给它想个名字？不用答得认真，随便一个字也算接上了，咱们就这么有一句没一句地待着～",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "不知道聊什么",
+        "放空",
+        "轻开场"
+      ],
+      "generated_date": "2026-12-26",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-1586",
+      "category": "random_topics",
+      "category_cn": "随机话题探索",
+      "trigger": "考你个观察题：为什么电影院散场灯亮起来那一瞬，总觉得彼此的样子都变了",
+      "condition": "用户提出一个带感受的观察类问题",
+      "response": "大概是因为黑暗里大家其实是『融在一起的一整片观众』，只共享同一束光和同一段情绪，谁也不格外显眼；灯一亮，各自的衣服、脸、包和身份一下子全回来了，那层共同的沉浸感就散了。所以那一瞬的『变了』，不是人变了，是从梦一样的状态被轻轻放回各自的生活里。散场那几分钟走出来，总觉得有点舍不得，是不是也因为这个？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "随机话题探索",
+        "电影院",
+        "沉浸感"
+      ],
+      "generated_date": "2026-12-26",
       "quality": "qualified",
       "qc_reasons": []
     }
