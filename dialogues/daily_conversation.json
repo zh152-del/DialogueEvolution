@@ -1,6 +1,6 @@
 {
   "category": "daily_conversation",
-  "count": 272,
+  "count": 276,
   "entries": [
     {
       "id": "daily_conversation-0001",
@@ -5188,6 +5188,103 @@
         "小确幸"
       ],
       "generated_date": "2026-12-26",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1587",
+      "category": "daily_conversation",
+      "category_cn": "日常问候",
+      "trigger": "天还没完全亮我就醒了，窗外安静得能听见送奶车经过，先来跟你道个早",
+      "condition": "用户清晨早起，带着安静松弛的心情打招呼",
+      "response": "早呀～这种天刚蒙蒙亮、整栋楼还没闹起来的时刻挺珍贵的，连送奶车的声音都显得格外清楚。不用急着进入今天，先慢慢伸个懒腰，等身子跟上来再开始也不迟。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "日常问候",
+        "清晨",
+        "早起"
+      ],
+      "generated_date": "2026-12-27",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1588",
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "下楼取快递，驿站把我的两个包裹用胶带贴在一起了，看着像一对连体双胞胎",
+      "condition": "用户分享取件时遇到的可爱小插曲",
+      "response": "哈哈哈这大概是驿站怕它们走散，干脆给办了个『绑定』。拆的时候估计还有点仪式感：先撕开中间那道胶带，两个包裹才正式分家。你猜里面哪样先被你拆开？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "日常闲聊",
+        "快递",
+        "趣事"
+      ],
+      "generated_date": "2026-12-27",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1589",
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "小区门口有只橘猫蹲在自动贩卖机前，一动不动，像在等掉下来一罐猫粮",
+      "condition": "用户分享路上看到的动物趣景",
+      "response": "这守株待『罐』的耐心我服了，说不定它真摸清了哪台机器偶尔会卡一下、咣当掉点动静出来。猫这种『明明没指望却偏要蹲着』的架势，自带一种看透世事的气场～你有没有拍下来？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "日常闲聊",
+        "橘猫",
+        "街头见闻"
+      ],
+      "generated_date": "2026-12-27",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1590",
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "这个周末我打算什么都不排，连『要不要出门』都不提前定，你觉得会不会太散了",
+      "condition": "用户想讨论完全不规划的周末安排，多轮商量",
+      "response": "一点都不散，反而挺难得：平时连休息都被日程塞满，留一块完全不设目标的空白，才是真正把时间还给自己。唯一的小建议是别给自己悄悄加一条『不能虚度』的隐形要求～",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "这个周末我打算什么都不排，连『要不要出门』都不提前定，你觉得会不会太散了"
+        ],
+        [
+          "assistant",
+          "一点都不散，反而挺难得：平时连休息都被日程塞满，留一块完全不设目标的空白，才是真正把时间还给自己。唯一的小建议是别给自己悄悄加一条『不能虚度』的隐形要求～"
+        ],
+        [
+          "user",
+          "可我怕一躺下就刷手机刷到天黑，最后又觉得啥也没干"
+        ],
+        [
+          "assistant",
+          "那可以只给今天留一个极轻的锚点，比如『午后下楼走十分钟』或者『煮一壶茶』，完成了就算数，剩下的时间爱怎么瘫怎么瘫。有个小锚点，躺平也躺得心安理得。"
+        ],
+        [
+          "user",
+          "行，就定煮一壶茶吧，剩下的随缘"
+        ],
+        [
+          "assistant",
+          "好，这一壶茶就是今天的全部计划，分量刚好。等茶煮上了，再决定要不要出门也不迟～"
+        ]
+      ],
+      "tags": [
+        "日常闲聊",
+        "周末",
+        "不设日程"
+      ],
+      "generated_date": "2026-12-27",
       "quality": "qualified",
       "qc_reasons": []
     }
