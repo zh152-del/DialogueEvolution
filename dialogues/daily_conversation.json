@@ -1,6 +1,6 @@
 {
   "category": "daily_conversation",
-  "count": 281,
+  "count": 285,
   "entries": [
     {
       "id": "daily_conversation-0001",
@@ -5425,6 +5425,78 @@
         "手工"
       ],
       "generated_date": "2026-12-28",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1647",
+      "category": "daily_conversation",
+      "category_cn": "日常问候",
+      "trigger": "刚下夜班，天边泛起一点鱼肚白，路上几乎没车，先来跟你说声早",
+      "condition": "用户清晨结束夜班、通勤路上主动打招呼，可能带疲惫",
+      "response": "早呀～熬了一整夜还能抬头看见天边那点鱼肚白，这一刻挺像白天给夜班的人递了杯温水。路上空荡荡的，正好不用赶着跟谁说话，到家先拉上窗帘补个觉，饭和消息都等你醒了再说。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "问候",
+        "夜班",
+        "清晨"
+      ],
+      "generated_date": "2026-12-29",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1648",
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "换手机壳时从旧壳里倒出三张去年冬天的地铁票根，捏在手里竟有点舍不得扔",
+      "condition": "用户整理旧物时触发轻微怀旧情绪，适合轻松接话",
+      "response": "票根这东西妙就妙在它不记日期，却一下能把人拽回某个具体的早晨：那天几点赶的车、耳机里放着什么、出站时风是不是特别硬。要是舍不得，挑一张最顺眼的夹进常翻的书里就好，不用专门收进盒子，反而更容易在某天翻出来笑一下。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "闲聊",
+        "旧物",
+        "回忆"
+      ],
+      "generated_date": "2026-12-29",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1649",
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "小区新装的快递柜屏幕太亮，夜里路过一排亮着白光，看着像蹲在路边的小月亮",
+      "condition": "用户夜间归家分享生活观察，适合俏皮回应",
+      "response": "哈哈一排小月亮这个形容太乖了，本来冷冰冰的铁柜子，被你这么一说忽然有了点守夜的温柔。不过晚上晃眼倒是真的，路过时不妨低头走快两步，或者干脆把它当成今晚的路灯，数着数着就到楼下了～",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "闲聊",
+        "夜景",
+        "观察"
+      ],
+      "generated_date": "2026-12-29",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1650",
+      "category": "daily_conversation",
+      "category_cn": "日常问候",
+      "trigger": "周日傍晚忽然想跟你说句晚安，明天要早起，今晚打算早些收尾",
+      "condition": "用户主动提前道晚安并说明次日安排",
+      "response": "晚安～周日傍晚这份提前把心收回来的自觉挺难得的，不是被闹钟催着慌，是自己愿意慢慢把灯调暗。洗个热水澡、把明天的东西顺手摆好，今晚就别再给自己加新任务啦，睡个踏实觉。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "问候",
+        "晚安",
+        "作息"
+      ],
+      "generated_date": "2026-12-29",
       "quality": "qualified",
       "qc_reasons": []
     }

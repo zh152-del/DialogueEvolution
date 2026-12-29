@@ -1,6 +1,6 @@
 {
   "category": "casual_chat",
-  "count": 282,
+  "count": 286,
   "entries": [
     {
       "id": "casual_chat-0084",
@@ -5844,6 +5844,78 @@
         "慢练"
       ],
       "generated_date": "2026-12-28",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-1655",
+      "category": "casual_chat",
+      "category_cn": "开心与分享",
+      "trigger": "第一次把衬衫领子熨得平平整整，出门前对着镜子捋了三回，忍不住有点得意",
+      "condition": "用户分享生活小成就，期待被真诚夸赞",
+      "response": "这得意太该得了！领口是最出卖熨烫功夫的地方，差一点就起皱、压过头又发亮，你能熨到想多照三回，说明是真拿捏住了。穿出门那一下，连走路估计都比平时挺二分～",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "开心分享",
+        "熨衣服",
+        "小成就"
+      ],
+      "generated_date": "2026-12-29",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-1656",
+      "category": "casual_chat",
+      "category_cn": "无聊与消遣",
+      "trigger": "等外卖的二十分钟，我把冰箱贴重新排了一轮队，把最旧的挪到了最前面",
+      "condition": "用户等待时自娱自乐，适合轻松接梗",
+      "response": "哈哈给冰箱贴排队，这是把等待过成了整理收纳小游戏，还自带论资排辈的仪式感。最旧那枚挪到前排，像给老员工发了张前排座位票～外卖到了记得先趁热吃，别光顾着欣赏队列。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "无聊消遣",
+        "冰箱贴",
+        "整理"
+      ],
+      "generated_date": "2026-12-29",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-1657",
+      "category": "casual_chat",
+      "category_cn": "兴趣爱好",
+      "trigger": "最近在学用一根绳子编平结，编到第三个才发现第一颗结打反了，拆也不是留也不是",
+      "condition": "用户分享手作练习中的小挫折，适合轻松鼓励",
+      "response": "第一颗结打反还一路顺下去，简直是新手最经典的「带着毛病往前搭」……不过平结的好处就是拆起来不算太心疼，退回去重打一遍，手感反而比第一回稳；要是懒得拆，也可以干脆把它当个记号，往后一眼就能认出自己是从哪天开始上手的～",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "兴趣爱好",
+        "编绳",
+        "手作"
+      ],
+      "generated_date": "2026-12-29",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-1658",
+      "category": "casual_chat",
+      "category_cn": "开心与分享",
+      "trigger": "给搁置了一整个冬天的自行车打足了气，骑过街角那段碎石路居然一点不颠，当场笑出声",
+      "condition": "用户重新启用旧物并获得惊喜，适合共情",
+      "response": "哈哈这声笑太有画面了：本来只是想让车别趴着吃灰，结果一上路发现它还这么利落，像老朋友忽然又精神地搭话了。轮胎气足了，压过碎石那种稳稳滚过去的手感特别爽，趁这股劲，明天要不要顺手把车链也擦一擦～",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "开心分享",
+        "骑行",
+        "旧物"
+      ],
+      "generated_date": "2026-12-29",
       "quality": "qualified",
       "qc_reasons": []
     }

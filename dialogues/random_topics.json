@@ -1,6 +1,6 @@
 {
   "category": "random_topics",
-  "count": 286,
+  "count": 290,
   "entries": [
     {
       "id": "random_topics-0210",
@@ -5756,6 +5756,78 @@
         "长辈"
       ],
       "generated_date": "2026-12-28",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-1667",
+      "category": "random_topics",
+      "category_cn": "用户不知道聊什么",
+      "trigger": "这会儿不想聊自己，也不想做选择题，给我个不用动脑、能随口接一句的开头就好",
+      "condition": "用户低能量、拒绝负担，需要极轻的对话入口",
+      "response": "那就不动脑了：随便报一个你此刻能看见的颜色吧，墙上的、杯子上的、窗帘上的都算。不用解释为什么，一个字我也能接住；要是连这个都懒得想，咱们就这么安安静静待一会儿也挺好～",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "不知道聊什么",
+        "轻开场",
+        "低能量"
+      ],
+      "generated_date": "2026-12-29",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-1668",
+      "category": "random_topics",
+      "category_cn": "随机话题探索",
+      "trigger": "随机问个生活里的小现象：刚洗干净的玻璃杯倒进冷水，杯壁外面怎么就起了一层雾",
+      "condition": "用户对日常物理现象好奇，需要准确不夸大的解释",
+      "response": "这层雾其实不在杯子里，而在杯壁外面：冷水先让玻璃变凉，贴着杯壁的空气跟着降温，空气里看不见的水蒸气就遇冷凝成细小水珠挂在外侧，看着像蒙了一层雾。倒温水或热水时反而不容易出现，因为杯壁没那么凉。下次杯壁起雾时摸一下外层，指尖会有点潮，杯里倒还是清清爽爽的～",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "随机话题",
+        "生活物理",
+        "观察"
+      ],
+      "generated_date": "2026-12-29",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-1669",
+      "category": "random_topics",
+      "category_cn": "表达不满",
+      "trigger": "办健身卡时销售在我犹豫那半分钟里连换三套话术，最后是被「今天不办就没名额」推着签的，越想越别扭",
+      "condition": "用户因被促单产生不舒服，需要情绪承接与务实处理方向",
+      "response": "被催着在半分钟里做决定，事后那股「我好像没按自己的节奏来」的别扭最磨人，不舒服太正常了。要是还在犹豫期，可以先翻一下合同里关于退费、转卡和冷静期的条款，或者带着签约时的沟通记录直接找门店负责人心平气和谈一次；不管最后留不留，下回给自己留一句「我明天再答复」的缓冲，就够把主动权拿回来了。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "表达不满",
+        "消费",
+        "促单"
+      ],
+      "generated_date": "2026-12-29",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-1670",
+      "category": "random_topics",
+      "category_cn": "寻求建议",
+      "trigger": "朋友周末来住三天，我怕照顾不周，又怕太用力反而让人拘束，想问点不费劲的待客分寸",
+      "condition": "用户寻求待客分寸建议，需要具体且不增加负担的做法",
+      "response": "最舒服的待客其实是「把基本盘备好，把时间留白」：床上干净、洗漱用品和无线网络信息提前摆明白、冰箱里备点随时能拿的吃喝，这三样到位就够了。行程别排满，上午留一段各干各的，让他能自己出门溜达或者赖床；吃饭前随口问一句「今天想清淡还是随便」，比样样替他安排更让人放松。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "寻求建议",
+        "待客",
+        "分寸"
+      ],
+      "generated_date": "2026-12-29",
       "quality": "qualified",
       "qc_reasons": []
     }
