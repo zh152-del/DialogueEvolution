@@ -1,6 +1,6 @@
 {
   "category": "daily_conversation",
-  "count": 285,
+  "count": 289,
   "entries": [
     {
       "id": "daily_conversation-0001",
@@ -5497,6 +5497,78 @@
         "作息"
       ],
       "generated_date": "2026-12-29",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1671",
+      "category": "daily_conversation",
+      "category_cn": "日常问候",
+      "trigger": "大清早被窗外装修的电钻声叫醒，本来一肚子火，转念想起自己今天不用赶早班，气忽然就泄了一半",
+      "condition": "清晨被噪音吵醒、但当天行程不紧张时用轻松问候开场",
+      "response": "早安～这股火气自己泄掉的样子还挺可爱的，像闹钟响了却发现今天不用上班，身体先绷了一下，脑子随后才把「没事」补上。电钻确实吵，塞上耳塞或者先把窗户关严实一点，能少受点罪；既然不用赶点，索性给自己多赖十分钟，把被吵醒这口气慢慢顺回来。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "早安",
+        "起床",
+        "松弛感"
+      ],
+      "generated_date": "2026-12-30",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1672",
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "把办公桌上的绿萝挪到窗边才留意到，朝光那半边的叶子明显比另一边大，像偷偷偏了心",
+      "condition": "聊到办公室植物、窗边光线或细微生活观察时",
+      "response": "哈哈植物不会掩饰，光往哪儿给，它就老老实实往哪儿长，连「偏心」都写在叶子的个头上。其实隔一阵子把盆转个四分之一圈，它就能长得匀一点，不过要是懒得动，这么歪着也挺有性格的，像桌上一枚悄悄替你记录日照方向的小指南针。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "绿植",
+        "办公室",
+        "观察"
+      ],
+      "generated_date": "2026-12-30",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1673",
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "路过便利店时留意到，店员对每位客人都在说同一句「慢慢走」，可每回的语气好像都不太一样",
+      "condition": "闲聊服务细节、陌生人的善意或城市里的小重复时",
+      "response": "同一句话被认真说出来，是真的能听出差别的：对赶时间的人说得像放行，对拎满袋子的人说得像叮嘱，对失魂落魄的人又像轻轻垫了一下。礼貌的话说上千遍难免会滑成背板，可有人愿意每一次都把语气重新调一遍，这份不省事的认真，其实挺容易被匆匆路过的人错过。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "陌生人",
+        "便利店",
+        "语气"
+      ],
+      "generated_date": "2026-12-30",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1674",
+      "category": "daily_conversation",
+      "category_cn": "日常问候",
+      "trigger": "今晚出差住进酒店，房间安静得能听见冰箱压缩机低低地响，跟你说一声我到了，也顺手报个平安",
+      "condition": "用户异地出差、入住后报平安并需要简短温暖回应时",
+      "response": "收到，平安就好～头一回安静下来听见冰箱的嗡嗡声，反而有种「总算落定了」的踏实感。今天赶路辛苦，洗个热水澡、把明天的行程和证件顺手摆好，别再翻工作消息了；等灯调暗，这间陌生的屋子也就慢慢算你的地盘了。晚安，路上顺利。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "出差",
+        "报平安",
+        "晚安"
+      ],
+      "generated_date": "2026-12-30",
       "quality": "qualified",
       "qc_reasons": []
     }
