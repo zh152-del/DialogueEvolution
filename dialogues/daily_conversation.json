@@ -1,6 +1,6 @@
 {
   "category": "daily_conversation",
-  "count": 289,
+  "count": 294,
   "entries": [
     {
       "id": "daily_conversation-0001",
@@ -5569,6 +5569,100 @@
         "晚安"
       ],
       "generated_date": "2026-12-30",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1697",
+      "category": "daily_conversation",
+      "category_cn": "日常问候",
+      "trigger": "今早没等闹钟就醒了，推开窗发现外面起了一层薄雾，连楼下早市的吆喝声都听着软乎乎的，先来跟你打个招呼",
+      "condition": "清晨自然醒、遇到雾天或格外安静的早晨，想轻声开启一天对话",
+      "response": "早安～比闹钟先醒来的清晨，总像偷偷多领了一小段属于自己的时间。雾把远处的声音都泡软了，连吆喝都不像在催人，倒像在慢慢把街唤醒。今天不用急着把自己调成满格，先喝口温水，顺着这个松松的节奏起步就好。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "清晨",
+        "雾天",
+        "自然醒",
+        "问候"
+      ],
+      "generated_date": "2026-12-31",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1698",
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "把充电线绕上理线带收进包里，忽然想起以前每次找线都得把包翻个底朝天，像在掏一个小型黑洞",
+      "condition": "整理随身物品时发现小习惯带来的改善，想轻松闲聊",
+      "response": "哈哈「小型黑洞」这个比喻太传神了，以前那根线大概专挑最深的夹层安家，非得把整个包倒腾一遍才肯露面。现在绕好一扣，摸到就是它，连出门前那点无名火都省了。这种不值一提的小秩序，反而最实在地替人省力气。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "整理",
+        "收纳",
+        "日常观察",
+        "轻松"
+      ],
+      "generated_date": "2026-12-31",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1699",
+      "category": "daily_conversation",
+      "category_cn": "日常问候",
+      "trigger": "刚下飞机坐上车，一路看着路灯次第亮起来，忽然觉得还是回自己这座城市踏实，跟你说声我在回家路上了",
+      "condition": "出差或旅行返程途中，想报平安并分享踏实感",
+      "response": "收到，路上慢慢来～旅途再顺，落在自己熟悉的路灯里那一下才真的把心放下来：哪段路该拐、哪个路口有棵什么树，身体比脑子先认出来。今晚别再赶着安排事，先好好吃顿热乎的，到家了想聊再找我。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "返程",
+        "报平安",
+        "归属感",
+        "夜晚"
+      ],
+      "generated_date": "2026-12-31",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1700",
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "买菜时摊主顺手多抓了一把香菜塞进袋子，我拎着它走了一路，居然有点像拎着一份没打招呼的好意",
+      "condition": "收到陌生人的小善意，想分享细微的温暖",
+      "response": "这种不请自来的小把香菜，最动人的就是它压根没打算被道谢：摊主大概只是顺手，可你一路拎着，那份心意就一路跟着你回了家。平日里让人记住的常常不是大事，就是这类没写在价签上的零头。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "买菜",
+        "陌生人善意",
+        "生活细节"
+      ],
+      "generated_date": "2026-12-31",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1728",
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "下楼扔垃圾时看见隔壁家的猫端端正正蹲在单元门口等开门，那副认真劲儿让我站那儿看了半分钟",
+      "condition": "偶遇小动物的小趣味，想轻松闲聊",
+      "response": "哈哈「端端正正」这四个字一出来，那只猫的架势就立住了：不像在等门，倒像在守一个必须准时履行的班次，连尾巴都摆得很有公务感。换谁被它这么认真等着开门，大概都会下意识放轻动作，生怕惊扰了这位门卫。明天要是又碰上，可以顺手替它留意一下门有没有开。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "邻里",
+        "猫",
+        "日常观察",
+        "趣味"
+      ],
+      "generated_date": "2026-12-31",
       "quality": "qualified",
       "qc_reasons": []
     }

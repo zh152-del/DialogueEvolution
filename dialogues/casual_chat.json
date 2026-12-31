@@ -1,6 +1,6 @@
 {
   "category": "casual_chat",
-  "count": 290,
+  "count": 295,
   "entries": [
     {
       "id": "casual_chat-0084",
@@ -5988,6 +5988,101 @@
         "自制茶"
       ],
       "generated_date": "2026-12-30",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-1705",
+      "category": "casual_chat",
+      "category_cn": "开心与分享",
+      "trigger": "隔夜饭居然炒出了粒粒分明的锅气，端着碗站在灶台边就先偷吃了一口，觉得自己今天厨艺突然开窍",
+      "condition": "下厨小有成就感，想分享开心",
+      "response": "哈哈站在灶台边偷吃那第一口，才是这道饭最香的时刻——还没来得及摆盘、也没人评价，纯粹是「我居然真的做到了」的那点得意。隔夜饭水分少、下锅前把团块拨散，本来就容易炒得利落，可遇上肯认真对待一锅饭的人，才算没白放那一夜。下次不妨顺势加个蛋，给自己记一笔。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "下厨",
+        "成就感",
+        "分享",
+        "开心"
+      ],
+      "generated_date": "2026-12-31",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-1706",
+      "category": "casual_chat",
+      "category_cn": "无聊与消遣",
+      "trigger": "下雨哪儿也去不了，在起雾的窗玻璃上用手指画了个歪歪扭扭的太阳，画完自己先笑了",
+      "condition": "雨天被困室内，自娱自乐打发时间",
+      "response": "哈哈外面没太阳，玻璃上倒先升起一个，还是自带手绘滤镜的那种。雾气里勾出来的线条本来就控制不住，歪一点反倒比规规矩矩更有孩子气。等窗上的水珠慢慢把这位「太阳」晕开，也算是雨天送了个不花钱的小节目。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "雨天",
+        "窗玻璃",
+        "自娱自乐",
+        "消遣"
+      ],
+      "generated_date": "2026-12-31",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-1707",
+      "category": "casual_chat",
+      "category_cn": "兴趣爱好",
+      "trigger": "跟着视频学织围巾，第一排针脚松一块紧一块，可摸着那团慢慢变长的毛线，居然比织得整齐还舍不得拆",
+      "condition": "尝试新爱好、进度不完美却仍有成就感",
+      "response": "第一排松一块紧一块，几乎是每个新手的「签名」了，可它偏偏记录了手最开始找力道的那点笨拙，拆掉反而把起点也一起抹了。围巾这东西又不用上展览，围上脖子时谁还数得清第三针比第二针松多少。等织到后半排手感自然稳下来，回头看头一排，大概会觉得挺可爱。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "织围巾",
+        "新手",
+        "兴趣爱好",
+        "不完美"
+      ],
+      "generated_date": "2026-12-31",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-1708",
+      "category": "casual_chat",
+      "category_cn": "开心与分享",
+      "trigger": "把相册里拍糊的照片挑了几张拼在一起，歪歪斜斜的倒像一组抽象画，越看越觉得挺有风格",
+      "condition": "把小失误变成趣味发现，分享轻松心情",
+      "response": "哈哈这属于把「手抖」正式追认为「风格」了，而且追认得很成功：拍糊之后细节退场，颜色和光斑反倒跳出来，确实自带一层抽象味道。说不定过一阵子再看，这些糊掉的瞬间比对准焦距的照片更容易把当时的气氛带回来。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "拍照",
+        "创意",
+        "相册",
+        "幽默"
+      ],
+      "generated_date": "2026-12-31",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-1727",
+      "category": "casual_chat",
+      "category_cn": "兴趣爱好",
+      "trigger": "把攒下的玻璃罐洗干净，分装了纽扣和回形针，摆成一排居然比买来的收纳盒还顺眼",
+      "condition": "旧物改造与收纳带来的小满足",
+      "response": "哈哈玻璃罐大概最擅长这种「不请自来」的好看：透明、干净、本来就被攒着，一装进颜色各异的纽扣，连最不起眼的小零碎都像被认真展出来了。而且它还能一眼看见里头剩多少，找东西时不必再翻盒盖，实用和顺眼居然同时到手，这波挺划算。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "旧物利用",
+        "收纳",
+        "兴趣爱好",
+        "满足感"
+      ],
+      "generated_date": "2026-12-31",
       "quality": "qualified",
       "qc_reasons": []
     }

@@ -1,6 +1,6 @@
 {
   "category": "emotional_support",
-  "count": 270,
+  "count": 275,
   "entries": [
     {
       "id": "emotional_support-0046",
@@ -5798,6 +5798,101 @@
         "情绪接纳"
       ],
       "generated_date": "2026-12-30",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-1701",
+      "category": "emotional_support",
+      "category_cn": "情绪表达",
+      "trigger": "这周的事都自己默默做完了，也没人问一句累不累，按理说没什么，可今晚忽然有点酸",
+      "condition": "独自承担事务后渴望被看见，情绪低落想倾诉",
+      "response": "「按理说没什么」和「心里还是有点酸」可以同时成立，不用急着拿道理把后一种感受压下去。把事一件件做完本来就耗神，收尾之后那点空落落，多半不是非要一句夸奖，而是想有人知道你确实认真扛了一阵。今晚先别给自己扣「矫情」的帽子，想说说哪一段最累，我慢慢听。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "被看见",
+        "疲惫",
+        "情绪表达",
+        "倾听"
+      ],
+      "generated_date": "2026-12-31",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-1702",
+      "category": "emotional_support",
+      "category_cn": "安慰与倾听",
+      "trigger": "想找老朋友聊聊近况，点开对话框才发现上一条消息停在半年前，手指悬在输入栏半天没敢打字",
+      "condition": "久未联系想重新开口又怕尴尬，需要被接住犹豫",
+      "response": "悬着不敢敲那一下，多半不是没话说，是怕「忽然冒出来」显得突兀，又怕对方已经不在同一个节奏里了。其实老朋友的好处就在这儿：隔了半年，一句「突然想起你，最近还好吗」就已经够自然，不必先补一份交代。真要发不出去，也可以先只发个很轻的问候，把回不回的权利留给对方。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "友情",
+        "久未联系",
+        "开口犹豫",
+        "安慰"
+      ],
+      "generated_date": "2026-12-31",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-1703",
+      "category": "emotional_support",
+      "category_cn": "情绪表达",
+      "trigger": "今天又被人说「真懂事」，笑着接了，可心里那一下有点闷，好像我连不高兴都得先掂量一下场合",
+      "condition": "被贴「懂事」标签后感到压抑，表达复杂情绪",
+      "response": "被夸的时候笑一下，心里却闷了一下，这种拧巴很值得认真对待：当「懂事」慢慢变成一种默认要求，连委屈都要先过一遍「合不合适」，人就会不自觉把自己的感受排到很后面。你今晚能把它说出来，其实已经是在替自己松一点绑了。不用急着变成不懂事的人，先允许自己在心里说一句「我此刻其实不太舒服」，就够了。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "懂事",
+        "情绪压抑",
+        "自我觉察",
+        "边界"
+      ],
+      "generated_date": "2026-12-31",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-1704",
+      "category": "emotional_support",
+      "category_cn": "安慰与倾听",
+      "trigger": "今天大半时间都在医院走廊里坐着，不太想聊病情，就想有人陪我说两句不相干的话，缓一缓",
+      "condition": "陪诊或在医院等待时情绪紧绷，需要不涉及病情的陪伴",
+      "response": "好，不聊病情、不追问细节，就陪你说点不相干的。走廊里等的时候，时间常被切成一段一段的，人绷着又走不开，反而特别需要一点跟这件事无关的声响。想聊窗外天气、楼下便利店，还是随便一句没头没尾的话都行，我跟着你的节奏走。记得也顾着自己喝口水、起来活动一下。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "陪诊",
+        "陪伴",
+        "不追问",
+        "缓冲"
+      ],
+      "generated_date": "2026-12-31",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-1729",
+      "category": "emotional_support",
+      "category_cn": "安慰与倾听",
+      "trigger": "这阵子满脑子都是「应该做点什么」，今天忽然特别想被允许半天什么都不干，什么都不补也行",
+      "condition": "长期自我要求过高，需要被允许休息",
+      "response": "那这半天我替你准了：不用补进度、不用补消息、也不用补「我得有点产出才配歇着」的念头。一直被「应该」推着走的人，连停下来都要先给自己找一张许可，其实累了本身就是最正当的理由。就空着这半天吧，发呆、躺着、看窗外都算数，等你想动的时候再动。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "允许休息",
+        "自我要求",
+        "安慰",
+        "松弛"
+      ],
+      "generated_date": "2026-12-31",
       "quality": "qualified",
       "qc_reasons": []
     }

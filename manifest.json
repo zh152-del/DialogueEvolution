@@ -1,46 +1,46 @@
 {
-  "resource_version": "v0.1.52",
-  "generated_at": "2026-12-30T01:36:57Z",
+  "resource_version": "v0.1.53",
+  "generated_at": "2026-12-31T01:40:06Z",
   "repo": "zh152-del/DialogueEvolution",
-  "qualified_total": 1695,
+  "qualified_total": 1728,
   "scene_categories": {
-    "daily_conversation": 289,
-    "emotional_support": 270,
-    "casual_chat": 290,
-    "daily_life": 286,
-    "multi_turn": 266,
-    "random_topics": 294
+    "daily_conversation": 294,
+    "emotional_support": 275,
+    "casual_chat": 295,
+    "daily_life": 291,
+    "multi_turn": 273,
+    "random_topics": 300
   },
   "files": [
     {
       "path": "dialogues/daily_conversation.json",
-      "count": 289,
-      "sha256": "ec38c666ff370d249873e91470ac07e85dc3b42d67c1f14d8a648ae35baee4ba"
+      "count": 294,
+      "sha256": "07617088338955c95a5f1888c24418188860f3dc0b834173533c5bb8d931ffd2"
     },
     {
       "path": "dialogues/emotional_support.json",
-      "count": 270,
-      "sha256": "b355559b95d16719e14390dbc51ddb9f864d3c0445c5305da4a17a968ae6a9ee"
+      "count": 275,
+      "sha256": "1b873e1fd80055ecfee44f91e182b8bd786c8dfc8594729213f10f785ec4ade9"
     },
     {
       "path": "dialogues/casual_chat.json",
-      "count": 290,
-      "sha256": "1effdf9d3fa4ee2de5b781b90125fbef13ebe426b2d88f333b6574ef5da95764"
+      "count": 295,
+      "sha256": "710b52162129e5542bcdfccb6650b15f579b8864ccd04c459a04d9c3ec876c34"
     },
     {
       "path": "dialogues/daily_life.json",
-      "count": 286,
-      "sha256": "8b594c9697441df4b43dbc7ff263f868973f7946b6b4972eea31cb8a7e4d12cc"
+      "count": 291,
+      "sha256": "8c778f71946302be04d50b0cea4e65744ac3a6938e13b5bc646aca9759b9ed97"
     },
     {
       "path": "dialogues/multi_turn.json",
-      "count": 266,
-      "sha256": "3ae8d5ebcf8bd8cceb7baa0ca054880fd30952db235a189d286ecf2ff1b9ebfb"
+      "count": 273,
+      "sha256": "35ea0c481512cb69c7946f30c425344ac1b4f8f957ef88d83dcc80c51503931b"
     },
     {
       "path": "dialogues/random_topics.json",
-      "count": 294,
-      "sha256": "c968bfc4153a8cc4f67336d44cf9bd1def7f92b1985d1c06a4e731c7c2a51e61"
+      "count": 300,
+      "sha256": "986fc96580fffa3b9da2e1fe3593af989162b8baebf3d921ccccba55a27ce554"
     }
   ]
 }
