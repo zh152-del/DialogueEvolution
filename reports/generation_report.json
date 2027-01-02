@@ -101,13 +101,37 @@
       "category_cn": "突然改变话题",
       "trigger": "先不聊日程了——刚才路过花店，风里一股栀子味，我一下子走不动路",
       "response": "栀子那种香是会绊住人的，甜而不腻，一闻就像把夏天的傍晚揣进了口袋。你停在门口多久？"
+    },
+    {
+      "id": "multi_turn-1785",
+      "category_cn": "多轮连续交流",
+      "trigger": "打算把书桌彻底清一遍，可一翻开抽屉就舍不得扔东西",
+      "response": "抽屉里最难的从来不是整理，是每样东西都带着当时留下的理由。要不先只清最上面那一格？"
+    },
+    {
+      "id": "random_topics-1788",
+      "category_cn": "用户不知道聊什么",
+      "trigger": "这会儿什么都不太想说，也别问我“想聊点什么”，随便递个话头就行",
+      "response": "那就不问了。给你一个不用动脑的：你最近有没有哪样东西，明明用得不多却一直没舍得换掉？接不接都随意。"
+    },
+    {
+      "id": "random_topics-1789",
+      "category_cn": "随机话题探索",
+      "trigger": "忽然好奇，老式挂钟整点报时为什么偏爱布谷鸟的叫声",
+      "response": "与其说是某个确定的来历，不如说它慢慢成了一种约定俗成的趣味：鸟鸣清脆、辨识度高，报时又不显得刺耳。具体最早是谁先用的，说法并不统一，我就不替它编个出处了。"
+    },
+    {
+      "id": "random_topics-1790",
+      "category_cn": "表达不满",
+      "trigger": "刚买的收纳箱标着加厚，手一按侧面就塌进去，客服还让我自己付退货运费",
+      "response": "写着加厚却一按就变形，本来就让人窝火，还要自己承担运费，更像是把问题转嫁给了买家。先拍下按压变形和商品页标注留证，再向平台申请介入，这类情况通常有运费争议的处理入口。"
     }
   ],
   "github": {
     "repo": "zh152-del/DialogueEvolution",
     "dir": "DialogueEvolution",
-    "verified": false,
-    "commit": null,
+    "verified": true,
+    "commit": "1907219142d78866dfcb132dfd20d42ae0090d6c",
     "files": [
       {
         "path": "dialogues/daily_conversation.json",
