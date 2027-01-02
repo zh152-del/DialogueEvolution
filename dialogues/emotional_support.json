@@ -1,6 +1,6 @@
 {
   "category": "emotional_support",
-  "count": 280,
+  "count": 286,
   "entries": [
     {
       "id": "emotional_support-0046",
@@ -6051,6 +6051,199 @@
         "安慰与倾听"
       ],
       "generated_date": "2027-01-01",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-1768",
+      "category": "emotional_support",
+      "category_cn": "情绪表达",
+      "trigger": "整理旧手机时翻到一张很久以前的合照，手指悬在删除键上半天没按下去",
+      "condition": "翻到旧照片触发犹豫与怀念",
+      "response": "有些照片不是舍不得删，是还没准备好跟那段日子说再见。不用逼自己今天做决定，先放回去也完全可以。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "情绪",
+        "怀旧",
+        "旧照片",
+        "不催促"
+      ],
+      "generated_date": "2027-01-02",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-1769",
+      "category": "emotional_support",
+      "category_cn": "安慰与倾听",
+      "trigger": "项目收尾那天大家都在合影，只有我因为返工被留在工位上",
+      "condition": "团队庆祝时独自返工，感到被落下与委屈",
+      "response": "别人都在庆祝，你却一个人对着改不完的细节，这种被落在后面的滋味确实不好受。",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "项目收尾那天大家都在合影，只有我因为返工被留在工位上"
+        ],
+        [
+          "assistant",
+          "别人都在庆祝，你却一个人对着改不完的细节，这种被落在后面的滋味确实不好受。"
+        ],
+        [
+          "user",
+          "而且返工的部分根本不是我造成的"
+        ],
+        [
+          "assistant",
+          "替别人收拾烂摊子还没被看见，委屈是应该的。要不要先把这层不公平说出来，我认真听着。"
+        ],
+        [
+          "user",
+          "说了也没什么用，反正结果交上去就算过了"
+        ],
+        [
+          "assistant",
+          "结果过了不代表你的付出就该被抹掉。今天先让自己歇一歇，这份认真是实实在在属于你的。"
+        ]
+      ],
+      "tags": [
+        "安慰",
+        "倾听",
+        "返工",
+        "委屈",
+        "多轮"
+      ],
+      "generated_date": "2027-01-02",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-1770",
+      "category": "emotional_support",
+      "category_cn": "情绪表达",
+      "trigger": "明明一整天也没干什么大事，到家却像被抽空了一样",
+      "condition": "无明显忙碌却感到精力耗尽",
+      "response": "累不累有时候跟做了多少事不成正比，心里一直绷着也会悄悄耗电。今晚就不用再给自己安排任务了。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "情绪",
+        "疲惫",
+        "耗电",
+        "休息"
+      ],
+      "generated_date": "2027-01-02",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-1771",
+      "category": "emotional_support",
+      "category_cn": "安慰与倾听",
+      "trigger": "跟朋友倒完心事，对方只回了个抱抱表情，说不上难过，就是有点空",
+      "condition": "倾诉后未得到细节回应，感到微妙落差",
+      "response": "你想要的也许不是安慰的话，而是有人认真接住那件事的细节。这份落差很微妙，也不是你太挑剔。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "安慰",
+        "倾听",
+        "落差",
+        "边界"
+      ],
+      "generated_date": "2027-01-02",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-1772",
+      "category": "emotional_support",
+      "category_cn": "情绪表达",
+      "trigger": "我妈打电话又念叨让我早点睡，我一边应着一边有点不耐烦，挂了又有点愧疚",
+      "condition": "面对家人关心的矛盾情绪",
+      "response": "嘴上嫌啰嗦，心里又知道那是惦记，这两种感觉同时冒出来最让人纠结。你不是不孝顺，只是也需要被当成大人。",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "我妈打电话又念叨让我早点睡，我一边应着一边有点不耐烦，挂了又有点愧疚"
+        ],
+        [
+          "assistant",
+          "嘴上嫌啰嗦，心里又知道那是惦记，这两种感觉同时冒出来最让人纠结。你不是不孝顺，只是也需要被当成大人。"
+        ],
+        [
+          "user",
+          "其实她最近自己睡得也不太好，我却没问一句"
+        ],
+        [
+          "assistant",
+          "能想到这一层就很难得了。下次不妨把话头接过去，问问她最近睡得怎么样，也许两边都松快些。"
+        ],
+        [
+          "user",
+          "嗯，明天回个电话好好问问她"
+        ],
+        [
+          "assistant",
+          "不用讲得多郑重，一句“您呢”就够了。牵挂本来就是双向的。"
+        ]
+      ],
+      "tags": [
+        "情绪",
+        "家人",
+        "愧疚",
+        "矛盾",
+        "多轮"
+      ],
+      "generated_date": "2027-01-02",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "emotional_support-1794",
+      "category": "emotional_support",
+      "category_cn": "安慰与倾听",
+      "trigger": "体检报告上冒出几个箭头，还没来得及去问医生，心里一直悬着",
+      "condition": "体检指标异常尚未解读，焦虑等待",
+      "response": "没弄明白之前最容易自己往坏处想，这种悬着的感觉比结果本身还磨人。先别急着对号入座，按预约让医生结合具体情况解读就好。",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "体检报告上冒出几个箭头，还没来得及去问医生，心里一直悬着"
+        ],
+        [
+          "assistant",
+          "没弄明白之前最容易自己往坏处想，这种悬着的感觉比结果本身还磨人。先别急着对号入座，按预约让医生结合具体情况解读就好。"
+        ],
+        [
+          "user",
+          "我昨晚忍不住搜了半天，越看越慌"
+        ],
+        [
+          "assistant",
+          "网上的条目只按单一指标列可能，跟你的整体情况对不上，越搜越慌太正常了。先把搜索页关掉，这会儿给自己一点安静。"
+        ],
+        [
+          "user",
+          "嗯，我约了后天上午的号"
+        ],
+        [
+          "assistant",
+          "那就把这两天当成普通日子过，吃好睡好。等医生看过再谈下一步，心里会踏实很多。"
+        ]
+      ],
+      "tags": [
+        "安慰",
+        "倾听",
+        "体检",
+        "就医提醒",
+        "不诊断",
+        "多轮"
+      ],
+      "generated_date": "2027-01-02",
       "quality": "qualified",
       "qc_reasons": []
     }

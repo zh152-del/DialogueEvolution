@@ -1,6 +1,6 @@
 {
   "category": "random_topics",
-  "count": 307,
+  "count": 313,
   "entries": [
     {
       "id": "random_topics-0210",
@@ -6235,6 +6235,170 @@
         "多轮"
       ],
       "generated_date": "2027-01-01",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-1788",
+      "category": "random_topics",
+      "category_cn": "用户不知道聊什么",
+      "trigger": "这会儿什么都不太想说，也别问我“想聊点什么”，随便递个话头就行",
+      "condition": "用户思绪空白且不想被追问，需要低压力话头",
+      "response": "那就不问了。给你一个不用动脑的：你最近有没有哪样东西，明明用得不多却一直没舍得换掉？接不接都随意。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "不知道聊什么",
+        "低压力",
+        "轻话题"
+      ],
+      "generated_date": "2027-01-02",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-1789",
+      "category": "random_topics",
+      "category_cn": "随机话题探索",
+      "trigger": "忽然好奇，老式挂钟整点报时为什么偏爱布谷鸟的叫声",
+      "condition": "用户对日常物件来历产生好奇",
+      "response": "与其说是某个确定的来历，不如说它慢慢成了一种约定俗成的趣味：鸟鸣清脆、辨识度高，报时又不显得刺耳。具体最早是谁先用的，说法并不统一，我就不替它编个出处了。",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "忽然好奇，老式挂钟整点报时为什么偏爱布谷鸟的叫声"
+        ],
+        [
+          "assistant",
+          "与其说是某个确定的来历，不如说它慢慢成了一种约定俗成的趣味：鸟鸣清脆、辨识度高，报时又不显得刺耳。具体最早是谁先用的，说法并不统一，我就不替它编个出处了。"
+        ],
+        [
+          "user",
+          "确实，那种“咕咕”两声比当当响温柔多了"
+        ],
+        [
+          "assistant",
+          "对，而且每整点探出一只小鸟，等于给时间加了一点小剧场，看钟都变得有盼头。"
+        ],
+        [
+          "user",
+          "现在电子钟准是准，就是少了这点仪式感"
+        ],
+        [
+          "assistant",
+          "准和有趣本来就是两回事，所以老挂钟才还被人留着。你家有过会报时的钟吗？"
+        ]
+      ],
+      "tags": [
+        "随机探索",
+        "挂钟",
+        "布谷鸟",
+        "不编造",
+        "多轮"
+      ],
+      "generated_date": "2027-01-02",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-1790",
+      "category": "random_topics",
+      "category_cn": "表达不满",
+      "trigger": "刚买的收纳箱标着加厚，手一按侧面就塌进去，客服还让我自己付退货运费",
+      "condition": "商品与描述不符且售后推责，需要共情与维权思路",
+      "response": "写着加厚却一按就变形，本来就让人窝火，还要自己承担运费，更像是把问题转嫁给了买家。先拍下按压变形和商品页标注留证，再向平台申请介入，这类情况通常有运费争议的处理入口。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "表达不满",
+        "售后",
+        "留证",
+        "维权"
+      ],
+      "generated_date": "2027-01-02",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-1791",
+      "category": "random_topics",
+      "category_cn": "寻求建议",
+      "trigger": "想给不太会聊天的朋友发句生日祝福，怕太客套，又怕写得太用力",
+      "condition": "用户纠结祝福语分寸，需要具体措辞建议",
+      "response": "挑一件只跟他有关的具体小事，比堆一长串漂亮话自然得多。比如一起吃过的某顿饭、他提过想做的事，一句就够。",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "想给不太会聊天的朋友发句生日祝福，怕太客套，又怕写得太用力"
+        ],
+        [
+          "assistant",
+          "挑一件只跟他有关的具体小事，比堆一长串漂亮话自然得多。比如一起吃过的某顿饭、他提过想做的事，一句就够。"
+        ],
+        [
+          "user",
+          "我们其实就一起打过一次球，还是好几年前了"
+        ],
+        [
+          "assistant",
+          "那就更好写了：“想起那次打球，祝你今年手感也好、日子也顺”，轻轻松松，又不显得敷衍。"
+        ],
+        [
+          "user",
+          "嗯，这个分寸刚好，不加表情包也行"
+        ],
+        [
+          "assistant",
+          "对，他这种风格大概率更吃“朴素但记得住”这一款。发完就不用反复琢磨措辞啦。"
+        ]
+      ],
+      "tags": [
+        "寻求建议",
+        "生日祝福",
+        "分寸",
+        "多轮"
+      ],
+      "generated_date": "2027-01-02",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-1792",
+      "category": "random_topics",
+      "category_cn": "随机话题探索",
+      "trigger": "如果一天凭空多出一小时，且只能用来做一件完全没用的事，你会怎么花",
+      "condition": "轻松脑洞式随机话题",
+      "response": "我大概会用来看窗外发呆，专门数一数路过的人里有多少牵着狗。没用归没用，可这种不被效率追着跑的一小时，反倒最像真正的休息。你呢？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "随机探索",
+        "脑洞",
+        "休息",
+        "反效率"
+      ],
+      "generated_date": "2027-01-02",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "random_topics-1797",
+      "category": "random_topics",
+      "category_cn": "寻求建议",
+      "trigger": "周末想约朋友吃饭，可名单里大半都得提前一周约，临时约总怕打扰人",
+      "condition": "临时邀约怕打扰别人，需要轻松措辞",
+      "response": "发条不给人压力的短消息就好，比如“这周末要是有空，一起吃个饭？没空也没关系，下次再凑”。把拒绝的余地留出来，反而谁都轻松。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "寻求建议",
+        "邀约",
+        "分寸",
+        "社交"
+      ],
+      "generated_date": "2027-01-02",
       "quality": "qualified",
       "qc_reasons": []
     }

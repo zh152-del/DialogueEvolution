@@ -1,6 +1,6 @@
 {
   "category": "casual_chat",
-  "count": 301,
+  "count": 307,
   "entries": [
     {
       "id": "casual_chat-0084",
@@ -6259,6 +6259,172 @@
         "幽默"
       ],
       "generated_date": "2027-01-01",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-1773",
+      "category": "casual_chat",
+      "category_cn": "开心与分享",
+      "trigger": "阳台那盆郁金香养了小半年，今天终于开了，颜色比花市见的还深",
+      "condition": "长期照料的花终于开放，分享喜悦",
+      "response": "从一株小苗等到它真的开，这份成就感比直接买一束花浓多了。是那种偏酒红的颜色吗，光想想就好看。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "分享",
+        "开心",
+        "养花",
+        "郁金香"
+      ],
+      "generated_date": "2027-01-02",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-1774",
+      "category": "casual_chat",
+      "category_cn": "兴趣爱好",
+      "trigger": "周末入门手冲咖啡，今天第一次没把水冲出滤纸边",
+      "condition": "学习手冲咖啡取得小进步",
+      "response": "这算里程碑了！从手忙脚乱到稳稳控水，练的是耐心，评论区该给你鼓个掌。",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "周末入门手冲咖啡，今天第一次没把水冲出滤纸边"
+        ],
+        [
+          "assistant",
+          "这算里程碑了！从手忙脚乱到稳稳控水，练的是耐心，评论区该给你鼓个掌。"
+        ],
+        [
+          "user",
+          "不过喝起来还是有点酸，好像水太烫了"
+        ],
+        [
+          "assistant",
+          "酸和萃取、水温、研磨粗细都沾点关系，先固定一个变量试试，比一次全改更容易找到自己喜欢的味道。"
+        ],
+        [
+          "user",
+          "那我下周就只调水温，其他不动"
+        ],
+        [
+          "assistant",
+          "这个思路很稳，记下每回的差别，两周后你就有自己的小配方了。慢慢磨，好玩的还在后头。"
+        ]
+      ],
+      "tags": [
+        "兴趣",
+        "咖啡",
+        "手冲",
+        "进步",
+        "多轮"
+      ],
+      "generated_date": "2027-01-02",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-1775",
+      "category": "casual_chat",
+      "category_cn": "无聊与消遣",
+      "trigger": "排队等叫号实在无事可做，开始给对面那盆绿萝编名字了",
+      "condition": "排队无聊时的即兴小游戏",
+      "response": "给绿萝编名字这项活动一旦开始就停不下来吧，它现在叫什么了？我赌一个特别随意的称呼。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "消遣",
+        "排队",
+        "无聊",
+        "轻松"
+      ],
+      "generated_date": "2027-01-02",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-1776",
+      "category": "casual_chat",
+      "category_cn": "开心与分享",
+      "trigger": "把小时候那盒拼图重新拼完了，少了一块居然也没看出缺口",
+      "condition": "重拾童年拼图并收获意外乐趣",
+      "response": "少了一块还拼得严丝合缝，这盒拼图和你都挺有韧劲的。当年是谁陪你一起拼的？",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "把小时候那盒拼图重新拼完了，少了一块居然也没看出缺口"
+        ],
+        [
+          "assistant",
+          "少了一块还拼得严丝合缝，这盒拼图和你都挺有韧劲的。当年是谁陪你一起拼的？"
+        ],
+        [
+          "user",
+          "是表哥，那块估计被他拿去当弹珠了"
+        ],
+        [
+          "assistant",
+          "少掉的那块大概也变成了你们俩的一个小笑话，多年后翻出来还能笑一场。"
+        ],
+        [
+          "user",
+          "已经拍照发给他了，他回了个“哈哈哈欠你一块”"
+        ],
+        [
+          "assistant",
+          "看吧，一块拼图换回一句隔了这么多年的玩笑，比补全了还值。"
+        ]
+      ],
+      "tags": [
+        "分享",
+        "开心",
+        "拼图",
+        "童年",
+        "多轮"
+      ],
+      "generated_date": "2027-01-02",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-1777",
+      "category": "casual_chat",
+      "category_cn": "兴趣爱好",
+      "trigger": "最近在听一档讲老物件来历的播客，听到搪瓷缸那段差点笑出声",
+      "condition": "分享播客收听中的亲切共鸣",
+      "response": "那种印着红字、磕了边还舍不得扔的搪瓷缸，简直是好几代人的共同记忆。有没有哪件东西是你家至今还在用的？",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "兴趣",
+        "播客",
+        "老物件",
+        "共鸣"
+      ],
+      "generated_date": "2027-01-02",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "casual_chat-1795",
+      "category": "casual_chat",
+      "category_cn": "开心与分享",
+      "trigger": "阳台的薄荷居然养过了整个夏天，今天还冒出两片新芽",
+      "condition": "植物度过夏季并长出新芽，分享小确幸",
+      "response": "薄荷这种给点阳光就肯回报的植物，最会奖励认真照顾它的人。两片新芽值得记一笔，下次泡茶可以摘一片自己验货。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "分享",
+        "开心",
+        "薄荷",
+        "养花"
+      ],
+      "generated_date": "2027-01-02",
       "quality": "qualified",
       "qc_reasons": []
     }

@@ -1,6 +1,6 @@
 {
   "category": "daily_conversation",
-  "count": 299,
+  "count": 305,
   "entries": [
     {
       "id": "daily_conversation-0001",
@@ -5803,6 +5803,170 @@
         "日常"
       ],
       "generated_date": "2027-01-01",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1763",
+      "category": "daily_conversation",
+      "category_cn": "日常问候",
+      "trigger": "早，今天出门发现楼道的声控灯换成了感应灯，再也不用使劲跺脚了",
+      "condition": "清晨出门时发现楼道照明升级，轻松分享小变化",
+      "response": "这算是给早晨省了一嗓子也省了一顿跺脚，光是想到不用摸黑拍手就挺痛快。今天出门顺风顺水呀。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "问候",
+        "清晨",
+        "楼道",
+        "小事"
+      ],
+      "generated_date": "2027-01-02",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1764",
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "下班路过小学门口，正赶上放学，喇叭里放着熟悉的眼保健操音乐",
+      "condition": "下班途中被熟悉的校园声音勾起回忆",
+      "response": "那一段音乐一响，感觉时间一下子往回跳了好多年。你是站着听了一会儿，还是急着赶路？",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "下班路过小学门口，正赶上放学，喇叭里放着熟悉的眼保健操音乐"
+        ],
+        [
+          "assistant",
+          "那一段音乐一响，感觉时间一下子往回跳了好多年。你是站着听了一会儿，还是急着赶路？"
+        ],
+        [
+          "user",
+          "站着听了半分钟，还看见有小朋友边走边偷偷揉眼睛"
+        ],
+        [
+          "assistant",
+          "这个细节太真实了，当年谁不是趁做操时偷偷睁眼呢。慢慢走吧，这段路今天值得多留一会儿。"
+        ],
+        [
+          "user",
+          "嗯，到家的时候天刚好擦黑"
+        ],
+        [
+          "assistant",
+          "赶在夜色落下来之前到家，节奏刚好。今晚好好歇着，明天再接着忙。"
+        ]
+      ],
+      "tags": [
+        "闲聊",
+        "放学",
+        "回忆",
+        "多轮"
+      ],
+      "generated_date": "2027-01-02",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1765",
+      "category": "daily_conversation",
+      "category_cn": "日常问候",
+      "trigger": "午安，上午的会总算全开完了，终于能坐下来吃口热饭",
+      "condition": "午间结束连轴会议，享受用餐间隙",
+      "response": "连轴转一上午最需要的就是这口热饭，先把手机扣一会儿，好好犒劳一下自己吧。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "问候",
+        "午间",
+        "会议",
+        "吃饭"
+      ],
+      "generated_date": "2027-01-02",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1766",
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "今早玻璃上结了一层薄雾，我用手指在窗上画了个歪歪的太阳",
+      "condition": "清晨窗上起雾，随手涂鸦分享小趣味",
+      "response": "窗外还没完全亮，先给自己画一个太阳，这主意比等天晴积极多了。等雾散了，那个小太阳估计也偷偷笑了。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "闲聊",
+        "清晨",
+        "窗雾",
+        "涂鸦"
+      ],
+      "generated_date": "2027-01-02",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1767",
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "今天改走河边那条路通勤，居然比老路线少拐两个弯",
+      "condition": "发现更顺的通勤路线，轻松分享",
+      "response": "少拐两个弯听起来不多，可每天攒下来，一整周都能多出好几分钟清净。河边风大吗？",
+      "multiturn": true,
+      "turns": [
+        [
+          "user",
+          "今天改走河边那条路通勤，居然比老路线少拐两个弯"
+        ],
+        [
+          "assistant",
+          "少拐两个弯听起来不多，可每天攒下来，一整周都能多出好几分钟清净。河边风大吗？"
+        ],
+        [
+          "user",
+          "风挺舒服的，还看见有人在慢跑"
+        ],
+        [
+          "assistant",
+          "那这条路算是意外捡到的宝了。要是天气好，以后可以把它固定成上班路线。"
+        ],
+        [
+          "user",
+          "打算明天也走这条，顺便带杯咖啡边走边喝"
+        ],
+        [
+          "assistant",
+          "把通勤走成一小段散步，开工前的心情都会松一点。记得杯盖拧紧，别让河风帮您加料。"
+        ]
+      ],
+      "tags": [
+        "闲聊",
+        "通勤",
+        "路线",
+        "多轮"
+      ],
+      "generated_date": "2027-01-02",
+      "quality": "qualified",
+      "qc_reasons": []
+    },
+    {
+      "id": "daily_conversation-1793",
+      "category": "daily_conversation",
+      "category_cn": "日常闲聊",
+      "trigger": "今晚楼下有人练萨克斯，断断续续吹了半个钟头，倒挺有烟火气",
+      "condition": "夜晚楼下传来练习乐器的声音",
+      "response": "断断续续反而比吹得一字不差更可爱，听得出来是认真在练。这种不请自来的背景音，有时候比歌单还让一条街显得活生生。",
+      "multiturn": false,
+      "turns": [],
+      "tags": [
+        "闲聊",
+        "夜晚",
+        "乐器",
+        "烟火气"
+      ],
+      "generated_date": "2027-01-02",
       "quality": "qualified",
       "qc_reasons": []
     }
